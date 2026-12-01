@@ -875,4 +875,4 @@ It is in the intellect (buddhi), the vital energy (prāṇa) in the body, and in
 पञ्चममाह्निकम् ॥
 
 
-<div class="js_include" newlevelforh1="2" title="Summary" unfilled url="/AgamaH/content/hinduism/branches/shaivaH/trikam/tantrasAraH/00/Summary/05/"></div>
+<div class="js_include" newlevelforh1="3" title="Summary" unfilled url="/AgamaH/content/hinduism/branches/shaivaH/trikam/tantrasAraH/00/Summary/05/"></div>

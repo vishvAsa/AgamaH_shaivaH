@@ -822,4 +822,4 @@ He, by the delightful sport of his power of autonomy, veils his innate nature an
 एष परमार्थेन शिव-रसम् ।
 </details>
 
-<div class="js_include" newlevelforh1="2" title="Summary" unfilled url="/AgamaH_shaivaH/trikam/abhinavagupta-mUlam/tantrasAraH/00/Summary/01/"></div>
+<div class="js_include" newlevelforh1="3" title="Summary" unfilled url="/AgamaH_shaivaH/trikam/abhinavagupta-mUlam/tantrasAraH/00/Summary/01/"></div>
