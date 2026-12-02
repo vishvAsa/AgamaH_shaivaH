@@ -1,0 +1,10 @@
++++
+title = "+क्षेमराजः - विज्ञानभैरवोद्योतः"
+unicode_script = "devanagari"
++++
+
+
+<details><summary>क्षेमराजः (विज्ञानभैरवोद्योतः) - विस्तारः (द्रष्टुं नोद्यम्)</summary>
+
+Vijnana Bhairav Ed By Mukunda Ram Shastri With Commentary By Kshemraj And Shivopadhyay 1918 Srinagar Kashmir Research Department; ed. Mukunda Rama Shastri; Kashmir Series of Texts and Studies; Research Department, Jammu and Kashmir State; 1918 ([Pramāṇa (`in.sampradaya.saiva.agama.trika.vijnanabhairava!ksemaraja`)](https://indike.org/pramana/in.sampradaya.saiva.agama.trika.vijnanabhairava!ksemaraja), Scan of a printed edition hosted by the Internet Archive (archive.org); the ancient text is in the public domain; the edition's own matter (introduction, notes) may be under copyright — shown with attribution).
+</details>
