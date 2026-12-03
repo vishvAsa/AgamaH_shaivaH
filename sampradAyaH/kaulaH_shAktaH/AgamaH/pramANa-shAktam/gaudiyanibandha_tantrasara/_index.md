@@ -1,0 +1,4 @@
++++
+title = "+तन्त्रसार"
+unicode_script = "devanagari"
++++
