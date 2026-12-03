@@ -1,0 +1,4 @@
++++
+title = "+चन्द्रज्ञानागम"
+unicode_script = "devanagari"
++++
