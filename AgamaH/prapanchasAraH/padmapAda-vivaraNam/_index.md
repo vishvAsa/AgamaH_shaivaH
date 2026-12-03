@@ -1,0 +1,10 @@
++++
+title = "+पद्मपादाचार्यः - प्रपञ्चसारविवरणम्"
+unicode_script = "devanagari"
++++
+
+
+<details><summary>पद्मपादाचार्यः (प्रपञ्चसारविवरणम्) - विस्तारः (द्रष्टुं नोद्यम्)</summary>
+
+Prapancasara Tantra Of Sankaracharya With Commentary By Padmapadacharya And Prayogakramadipika Ed By Atalananda Saraswati 1989 Delhi Motilal Banarasidass; ed. Atalananda Sarasvati; Motilal Banarsidass; 1989 ([Pramāṇa (`in.sampradaya.mantrasastra.nibandha.prapancasara!padmapada`)](https://indike.org/pramana/in.sampradaya.mantrasastra.nibandha.prapancasara!padmapada), Scan of a printed edition hosted by the Internet Archive (archive.org); the ancient text is in the public domain; the edition's own matter (introduction, notes) may be under copyright — shown with attribution).
+</details>
