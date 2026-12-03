@@ -1,0 +1,10 @@
++++
+title = "+सर्व-प्रस्तुतिः"
+unicode_script = "devanagari"
++++
+
+
+<details><summary>ज्ञानरत्नावली - विस्तारः (द्रष्टुं नोद्यम्)</summary>
+
+MS IFP T0231 ([Pramāṇa (`in.sampradaya.saiva.siddhanta.paddhati.samanya.jnanaratnavali`)](https://indike.org/pramana/in.sampradaya.saiva.siddhanta.paddhati.samanya.jnanaratnavali), Muktabodha Indological Research Institute, CC BY-NC 4.0; included with the Institute's permission (non-commercial, unaltered, credited)).
+</details>

@@ -1,0 +1,4 @@
++++
+title = "+कौमार"
+unicode_script = "devanagari"
++++
