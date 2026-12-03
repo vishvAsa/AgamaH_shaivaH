@@ -1,0 +1,2206 @@
++++
+title = "08 Bibliography & Indices"
+proofreader = ["Gemini 4 Hydrogen"]
++++
+
+[[P258]]
+
+## Bibliography
+
+### Manuscript Sources
+
+- *Abhinavagadā* by Satyanātha Yati. Paper manuscript, Bhandarkar Oriental Research Institute, *nāgarī* script, no. 707.
+- *Brahmamīmāṃsābhāṣya* by Śrīkaṇṭha. Paper manuscript, Oriental Research Institute in Mysore, *nāgarī* script, no. 2824/1.
+- *Mahābhāratatātparyarakṣā* by Paravastu Vedāntācārya. Paper manuscript, Government Oriental Manuscripts Library, *nāgarī* script, R6813.
+- *Paratattvaprakāśikā* by Vijayīndra. Copy of a palm-leaf manuscript, Adyar Library, *nāgarī* script, no. 816.
+- *Śivadarpaṇa* by Brahmavidyādhvarīndra. Paper transcript, Adyar Library, *nāgarī* script, T2861.
+- *Śivadarpaṇa* by Brahmavidyādhvarīndra. Paper transcript, Government Oriental Manuscripts Library, *nāgarī* script, R5496.
+- *Śivādvaitadarpaṇa* by Śivānubhava Śivācārya. Paper manuscript, Saraswati Bhavan Library, *nāgarī* script, no. 26704.
+- *Śivādvaitanirṇaya* by Nīlakaṇṭha Caturdhara. Palm-leaf manuscript, Saraswati Bhavan Library, *nāgarī* script, no. 51583.
+- *Śivādvaitanirṇaya* by Nīlakaṇṭha Caturdhara. Paper manuscript, Saraswati Bhavan Library, *nāgarī* script, no. 93201.
+
+### Reports and Catalogues
+
+- *Adyar Descriptive Catalogue of Sanskrit Manuscripts*, vol. 10 (Viśiṣṭādvaita and other Vedāntas), ed. Pandit V. Krishnamacharya. Adyar: The Adyar Library and Research Centre, 1960.
+- *Annual Report of the Mysore Archaeological Department of 1917*. Bangalore: Government Press, 1917.
+- *New Catalogus Catalogorum: An Alphabetical Register of Sanskrit and Allied Works and Authors*. Vols 1–39. Madras: University of Madras.
+- *Report on South Indian Epigraphy*, *G.O. No. 919, 29th July*. Madras: Government of Madras, 1912.
+
+### Sanskrit Sources
+
+- *Advaitavidyātilaka* of Samarapuṅgava Dīkṣita. *The Advaita Vidyātilakam by Śrī Samarapuṅgavadīkṣita with a commentary by Śrī Dharmayya Dīkṣita* (Part 1), ed. Gopī Nātha Kavirāja. Benares: Government Sanskrit Library, 1930.
+
+[[P259]]
+
+- *Amarakoṣa* of Amarasiṃha. *The Nāmalingānuśāsana (Amarakosha) of Amarasimha, with the commentary (Vyākhyāsudhā or Ramāśrami) of Bhānuji Dīkshit*, ed. Pandit Śivadatta of Jaypur. Bombay: Pāndurang Jāwajī, 1929.
+- *Ānandalaharī* of Appaya Dīkṣita. *Ananda Lahari (The Quintessence of Srikantha Bhashya) by Appayya Dikshita with his own commentary called Chandrika*. Srirangam: Sri Vani Vilas Press, 1908.
+- *Ānandalaharī* of Appaya Dīkṣita. *Anandalahari, Sivamahimakalika Stuti, Sivakarnamritam, Sri Ramayana Tatparyasarasamgraha Stotra, Bharatasarasangraha Stotra of Srimad Appayya Deekshitendra*, ed. Pandit Sri K. Ramachandra Sarma. Hyderabad: Srimad Appayya Deekshitendra Granthavali Prakasana Samiti, 1989.
+- *Aṇubhāṣya* of Vallabhācārya. *Aṇubhāṣya on the Brahmasūtra with the commentary Bhāṣyaprakāśa and the super-commentary Raśmi on the Bhāṣyaprakāśa*, ed. Mulchandra Tulsidas Teliwala, Vol. 1. Delhi: Akshaya Prakashan, 2005 (reprint of 1935–41).
+- *Anubhavasūtra* of Māyideva. *Anubhavasūtra of Srī Māyideva*. Mysore: Oriental Research Institute, 1983.
+- *Anubhūtiprakāśa* of Vidyāraṇya. *Anubhūthiprakāśa by Sri Vidyaranya Muni with Sruthisamyojini Tīkā by R. Muthukrishna Sastri*. Tiruchy: Advaitha Sabha, 1984.
+- *Aṣṭaprakaraṇa*. *Aṣṭaprakaraṇam*, ed. Pt. Śrī Vrajavallabha Dvivedī. Varanasi: Sampurnananda Sanskrit University, 1988.
+- *Avatāravādāvali* of Puruṣottama. *Avatāravādāvali, Part 1: Prahastavāda and Paṇḍitakarabhindipālavāda*, ed. V. H. Shastri. Shri Devakinandanacharya Grantharatnamala Part 2. Ahmedabad: Shuddhadwaita, 1928.
+- *Bhāratasārasaṃgrahastotra* of Appaya Dīkṣita. *Anandalahari, Sivamahimakalika Stuti, Sivakarnamritam, Sri Ramayana Tatparyasarasamgraha Stotra, Bharatasarasangraha Stotra of Srimad Appayya Deekshitendra*, ed. Pandit Sri K. Ramachandra Sarma. Hyderabad: Srimad Appayya Deekshitendra Granthavali Prakasana Samiti, 1989.
+- *Brahmasūtrabhāṣya* of Madhva. *Brahma Sutra Bhasya of Sri Madhvacharya with the commentary Tattva-Prakasika of Sri Jayatirtha and a gloss thereon Bhavadipa of Sri Raghavendratirtha*, ed. R.S. Panchamukhi. Vol. 1 (*prathamādhyāya*), 1980.
+- *Brahmasūtrabhāṣya* of Śaṅkara. See *Parimala*.
+- *Brahmatarkastava* of Appaya Dīkṣita. *Brahmatarkastavaḥ Pañcaratnastutiś ca*. Srirangam: Sri Vani Vilas Press, 1927.
+- *Caturmatasārasaṃgraha* of Appaya Dīkṣita. *Chaturmatasarasamgrahah: Nyayamuktavali, Nayamayukhamalika, Nayamanimala and Nayamanjari of Srimad Appayya Deekshitendra*, ed. Pullela Sri Ramachandrudu and Kambhampati Sitaramanjaneyulu. Hyderabad: Srimad Appayya Deekshitendra Granthavali Prakasana Samiti, 2000.
+- *Citramīmāṃsā* of Appaya Dīkṣita. *Citramīmāṃsā*. Kāvyamālā 38. Bombay: Nirnayasagar Press, 1941.
+- *Dhvanyāloka* of Ānandavardhana. *The Dhvanyāloka of Śrī Ānandavardhanāchārya with the Lochana and Bālapriyā Commentaries*. Benares: Chowkambha Sanskrit Series Office, 1940.
+- *Hariharādvaitabhūṣaṇa* of Bodhendra Sarasvatī. *Hariharādvaita Bhūsanam (with kārika) by Bodhendrasarasvatī*, ed. T. Chandrasekharan. Madras: Superintendent Government Press, 1954.
+- *Kāvyaprakāśa* of Mammaṭa. *Kāvyaprakāsha of Mammaṭa with English Translation*, ed. Ganganatha Jha. Varanasi: Bharatiya Vidya Prakahan, 1967.
+- *Khaṇḍanakhaṇḍakhādya* of Śrīharṣa. *Śrī Harsha’s* Khaṇḍanakhaṇḍakhādya *with the commentary* Khaṇḍanaphakkikāvibhajana *of Ānandapūrṇa with extracts from the* [[P260]] *commentaries of Chitsukha, Śaṅkara Miśra and Raghunātha*, ed. Pandit Lakshmana Sastri Dravida. Volume 1. Benares: Chowkhamba Sanskrit Series, 1914.
+- *Kriyāsāra* of Nīlakaṇṭha Śivācārya. *Kriyāsāra* (*paricchedadvayam*). Includes Nirvāṇamantrirāja’s *Sārasārasarvasvabhūṣaṇa*, ed. Mallikārjuna Śāstrī. Vīraśaivaliṅgi brāhmaṇadharmagranthamālā, no. 42. 1910.
+- *Kriyāsāra* of Nīlakaṇṭha Śivācārya. *The Kriyāsāra of Sri Nīlakaṇṭha Sivāchārya*, Vol.1, ed. Vidvan R. Ramasastri and Vidvan N.S. Venkatanathacharya. Mysore: Oriental Research Institute, 1954.
+- *Lakṣmītantra*. *Lakṣmī-tantra: A Pāñcarātra Āgama*, ed. Pandit V. Krishnamacharya. Adyar: The Adyar Library and Research Centre, 1975 (reprint of 1959).
+- *Liṅgadhāraṇacandrikā* of Nandikeśvara Śivācārya. *Liṅgadhāranachandrika by Nandikeshwar Shivacharya*, ed. Pt. Vrajavallabha Dwivedi. Varanasi: Jangamawadimath, 1988.
+- *Madhvamukhālaṃkāra* of Vanamālī Miśra. *The Madhvamukhālaṅkāra by Vanamāli Miśra*, ed. Narasinhacharya Varkhedkar. Benares: Princess of Wales Sarasvati Bhavana Texts, 1936.
+- *Madhvatantramukhamardana* of Appaya Dīkṣita. *Madhvatantramukhamardanam*, ed. Rāmanātha Dīkṣita. Varanasi: Rāmaghaṭṭastha Hitacintaka Mudraṇālaya, 1941.
+- *Mahānārāyaṇa Upaniṣad*. *The Mahānārāyaṇa-Upanishad of the Atharva-Veda with the Dīpikā of Nārāyaṇa*, ed. Colonel G. A. Jacob. Bombay: Government Central Book Depot, 1888.
+- *Mahānayaprakāśa* (anonymous). *Mahānayaprakāśa*, ed. K. Sāmbaśiva Śāstrī. Trivandrum Sanskrit Series 130, Citrodayamañjarī 19. Trivandrum, 1937.
+- *Naiṣkarmyasiddhi* of Sureśvara. *The Naiṣkarmyasiddhi of Sureśvarācārya with the Candrikā of Jñānottama*, ed. M. Hiriyanna. Poona: Oriental Research Institute, 1925.
+- *Nīlakaṇṭhavijayacampū* of Nīlakaṇṭha Dīkṣita. *Nīlakaṇṭhavijayacampū of Nīlakaṇṭha Dīkṣita*, ed. C. P. Ramaswami Aiyar, S. Kuppuswami Sastri, and N. Raghunathan. Madras: Sanskrit Education Society, 1972.
+- *Nyāyamauktikamālā* of Vijayīndra. Edited by members of the Satyatīrtha Foundation. Available online: https://archive.org/details/NyayamauktikamalaOfVijayendraBikshu/page/n7 (2010).
+- *Nyāyarakṣāmaṇi* of Appaya Dīkṣita. *Nyayarakshamani of Srimad Appayya Deekshithendra*, ed. S. R. Krishnamurthi Sastri, N. Ramakrishna Sastri, and P. Sri Ramachandrudu. Secunderabad: Srimad Appayya Deekshithendra Granthavali Prakasana Samithi, 1971.
+- *Nyāyasiddhāñjana* of Veṅkaṭanātha. *Nyāyasiddhāñjanam of Vedāntadesika*, ed. Śrī Nīlameghācārya. Varanasi: Dr Harish Chandra Mani Tripathi, 1996.
+- *Pañcapādikā* of Padmapāda. *The Pañchapādikā of Padmapāda*, ed. Rāmaśāstrī Bhāgavatāchārya, vol. II, part I (Sanskrit text). Benares: E. J. Lazarus & Co., 1891.
+- *Pañcaratnastuti* of Appaya Dīkṣita. *Collection of stotras by Srimad Appayya Dikshitendra with own commentaries*, eds. A. Ramakrishna Dikshithar and K. Ramachandra Sarma. Secunderabad: Srimad Appayya Dikshitendra granthavali Prakasana Samiti, pp. 209–18, 1980.
+- *Pāñcarātrarakṣā* of Veṅkaṭanātha. *Śrī Pāñcarātrarakṣā of Śrī Vedānta Deśika*, eds. Pandit M. Duraiswami Aiyangar and Pandit T. Venugopalacharya. Adyar: The Adyar Library and Research Centre, 1996.
+- *Paramasaṃhitā*. *Paramasamhita [of the Pancaratra]*. Gaekwad’s Oriental Series, No. 86. Baroda: Oriental Institute, 1940.
+- *Paramatabhaṅga* of Veṅkaṭanātha. *Paramata-bhangam with Deśikāsaya Prakāśa (commentary) by Vedāntavāvadūka Villivalam Vātsya Nārāyanāchārya Swāmy*, ed. Villivalam P. N. Krishnamachariar, Part 2. Madras: Villivalam P. N. Krishnamachariar, 1982.
+
+[[P261]]
+
+- *Pārāśaryavijaya* of Mahācārya. *Parasarya by Sri Ramanujacharya or Mahacharya*. Conjeeveram: Sudarsana Press, 1912.
+- *Parimala* of Appaya Dīkṣita. *The Brahmasūtra Śankara Bhāshya with the Commentaries Bhāmatī, Kalpataru and Parimala*, ed. Nurani Anantha Krishna Sastri. Bombay: Tukaram Javaji, 1917.
+- *Pauṣkarabhāṣya* of Umāpati Śivācārya. *Pauṣkarāgama (Jñānapāda) with the Bhāṣya of Umāpati Śivācārya*, ed. Ambalavana Navalar. Cidambaram, 1925.
+- *Pūrvottaramīmāṃsāvādanakṣatramālā* of Appaya Dīkṣita. *Purvottaramimamsavadana kshatramala by Appaya Dikshita*. Srirangam: Sri Vani Vilas Press, 1912.
+- *Rahasyatrayasāra* by Veṅkaṭanātha. *Srimad Vedanta Desika’s Srimad Rahasya Trayasara with Sara Vistara (Commentary)*. Vol. 1, ed. Sri Uttamur T. Viraraghavacharya. Madras: Ubhayavedāntagranthamālā, 1980.
+- *Ratnatrayaparīkṣā* of Appaya Dīkṣita. *The Ratnatrayapariksha by Sri Appayya Dikshita with his commentary*. Mysore: Seshadri Press, 1952.
+- *Ratnatrayaparīkṣā* of Śrīkaṇṭha, with Aghoraśivācārya’s *Ratnatrayollekhiṇī*. See *Aṣṭaprakaraṇa*, pp. 147–202.
+- *Śaivaparibhāṣā* of Śivāgrayogin. *Śaivaparibhāṣā of Śivāgrayogin*, ed. H. R. Rangaswamy Iyengar and R. Ramasastri. Oriental Research Institute Publications Sanskrit Series 90. Mysore: University of Mysore, 1950.
+- *Śaktiviśiṣṭādvaitatattvatrayavimarśa* of Dr Chandrashekhar Shivacharya Mahaswamiji. *Śaktiviśiṣṭādvaitatattvatrayavimarśaḥ*. Varanasi: Shaiva Bharati Shodha Pratishthanam, 1996.
+- *Saṃkṣepaśārīraka* of Sarvajñātman. *Sankshepa-Śārīraka by Sarvajnatma-muni with a gloss called Sārasangraha by Madhusudana Sarasvati*. Vol. 2, ed. Bhau Sastri Vajhe and P. Sitaram Sastri Kelkar. Benares: Chowkhamba Sanskrit Series, 1925.
+- *Śārīrakamīmāṃsābhāṣya* of Bhāskara. See Kato 2011.
+- *Śārīrakaśāstrārthadīpikā* of Raṅgarāmānuja. *Śrīśārīrakaśāstrārthadīpikā*, ed. V. N. Kṛṣṇamācārya. Kumbhaghoṇa: Śrīgopālavilāsamudrākṣaraśālā, 1915.
+- *Sarvasiddhāntasārāsāravivecana* of Vijayīndra. *Sri Sarvasiddhantasārāsāravivechanam* (Tenth Chapter), ed. M. S. Ranganathachar. Kurnool: Brindavanam Office Mantralayam, 1976.
+- *Sarvasiddhāntasārāsāravivecana* of Vijayīndra. *Sri Sarvasiddhantasārāsāravivechanam*, ed. M. S. Ranganathachar. Kurnool: Brindavanam Office Mantralayam, 1983.
+- *Śatadūṣaṇī* of Veṅkaṭanātha. *Śatadūṣaṇī* (with Hindi commentary by Ācārya Śivaprasāda Dvivedī). Vol. 1 (*prathamo bhāga*). Varanasi: Caukhambā Vidyā Bhavan, 2010.
+- *Siddhāntaleśasaṃgraha* of Appaya Dīkṣita. See Sastri 1937.
+- *Siddhāntaśikhāmaṇi* of Śivayogi Śivācārya. *Siddhanta Shikhamani with commentary*, ed. H. P. Malledevaru. Mysore: Oriental Research Institute, 1995.
+- *Śikhariṇīmālā* of Appaya Dīkṣita. *Śikhariṇīmālā tatkṛtaśivatattvavivekākhyavyākhyāsahitā*, ed. Harihara Śāstrin. Kumbhaghoṇa: Śrīvidyāmudrākṣaraśālā, 1895.
+- *Śivādvaitadarpaṇa* of Śivānubhava Śivācārya. *Śivādvaitadarpaṇa of Śivānubhava Śivācārya*, ed. Siddhabasava Śāstri with critical notes by Nīlakaṇṭha Śivācārya. Varanasi: Shaiva Bharati Shodha Pratishthaam, 1999.
+- *Śivādvaitamañjarī* of Svaprabhānanda Śivācārya. *Śivādvaitamañjarī by Svaprabhānanda Śivācārya*, ed. Candreśkharaśarmā Hiremaṭhaḥ. Varanasi: Jaṅgamavāḍīmaṭha, 1986.
+- *Śivādvaitaparibhāṣā* of Nīlakaṇṭha Śivācārya. *Śivādvaitaparibhāṣā by Nīlakaṇṭha Śivācārya*, ed. Candreśkharaśarmā Hiremaṭhaḥ. Varanasi: Jaṅgamavāḍīmaṭha, 1983.
+- *Śivādvaitaparyaṅkikā* of Nāgaliṅga. *Śivādvaitaparyaṅkikā by Nāgaliṅga*. Printed edition kept at the Oriental Research Institute of Mysore. First page missing.
+
+[[P262]]
+
+- *Śivakarṇāmṛta* of Appaya Dīkṣita. See *Bhāratasārasaṃgrahastotra*.
+- *Śivārkamaṇidīpikā* of Appaya Dīkṣita. *The Brahma Sūtra Bhāṣya of Śrīkaṇṭhācārya with the Commentary Śivārkamaṇi Dīpikā by the Famous Appaya Dīkṣita*, ed. R. Halasyanatha Sastri, 2 Vols, New Delhi: Nag Publishers, 1986 (reprint of 1908).
+- *Śrīkaṇṭhasamālocana* of Varadācārya. *Śrīkaṇṭhasamālocanam*. Mysore: Śrīmadvedāntadeśikavihārasabhāmudrākṣara, 1963.
+- *Śrutaprakāśikā* of Sudarśanasūri. *Brahmasutra Sribhashyam of Sri Ramanuja (with Srutaprakasika commentary of Srisudarsanasuri and Bhavaprakasika of Srirangaramanujamuni*). 2 Vols, ed. K. E. Devanathacharya. Chennai: Sri Nrisimhapriya Trust, 2006.
+- *Śrutisūktimālā* of Haradatta Śivācārya. Published by the South India Saiva Siddhanta Works Publishing Society. Tinnevelly/Madras, 1925.
+- *Śuddhādvaitamārtaṇḍa* of Giridhara. *Śuddhādvaitamārtaṇḍa by Goswāmī Śrī Giridharajee Māhārāj, with a commentary called Prakāśa by Sri Ramakrishna Bhaṭṭa*, ed. Ratna Gopal Bhaṭṭa. Benares: Chowkhamba Sanskrit Book Depot, 1906.
+- *Tātparyacandrikā* of Vyāsatīrtha. *Tātparyacandrikā*, ed. K. T. Pandurangi, 3 Vols, Bangalore: Dvaita Vedanta Studies and Research Foundation, 2000.
+- *Tātparyadīpikā* of Sudarśanasūri. *Vedārthasaṃgraha of Rāmānujamuni with the commentary Tātparyadīpikā of Śrīmatsudarśanabhaṭṭāraka*, ed. T. K. V. N. Sudarśanācārya. Tirupati: Sri Venkateshwara Devasthanams, 1953.
+- *Tattvamuktākalāpa* of Veṅkaṭanātha. *Tattvamuktakalapa of Srimad Vedantadesika with Commentary Sarvankasha*, ed. K. S. Varadacharya. Mysore: Arsha Grantha Prakashana, 2004.
+- *Tattvanirṇaya* of Vātsyavaradaguru. *Vātsya Varadagurus Tattvanirṇaya*. Teil 1: Kritische Textedition, ed. Sylvia Stark. Wien: Verlag Der Österreichischen Akademie Der Wissenschaften, 1990.
+- *Turīyaśivakhaṇḍana* of Vijayīndra. *Tureeyasivakhandanam by Sri Vijayeendratirtha Gurusarvabhouma*, ed. S. V. Bhimabhat and Raja S. Pavamanacharya. Sri Gurusarabhouma Samskrita Vidyapeetham, 1995.
+- *Varadarājastava* of Appaya Dīkṣita. *Varadarajastava with commentary by Appayya Dikshita*. Srirangam: Sri Vani Vilas Press, 1927.
+- *Vedārthasaṃgraha* of Rāmānuja. See van Buitenen 1956.
+- *Vīraśaivānandacandrikā* of Maritōṇṭadārya. *Vīraśaivānandacandrikā by Maritōṇṭadārya Śivayogi* (*vādakāṇḍa*), ed. Guruliṅgadevamahodaya. Varanasi: Hitacintakayantrālayādhipati, 1936.
+- *Vyāsatātparyanirṇaya* of Ayyaṇṇa Dīkṣita. *Vyāsatātparyanirṇayaḥ śrīmadvedānta siddhāntarahasyārthaprakāśanadhuraṃdhareṇa śrīmadayyaṇṇadīkṣitena viracitaḥ*, ed. Vidwan N. Ranganatha Sarma. Bangalore: Udayaprakāśana, 1995.
+- *Yādavābhyudaya* of Veṅkaṭanātha. *Yadavabhyudaya by Sriman Vedanta Desika with the commentary of Appayya Dikshita*, Vol. 1 (Cantos 1–4). Srirangam: Sri Vani Vilas Press, 1907.
+
+### Secondary Literature
+
+- Ayyangar, S. Krishnaswami (1986). *Sources of Vijayanagar History*. Delhi: Gian Publishing House.
+- Bader, Jonathan (2000). *Conquest of the Four Quarters: Traditional Accounts of the Life of Śaṅkara*. New Delhi: Aditya Prakashan.
+
+[[P263]]
+
+- Bahulikar, S. D. and B. N. Hebbar (2011). *Who Is the Supreme God: Viṣṇu or Śiva?* New Delhi: Bharatiya Granth Niketan.
+- Benson, James (2010). *Mīmāṃsānyāyasaṃgraha: A Compendium of the Principles of Mīmāṃsā*. Includes a critical edition and translation. Wiesbaden: Harrassowitz Verlag.
+- Bronkhorst, Johannes (2007). ‘Philosophy and Vedic Exegesis in the Mīmāṃsā.’ In Eli Franco and Karen Preisendanz (eds), *Beyond Orientalism: The Work of Wilhelm Halbfass and Its Impact on Indian and Cross-Cultural Studies*. New Delhi: Motilal Banarsidass Publishers, pp. 359–71.
+- Bronner, Yigal (2002). ‘What Is New and What Is *Navya*: Sanskrit Poetics on the Eve of Colonialism’, *Journal of Indian Philosophy* 30: 441–62.
+- Bronner, Yigal (2004). ‘Back to the Future: Appayya Dīkṣita’s *Kuvalayānanda* and the Rewriting of Sanskrit Poetics’, *Wiener Zeitschrift für die Kunde Südasiens* XLVIII: 47–79.
+- Bronner, Yigal (2007). ‘Singing to God, Educating the People: Appayya Dīkṣita and the Function of *Stotra*s’, *Journal of the American Oriental Society* 127 (2): 1–18.
+- Bronner, Yigal (2011). ‘A Text with a Thesis: The *Rāmāyaṇa* from Appayya Dīkṣita’s Receptive End’. In Yigal Bronner, Whitney Cox, and Lawrence McCrea (eds), *South Asian Texts in History: Critical Engagements with Sheldon Pollock*. Ann Arbor: Association for Asian Studies, pp. 45–63.
+- Bronner, Yigal (2015a). ‘The Power of Primacy and the Domination of the Injunction: Appayya Dīkṣita’s Two Personas in a Debate about Vedic Hermeneutics’, *The Journal of Hindu Studies* 8 (1): 111–23.
+- Bronner, Yigal (2015b). ‘South Meets North: Banaras from the Perspective of Appayya Dīkṣita’, *South Asian History and Culture* 6 (1): 10–31.
+- Bronner, Yigal (2016). ‘A Renaissance Man in Memory: Appayya Dīkṣita Through the Ages,’ *Journal of Indian Philosophy* 44: 11–39.
+- Bronner, Yigal and Shulman, David (2009). *‘Self-surrender’, ‘Peace’, ‘Compassion’, and ‘The Mission of the Goose’: Poems and Prayers from South India by Appayya Dīkṣita, Nīlakaṇṭha Dīkṣita and Vedānta Deśika*. New York: New York University Press / JJC.
+- Brunner, Hélène (1992). ‘Jñāna and Kriyā: Relation between Theory and Practice in the Śaivāgamas’. In T. Goudriaan (ed.), *Ritual and Speculation in Early Tantrism. Studies in Honour of André Padoux*. Albany: State University of New York Press, pp. 1–59.
+- Chandra Shobhi, Prithvi Datta (2005). *Pre-modern Communities and Modern Histories: Narrating Vīraśaiva and Lingayat Selves*. Doctoral dissertation, University of Chicago.
+- Charumathy, V. (1999). *Brahmavidyāvijaya of Śrī Mahācārya*. Doctoral dissertation, University of Madras.
+- Chaudhuri, Roma (1959). *Doctrine of Srikantha (Vol. 2): Srikantha-Bhasya or Commentary of Srikantha on the Brahma-sutras*. Calcutta: Pracyavani Research Press.
+- Chaudhuri, Roma (1962). *Doctrine of Srikantha (Vol. 1): Doctrine of Srikantha and Other Monotheistic Schools of the Vedānta*. Calcutta: Pracyavani Research Press.
+- Chintamani, T. R. (1927). ‘The Date of Śrīkaṇṭha and His *Brahmamīmāṃsā*,’ *Journal of Oriental Research (Madras)* 1: 67–76.
+- Clark, Matthew (2006). *The Daśanāmī-Saṃnyāsīs: The Integration of Ascetic Lineages into an Order*. Leiden/Boston: Brill.
+- Clooney, Francis X. (1992). ‘Binding the Text: Vedānta as Philosophy and Commentary’. In J. R. Timm (ed.), *Texts in Context: Traditional Hermeneutics in South Asia*. Albany: State University of New York Press, pp. 47–68.
+- Clooney, Francis X. (1994). ‘The Principle of *upasaṃhāra* and the Development of Vedānta as an Uttara Mīmāṃsā’. In R. C. Dwivedi (ed.), *Studies in Mīmāṃsā: Dr. Mandan Mishra Felicitation Volume*. New Delhi: Motilal Banarsidass, pp. 279–97.
+
+[[P264]]
+
+- Colas-Chauhan, Usha (2007). *Umāpati’s Commentary on the Pauṣkaratantra. Chapter 7: Pramāṇa*. Delhi: Sri Satguru Publications.
+- Cox, Whitney (2006). *Making a Tantra in Medieval South India. The Mahārthamañjarī and the Textual Culture of Cōḻa Cidambaram*. Doctoral dissertation, University of Chicago.
+- Cox, Whitney (2017). *Modes of Philology in Medieval South India*. Leiden/Boston: Brill.
+- Czerniak-Drożdżowicz, Marzenna (2003). *Pāñcarātra Scripture in the Process of Change: A Study of the Paramasaṃhitā*. Vienna: Institute for South Asian, Tibetan and Buddhist Studies, University of Vienna.
+- Dasgupta, Surendranath (1991) [1922]. *A History of Indian Philosophy: The Southern Schools of Śaivism* (Vol. 5). New Delhi: Motilal Banarsidass Publishers.
+- Deshpande, Madhav M. (2016). ‘Appayya Dīkṣita and the Lineage of Bhaṭṭoji Dīkṣita’, *Journal of Indian Philosophy* 44: 115–24.
+- Duquette, Jonathan (2009). ‘*Anyathākhyāti*: A Critique by Appaya Dīkṣita in the *Parimala*’, *Journal of Indian Philosophy* 37: 331–47.
+- Duquette, Jonathan (2015a). ‘Is Śivādvaita Vedānta a Saiddhāntika School? *Pariṇāmavāda* in the *Brahmamīmāṃsābhāṣya*’, *Journal of Hindu Studies* 8 (1): 16–43.
+- Duquette, Jonathan (2015b). ‘Tradition, Identity and Scriptural Authority: Religious Inclusivism in the Writings of an Early Modern Sanskrit Intellectual’, *Religions of South Asia* 9(3): 265–89.
+- Duquette, Jonathan (2016a). ‘Reading Non-Dualism in Śivādvaita Vedānta: An Argument from the *Śivādvaitanirṇaya* in Light of the *Śivārkamaṇidīpikā*’, *Journal of Indian Philosophy* 44 (1): 67–79.
+- Duquette, Jonathan (2016b). ‘On Appaya Dīkṣita’s Engagement with Vyāsatīrtha’s *Tarkatāṇḍava*’, *Journal of Indological Studies* 28: 1–23.
+- Duquette, Jonathan (2020a). ‘Editing for Religious Purposes: The Case of the *Kriyāsāra*’. In Cristina Pecchia (ed.), *Editing Sanskrit Texts: Practices, Methods and Dynamics in Premodern and Modern South Asia*. Vienna: Austrian Academy of Sciences Press. Forthcoming.
+- Duquette, Jonathan (2020b). ‘Navya-Nyāya in the Late Vijayanagara Period: Appaya Dīkṣita’s Revision of Gaṅgeśa’s *īśvarānumāna*’, *Journal of Indian Philosophy*. Forthcoming.
+- Duquette, Jonathan (2020c). ‘On the Reception of Rāmānuja’s School in Śivādvaita Vedānta’. In Elisa Freschi and Marcus Schmücker (eds), *One God, One Śāstra: Philosophical Developments Towards and Within Viśiṣṭādvaita Vedānta Between Nāthamuni and Veṅkaṭanātha*. Austrian Academy of Sciences Press, Vienna. Forthcoming.
+- Filliozat, Vasundhara (2001). *Kālāmukha and Pāśupata Temples in Dharwar*. Chennai: The Kuppuswami Sastri Research Institute.
+- Fisher, Elaine M. (2013). *A New Public Theology: Sanskrit and Society in Seventeenth-century South India*. Doctoral dissertation, Columbia University.
+- Fisher, Elaine M. (2017a). ‘Remaking South Indian Śaivism: Greater Śaiva Advaita and the Legacy of the Śaktiviśiṣṭādvaita Vīraśaiva Tradition’, *International Journal of Hindu Studies* 21(3): 319–44.
+- Fisher, Elaine M. (2017b). *Hindu Pluralism: Religion and the Public Sphere in Early Modern South India*. Oakland: University of California Press.
+- Fisher, Elaine M. (2018). ‘A Microhistory of a South Indian Monastery: The Hooli Bṛhanmaṭha and the History of Sanskritic Vīraśaivism’, *Journal of South Asian Intellectual History* 1(1): 1–35.
+
+[[P265]]
+
+- Galewicz, Cezary (2009). *A Commentator in Service of the Empire: Sāyaṇa and the Royal Project of Commenting on the Whole of the Veda*. Wien: Publications of the De Nobili Research Library.
+- Gerow, Edwin (2001). *The Vṛttivārttika or Commentary on the Functions of Words of Appaya Dīkṣita*. Includes critical edition and translation. In collaboration with H. V. Nāgarāja Rao. New Haven: American Oriental Society.
+- Gonda, Jan (1977). *Medieval Religious Literature in Sanskrit*. Second volume (fasc.1) of *A History of Indian Literature*. Edited by Jan Gonda. Wiesbaden: Otto Harrassowitz.
+- Goodall, Dominic (1998). *Bhaṭṭa Rāmakaṇṭha’s Commentary on the Kiraṇatantra*. Vol. 1. Pondichery: Institut Français de Pondichéry/École Française d’Extrême-Orient.
+- Goodall, Dominic (2004). *The Parākhyatantra: A Scripture of the Śaiva Siddhānta*. Pondichery: Institut Français de Pondichéry/École Française d’Extrême-Orient.
+- Gotszorg, Gilles (1993). *Traduction du texte sanskrit d’Appaya Dīkṣita intitulé* Siddhāntaleśasaṃgraha: *Compendium de morceaux choisis des thèses de l’Advaita Vedānta*. Doctoral dissertation, Université de Lille III (Lille).
+- Gupta, Sanjukta (2006). *Advaita Vedānta and Vaiṣṇavism: The Philosophy of Madhusūdana Sarasvatī*. London/New York: Routledge.
+- Hacker, Paul (1995). ‘Aspects of Neo-Hinduism as Contrasted with Surviving Traditional Hinduism’. In W. Halbfass (ed.), *Philology and Confrontation: Paul Hacker on Traditional and Modern Vedānta*. Albany: State University of New York Press, pp. 229–55.
+- Halbfass, Wilhelm (1990). *India and Europe: An Essay in Philosophical Understanding*. Delhi: Motilal Banarsidass Publishers.
+- Hultzsch, E. (1896). *Reports on Sanskrit Manuscripts in Southern India*. Vol. II. Madras: Government Press.
+- Janaki, S. S. (1986). *Mudrālakshaṇam*. Dharmapuram: International Institute of Saiva Siddhanta Research.
+- Joshi, D. G. (1966). *Appayya Dīkṣita: His Life and His Vedāntic Writings*. Doctoral dissertation, University of Poona.
+- Kane, Pandurang (1930). *History of Dharmaśāstra (Ancient and Medieval Religious and Civil Law)*. Poona: Bhandarkar Oriental Research Institute.
+- Karmarkar, R. D. (1959). *Śrībhāṣya of Rāmānuja*. Part 1. University of Poona Sanskrit and Prakrit Series, Vol. 1. Includes an edition and translation. Poona: University of Poona.
+- Kato, Takahiro (2011). *The First Two Chapters of Bhāskara’s* Śārīrakamīmāṃsābhāṣya. *Critically edited with an introduction, notes and an appendix*. Doctoral dissertation, Martin-Luther-Universität.
+- Kittel F. (1875). *Nāgavarma’s Canarese Prosody*. Mangalore: Basel Mission Book & Tract Depository.
+- Krishnamachariar, M. (1937). *History of Classical Sanskrit Literature*. Madras: Tirumalai-Tirupati Devasthanams Press.
+- Lalitamba, K. (1976). *Vīraśaivism in Āndhra*. Guntur: P. R. Krishnamurty.
+- Lorenzen, David N. (1991) [1972]. *The Kāpālikas and Kālāmukhas: Two Lost Śaivite Sects*. Delhi: Motilal Banarsidass Publishers.
+- Mahalinga Sastri, Y. (1929). ‘More about the Age and Life of Śrīmad Appayya Dīkṣita’, *The Journal of Oriental Research (Madras)* 3 (1): 140–60.
+- Malkovsky, Bradley J. (2001). *The Role of Divine Grace in the Soteriology of Śaṃkarācārya*. Leiden/Boston/Köln: Brill.
+- Marlewicz, H. (2007). ‘The Question of the Unity of *karmakāṇḍa* and *jñānakāṇḍa* according to Rāmānuja’. In G. Oberhammer (ed.), *Studies in Hinduism IV*. Wien: Verlag der Österreichischen Akademie der Wissenschaften, pp. 75–88.
+
+[[P266]]
+
+- McCrea, Lawrence (2008). ‘Playing with the System: Fragmentation and Individualization in Late Pre-colonial Mīmāṃsā’, *Journal of Indian Philosophy* 36: 575–85.
+- McCrea, Lawrence (2015a). ‘Over When it’s Over: Vyāsatīrtha’s Hermeneutic Inversion’, *The Journal of Hindu Studies* 8 (1): 97–110.
+- McCrea, Lawrence (2015b). ‘Freed by the Weight of History: Polemic and Doxography in Sixteenth Century Vedānta’, *South Asian History and Culture* 6(1): 87–101.
+- McCrea, Lawrence (2016). ‘Appayyadīkṣita’s Invention of Śrīkaṇṭha’s Vedānta’, *Journal of Indian Philosophy* 44: 81–94.
+- Mesquita, Roque (1973). ‘Yāmunamuni: Leben, Datierung und Werke’, *Wiener Zeitschrift für die Kunde Südasiens* 17: 173–93.
+- Mesquita, Roque (2000). *Madhva’s Unknown Literary Sources: Some Observations*. New Delhi: Aditya Prakashan.
+- Minkowski, Christopher (2010). ‘I’ll Wash Out Your Mouth with My Boot: A Guide to Philological Argument in Mughal-Era Banaras’. In Sheldon Pollock (ed.), *Epic and Argument in Sanskrit Literary History: Essays in Honor of Robert P. Goldman*. Delhi: Manohar, pp. 117–41.
+- Minkowski, Christopher (2011). ‘Advaita Vedānta in Early Modern History’, *South Asian History and Culture* 2 (2): 205–31.
+- Minkowski, Christopher (2014). ‘Appayya’s Vedānta and Nīlakaṇṭha’s *Vedāntakataka*’, *Journal of Indian Philosophy* 44: 95–114.
+- Minkowski, Christopher (2016). ‘*Apūrvaṃ pāṇḍityam:* On Appayya Dīkṣita’s Singular Life’, *Journal of Indian Philosophy* 44: 1–10.
+- Minkowski, Christopher (2017). ‘Nīlakaṇṭha Caturdhara and Appayya’s *Bhāratasārasaṅgrahastotra*’, *The Journal of Oriental Research* (Madras), Vol. LXXXVIII–XC: 187–98.
+- Minkowski, Christopher (2018). ‘An Early Modern Account of the Views of the Miśras’, *Journal of Indian Philosophy* 46: 889–933.
+- Mudaliar, K. Vajravelu (1985). *Śivajñāna Māpādiyam*. Includes an annotated translation. Madurai: Madurai Kamaraj University.
+- Okita, Kiyokazu (2016). ‘Quotation, Quarrel and Controversy in Early Modern South Asia: Appayya Dīkṣita and Jīva Gosvāmī on Madhva’s Untraceable Citations’. In Elisa Freschi and Philipp A. Maas (eds), *Adaptive Reuse: Aspects of Creativity in South Asian Cultural History*. Abhandlungen für die Kunde des Morgenlandes, Harrassowitz Verlag, pp. 259–93.
+- Olivelle, Patrick (1986). *Renunciation in Hinduism: A Medieval Debate. Vol. 1: The Debate and the Advaita Argument*. Vienna: Publications of the De Nobili Research Library 13.
+- Olivelle, Patrick (1993). *The Āśrama System: The History and Hermeneutics of a Religious Institution*. New York/Oxford: Oxford University Press.
+- Parpola, Asko (1981). ‘On the Formation of the Mīmāṃsā and the Problems Concerning Jaimini, with Particular Reference to the Teacher Quotations and the Vedic Schools’. Part I. *Wiener Zeitschrift für die Kunde Südasiens und Archiv für Indische Philosophie* 25: 145–77.
+- Pollock, Sheldon (2004). ‘The Meaning of *Dharma* and the Relationship of the Two Mīmāṃsās: Appayya Dīkṣita’s “Discourse on the Refutation of a Unified Knowledge System of Pūrvamīmāṃsā and Uttaramīmāṃsā”’, *Journal of Indian Philosophy* 32: 769–811.
+- Radhakrishnan, Sarvepalli (1954). *The Hindu View of Life*. London: Allen & Unwin.
+- Raghavan, V. K. S. N. (1979). *History of Viśiṣṭādvaita Literature*. Delhi: Ajanta Publications.
+- Ramesan, N. (1972). *Sri Appayya Diksita*. Hyderabad: Srimad Appayya Dikshitendra Granthavali Prakasana Samithi.
+
+[[P267]]
+
+- Rao, Ajay (2011). ‘A New Perspective on the Royal Rāma Cult at Vijayanagara’. In Yigal Bronner, Whitney Cox, and Lawrence McCrea (eds), *South Asian Texts in History: Critical Engagements with Sheldon Pollock*. Ann Harbor: Association for Asian Studies, pp. 25–44.
+- Rao, Ajay (2015). *Re-figuring the Rāmāyaṇa as Theology: A History of Reception in Premodern India*. London/New York: Routledge.
+- Rao, Ajay (2016). ‘The Vaiṣṇava Writings of a Śaiva Intellectual’, *Journal of Indian Philosophy* 44 (1): 41–65.
+- Rao, Hayavadana C. (1936). *The Śrīkara Bhāshya being the Vīrasaiva Commentary on the Vedānta-sūtras by Śrīpati*. Vol. 1. Bangalore: Bangalore Press.
+- Rao, Velcheru Narayana (1990). *Śiva’s Warriors: The Basava Purāṇa of Pālkuriki Somanātha*. Princeton: Princeton University Press.
+- Rastelli, Marion (2003). ‘The Ekāyanaveda in the Pāñcarātra Tradition’. Paper read at the 12th World Sanskrit Conference in Helsinki, July 2003.
+- Rastelli, Marion (forthcoming). ‘On the “Reappearance” of the Ekāyanaveda in South India’. In Elisa Freschi and Marcus Schmücker (eds), *One God, One Śāstra: Philosophical Developments Towards and Within Viśiṣṭādvaita Vedānta between Nāthamuni and Veṅkaṭanātha*. Vienna: Austrian Academy of Sciences Press.
+- Rice, E. P. (1921). *A History of Kanarese Literature*. London: Oxford University Press.
+- Rigopoulos, Antonio (1998). *Dattātreya, The Immortal Guru, Yogin, and Avatāra: A Study of the Transformative and Inclusive Character of a Multi-Faceted Hindu Deity*. Albany: State University of New York Press.
+- Ripepi, Tiziana (1997). ‘On Maritōṇṭadārya and Other Tōṇṭadāryas: Who is the Author of *Kaivalyasāra*? An Attribution Problem Concerning a Vīraśaiva Text in Sanskrit’, *Rivista degli studi orientali* 71, Fasc. 1/4, pp. 169–83.
+- Rocher, Ludo (1986). *The Purāṇas*. Second volume (fasc. 3) of a *History of Indian Literature*, ed. Jan Gonda. Wiesbaden: Otto Harrassowitz.
+- Sakhare, M. R. (1942). *Liṅgadhāranachandrikā of Nandikeshwara (with translation and full notes)*. Belgaum: Mahavir Press.
+- Sanderson, Alexis (1992). ‘The Doctrine of the Mālinīvijayottaratantra’. In T. Goudriaan (ed.), *Ritual and Speculation in Early Tantrism. Studies in Honour of André Padoux*. Albany: State University of New York Press, pp. 281–312.
+- Sanderson, Alexis (1993). *An Outline of Brahmanism (ca. 900 C.E.)*. Lecture delivered in All Souls College (Michaelmas Term 1993).
+- Sanderson, Alexis (2006). ‘The Date of Sadyojyotis and Bṛhaspati,’ *Cracow Indological Studies* VII: 39–91.
+- Sanderson, Alexis (2014). ‘The Śaiva Literature’, *Journal of Indological Studies* 24/25: 1–113.
+- Sastri, K. A. Nilakantha (1963). *Development of Religion in South India*. Bombay-Calcutta-Madras-New Delhi: Orient Longmans.
+- Sastri, Subrahmanya (1948). *Varivasyārahasya of Śrī Bhāskararāya*. Includes an edition and translation. Adyar: The Adyar Library Series.
+- Sastri, Suryanarayana S. (1929). *Śivadvaita nirnaya: An Inquiry into the System of Śrīkaṇṭha*. Madras: University of Madras. Includes as well Sastri’s own edition of the *Śivādvaitanirṇaya*.
+- Sastri, Suryanarayana S. (1930). *The Śivādvaita of Śrīkaṇṭha*. Madras: University of Madras.
+- Sastri, Suryanarayana S. (1935). *The Siddhāntaleśasaṅgraha of Appayya Dīkṣita*. Vol. 1: Translation. Madras: University of Madras.
+- Sastri, Suryanarayana S. (1937). *The Siddhāntaleśasaṅgraha of Appayya Dīkṣita*. Vol. 2: Roman and Sanskrit Texts. Madras: University of Madras.
+
+[[P268]]
+
+- Schouten, J. P. (1995). *Revolution of the Mystics: On the Social Aspects of Vīraśaivism*. Delhi: Motilal Banarsidass Publishers.
+- Sharma, B. N. K. (1981). *History of the Dvaita School of Vedānta and its Literature*. New Delhi: Motilal Banarsidass Publishers.
+- Shastri, A. D. (1961). *Puruṣottamajī: A Study*. Doctoral dissertation, Maharaja Sayajirao University of Baroda.
+- Silburn, Lilian (1968). *La Mahārthamañjarī de Maheśvarānanda avec des extraits du Parimala*. Paris: Éditions E. de Boccard.
+- Sivaraman, Krishna (1973). *Śaivism in Philosophical Perspective: A Study of Formative Concepts, Problems and Methods of Śaiva Siddhānta*. Delhi: Motilal Banarsidass Publishers.
+- Sivaraman, Krishna (1989). ‘The Śivādvaita of Śrīkaṇṭha: Spirit as the Inner Space within the Heart.’ In Krishna Sivaraman (ed.), *Hindu Spirituality: Vedas through Vedānta*. New York: Crossroad, pp. 275–98.
+- Smith, Frederick M. (2005). ‘The Hierarchy of Philosophical Systems According to Vallabhācārya’, *Journal of Indian Philosophy* 33: 421–53.
+- Stoker, Valerie (2016). *Polemics and Patronage in the City of Victory: Vyasatirtha, Hindu Sectarianism, and the Sixteenth-Century Vijayanagara Court*. Oakland: University of California Press.
+- Torella, Raffaele (2013). *The* Īśvarapratyabhijñākārikā *of Utpaladeva with the author’s* Vṛtti. *Critical edition and annotated translation*. Delhi: Motilal Banarsidass Publishers.
+- Tubb, Gary (1991). ‘Śāntarasa in the *Mahābhārata*.’ In Arvind Sharma (ed.), *Essays on the Mahābhārata*. Leiden: Brill, pp. 171–203.
+- van Buitenen, J. A. B. (1956). *Rāmānuja’s Vedārthasaṃgraha*. Includes an introduction, critical edition and annotated translation. Poona: Deccan College Postgraduate and Research Institute.
+- van Buitenen, J. A. B. (1971). *Yāmuna’s Āgama Prāmāṇyam or Treatise on the Validity of Pāñcarātra*. Includes Sanskrit text and English translation. Madras: Ramanuja Research Society.
+- Varenne, Jean. (1960). *La Mahā Nārāyaṇa Upaniṣad*. Paris: Éditions E. de Boccard.
+- Veezhinathan, N. (1972). *The Saṃkṣepaśārīraka of Sarvajñātman*. Includes an introduction, edition and translation. Chennai: University of Madras.
+- Verghese, A. (1995). *Religious Traditions at Vijayanagara as Revealed Through Its Monuments*. New Delhi: American Institute of Indian Studies.
+- Williams, Michael (2014). ‘Mādhva Vedānta at the Turn of the Early Modern Period: Vyāsatīrtha and the Navya-Naiyāyikas’, *International Journal of Hindu Studies* 18(2): 119–52.
+
+[[P269]]
+
+[[P270]]
+
+## Index Locorum
+
+The numbers in parentheses are the page numbers in the book where the work is quoted. The asterisk indicates that the work was composed by Appaya Dīkṣita.
+
+- *Advaitavidyātilaka* pp. 2–3 (200)
+  - p. 3 (201)
+- *Āgamaprāmāṇya* p. 45 (164)
+  - p. 52 (163)
+  - p. 60 (164)
+  - p. 62 (163)
+  - pp. 78–9 (170)
+- *Amarakośa* 3.3.583 (54)
+- *Ānandalaharī*\* p. 1 (140)
+  - p. 2 (141, 241)
+  - p. 15 (142)
+  - p. 17 (143)
+  - p. 64 (144)
+  - p. 66 (145)
+  - p. 112 (147)
+  - p. 119 (148)
+  - p. 144 (149–50)
+  - p. 149 (150–1)
+- *Anubhavasūtra* 1.4 (23)
+  - 1.7 (23)
+  - 1.23 (23)
+  - 1.25 (24)
+  - 1.30 (24)
+  - 1.27–8 (23)
+  - 2.11 (23)
+  - 2.32 (25)
+  - 8.76 (24)
+  - 8.80 (23)
+- *Anubhūtiprakāśa* 6.84–6 (103)
+- *Avatāravādāvalī* p. 81 (186)
+  - p. 233 (187)
+  - p. 246 (187)
+  - p. 263 (188)
+- *Bhagavadgītā* 15.4 (64)
+- *Bhāmatī* ad BS 1.1.1 (52)
+  - ad BS 1.1.5 (143)
+- *Bhāratasārasaṃgrahastotra*\* p. 334 (62)
+  - p. 340 (33, 60)
+  - p. 356 (65)
+  - p. 360 (65)
+- *Bhāṣyaprakāśa* ad BS 1.1.1 (13, 20)
+  - ad BS 1.1.4 (13)
+- *Bhāvaprakāśikā* ad BS 1.4.28 (195)
+- BMB v. 1, (90)
+  - v. 2 (79)
+  - v. 5 (120, 197)
+  - ad BS 1.1.1 (20, 156)
+  - ad BS 1.1.2 (78, 80, 127–8)
+  - ad BS 1.1.5 (6)
+  - ad BS 1.1.16 (238, 240–1)
+  - ad BS 1.2.1 (15, 78, 80)
+  - ad BS 1.2.4-5 (67)
+  - ad BS 1.2.9 (15, 80)
+  - ad BS 1.3.13 (93)
+  - ad BS 1.3.23 (66)
+  - ad BS 1.4.27 (13)
+  - ad BS 2.1.14 (27, 78, 85)
+  - ad BS 2.1.22 (76, 85, 96, 244)
+  - ad BS 2.2.38 (16, 109)
+  - ad BS 2.2.42 (161–2)
+  - ad BS 3.2.16 (16)
+  - ad BS 3.2.26-8 (243)
+  - ad BS 3.3.38 (89)
+  - ad BS 4.4.17 (15)
+- BS 1.1.1 (20, 152–7, 182)
+  - 1.1.2 (78, 127–8)
+  - 1.1.3 (123, 127–8)
+  - 1.1.4 (241–2)
+  - 1.2.23 (42)
+  - 1.3.21 (123)
+  - 2.1.30 (123)
+  - 2.2.42 (123–4, 161)
+  - 3.2.40 (159)
+  - 4.4.22 (156)
+- *Brahmasūtrabhāṣya* (Madhva) ad BS 1.1.1 (97)
+- *Brahmatarkastava*\* introductory verse (51)
+  - concluding verse (59)
+- *Brahmatarkastavavivaraṇa*\* ad v. 1 (51–2)
+  - ad v. 3 (53)
+  - ad v. 5 (54)
+
+[[P271]]
+
+- *Brahmatarkastavavivaraṇa*\* (*cont.*)
+  - ad v. 21 (56)
+  - ad v. 36 (57)
+- *Bṛhadāraṇyaka Upaniṣad* 4.4.22 (105)
+- *Bhūṣaṇa* pp. 60–4 (242)
+- *Caṇḍamāruta* p. 88 (194)
+- *Caturmatasārasaṃgraha*\* p. 57 (74)
+  - p. 140 (196)
+  - p. 234 (171)
+- ChU 8.1.1 (87)
+  - 8.4.1 (93)
+  - 8.7.1 (42, 93)
+- *Citramīmāṃsā*\* p. 4 (62)
+- *Dhvanyāloka* 1.4 (61)
+- *Hariharādvaitabhūṣaṇa* p. 1 (221)
+- *Īśvarapratyabhijñākārikā* 1.5.7 (15, 83)
+- *Kāśikā* (Sucaritamiśra) ad MS 1.1.1 (122)
+- *Kaṭha Upaniṣad* 1.2.23 (103)
+  - 4.5 (38)
+- *Kāvyādarśa* 1.51 (230)
+- *Kāvyaprakāśa* pp. 5, 7 (61)
+- *Khaṇḍanakhaṇḍakhādya* p. 224 (102)
+- *Kiraṇatantra* 2.26ab (112)
+- *Kriyāsāra* [ed. 1954] p. 13, vs. 31d–32 (29)
+  - p. 13, v. 33 (29)
+  - p. 18, vs. 93cd–94ab (207)
+  - p. 19, v. 100 (29)
+  - p. 28, vs. 219–22 (241)
+  - p. 48, 445-6 (243–4)
+  - p. 115, v. 607 (243)
+- *Lakṣmītantra* 15.9 (142)
+- *Liṅgadhāraṇacandrikā* pp. 41–2 (237)
+  - p. 42 (238)
+  - p. 237 (238)
+- *Madhvamatavidhvaṃsana*\* ad v. 1 (99, 224, 232)
+  - ad v. 15 (33)
+  - ad v. 51 (222)
+- MBh 1.1.66 (50)
+  - 12.337.59 (166)
+  - 14.16.5–7 (63)
+- *Mahānārāyaṇa Upaniṣad* 11.1–2 (188)
+  - 11.13 (90)
+- *Mahānayaprakāśa* 1.15–16a (26)
+- MS 1.1.1 (20, 153, 155–7, 182)
+  - 2.1.46 (154)
+  - 12.2.33 (121)
+- *Mokṣakārikā* 111 (76)
+- MU 3.2.3 (103)
+- *Naiṣkarmyasiddhi* p. 204 (57)
+- *Nīlakaṇṭhavijayacampū* 1.3 (4)
+- *Nyāyamauktikamālā* p. 32 (182)
+- *Nyāyarakṣāmaṇi*\* v. 8 (58)
+  - p. 194 (77)
+- *Nyāyasiddhāñjana* p. 490 (142–3),
+  - p. 491 (143)
+- *Pañcapādikā* p. 82 (232)
+- *Pañcaratnastuti*\* p. 210 (139)
+  - p. 214 (139)
+- *Pāñcarātrarakṣā* p. 43 (166–7)
+- PāS 7.1.39 (50)
+- *Paramasaṃhitā* 2.19 (162)
+- *Paramatabhaṅga* p. 87 (13, 29)
+- *Pārāśaryavijaya* ad BS 1.1.1 (194)
+- *Parimala*\* ad BS 2.2.42 (169–70)
+  - ad BS 2.2.45 (73)
+- *Pauṣkarabhāṣya* p. 10 (16)
+- *Pauṣkaratantra* (=*Pauṣkarāgama*)
+  - vs. 4cd–5ab, *vidyāpāda* (112)
+  - v. 30, *vidyāpāda* (111)
+- *Praśna Upaniṣad* 5.5 (91)
+- *Pūrvottaramīmāṃsāvādanakṣatramālā*\* p. 238 (159)
+- *Rahasyatrayasāra* p. 218 (192)
+- *Rāmāyaṇatātparyasārasaṃgrahastotra* ad v. 20 (62)
+- RTP\* concluding verse (131)
+  - v. 1 (134)
+  - vs. 3–4 (136)
+  - ad v. 4 (138)
+  - ad v. 8 (131)
+- *Ratnatrayaparīkṣā* (Śrīkaṇṭha) v. 2 (131)
+  - vs. 302cd–303ab (135)
+  - vs. 303cd–304ab (135)
+  - vs. 304cd–305ab (135)
+- *Ratnatrayollekhinī* p. 199 (135)
+- *Śaivaparibhāṣā* 1.41 (109)
+  - 2.15 (113)
+  - 2.22 (114)
+- *Śaktiviśiṣṭādvaitatattvatrayavimarśa* p. 18 (214)
+  - p. 19 (215–16)
+  - p. 33 (216)
+- *Saṃkṣepaśārīraka* 2.60–1 (88)
+  - 3.228 (147–8)
+  - 3.229 (148)
+  - *phalaśruti* (58)
+
+[[P272]]
+
+- *Sārasaṃgraha* p. 283 (149)
+- *Śārīrakamīmāṃsābhāṣya* ad BS 1.4.22 (243)
+  - ad BS 2.3.42 (243)
+- *Śārīrakaśāstrārthadīpikā* ad BS 1.1.21 (196)
+- *Sarvasiddhāntasārāsāravivecana*
+  - pp. 3–4 (177–8)
+  - p. 41 (20, 177)
+- *Siddhāntaleśasaṃgraha*\* p. 1 (58, 221)
+  - p. 11 (105)
+  - p. 17 (84)
+- *Siddhāntaśikhāmaṇi* opening verse (26)
+  - p. 5 (25)
+  - p. 21 (25)
+  - p. 75 (25)
+  - p. 293 (25)
+  - p. 391 (25)
+  - p. 533 (25)
+- *Śikhariṇīmālā*\* 4 (34)
+  - 12 (40)
+  - 13 (40)
+  - 46 (36)
+  - 61 (37)
+- *Śivādvaitadarpaṇa* p. 1 (239)
+  - p. 22 (213–4)
+- *Śivādvaitanirṇaya*\* p. 3 (86)
+  - p. 49 (88)
+  - p. 62 (94)
+  - p. 63 (95)
+  - pp. 95–6 (97)
+- *Śivādvaitaparibhāṣā* p. 10 (215)
+  - p. 38 (215)
+  - p. 39 (214)
+- *Śivādvaitaparyaṅkikā* p. 4 (211)
+  - p. 19 (29)
+  - pp. 25–6 (212)
+- *Śivakarṇāmṛta*\* p. 243 (43, 160)
+  - p. 244 (46)
+  - p. 252 (47)
+  - p. 253 (48)
+  - p. 279 (49)
+  - p. 280 (50)
+  - p. 285 (48)
+- ŚAMD\* v. 1 (79)
+  - v. 2 (15)
+  - vs. 6–7 (101, 114–15)
+  - v. 9 (39)
+  - ad v. 1 (79, 89–92)
+  - ad v. 5 (21, 120–5, 127–9)
+  - ad BS 1.1.1 (33, 76, 157–8)
+  - ad BS 1.1.2 (127, 203)
+  - ad BS 1.2.5 (50)
+  - ad BS 1.3.16 (93–4)
+  - ad BS 1.4.23 (195)
+  - ad BS 1.4.25 (195)
+  - ad BS 1.4.27 (81–3, 137)
+  - ad BS 2.1.14 (28)
+  - ad BS 2.2.35 (107–8)
+  - ad BS 2.2.38 (108, 110–13, 115, 167)
+  - ad BS 2.2.42 (162, 164–5, 167–8)
+  - ad BS 3.3.38 (89)
+- *Śivatattvaviveka*\* introduction (39)
+  - ad v. 13 (180, 185–6)
+  - ad v. 40 (38)
+  - p. 107 (68)
+- *Ślokavārttika* 1.47cd–49a (122)
+- *Śrībhāṣya* opening verse (44)
+  - ad BS 1.1.1 (153)
+  - ad BS 3.2.26 (243)
+- *Śrīkaṇṭhasamālocana* p. 42 (197)
+  - p. 75 (198)
+- *Śrutaprakāśikā* ad BS 1.1.1 (154–5)
+  - ad BS 1.1.3 (128)
+  - ad BS 2.2.35 (167–8)
+  - ad BS 2.2.42 (168–9)
+  - ad BS 2.2.38 (172)
+  - ad BS 3.3.43 (68)
+  - p. 6 (45–6)
+- *Śrutisūktimālā* 42 (14, 48)
+- *Śuddhādvaitamārtaṇḍa* p. 37 (13)
+- ŚU 3.11 (237)
+  - 4.8 (84)
+  - 4.9 (83)
+  - 4.10 (82)
+- *Taittirīya Upaniṣad* 2.5.1 (140)
+- *Tantrāloka* 9.149c–150a (83)
+- *Tātparyadīpikā* p. 218 (68)
+- *Tattvanirṇaya* p. 60 (172)
+  - p. 76 (172)
+  - p. 92 (68)
+- *Tattvaprakāśa* 25 (112)
+- *Tattvaprakāśavṛtti* ad v. 25 (112)
+- *Turīyaśivakhaṇḍana* p. 32 (180)
+- *Vedāntadīpa* ad BS 1.3.23 (35)
+  - ad BS 1.4.27 (13)
+- *Vedārthasaṃgraha* p. 133 (36)
+- *Vīraśaivānandacandrikā* p. 23 (206–8)
+  - p. 292 (209)
+  - p. 431 (209)
+- *Vyāsatātparyanirṇaya* p. 79 (223)
+- *Yādavābhyudaya* 2 (91)
+
+[[P273]]
+
+## Index of Sanskrit Works
+
+The asterisk indicates that the work was composed by Appaya Dīkṣita.
+
+- *Abhayapradānasāra* 60
+- *Abhinavacandrikā* 176
+- *Abhinavagadā* 176
+- *Abhinavāmṛta* 176
+- *Abhinavatāṇḍava* 176
+- *Advaitadīpikā* 191–2
+- *Advaitakālānala* 175–6, 183
+- *Advaitavidyātilaka* 200–1
+- *Āgamaprāmāṇya* 161–4, 170, 174
+- *Amarakośa* 54
+- *Ānandalaharī*\* 35, 71, 84, 130, 137, 139–51, 176, 210, 221, 227, 241
+- *Aṇubhāṣya* (Madhva) 31
+- *Aṇubhāṣya* (Vallabhācārya) 13, 20, 32, 184
+- *Anubhūtiprakāśa* 103–4
+- *Appayyakapolacapeṭikā* 175
+- *Ātmārpaṇastuti*\* 6, 32–3, 90, 200, 219
+- *Avatāravādāvalī* 58, 76, 185–8
+- *Avadhūtagītā* 104
+- *Bālabodha* 184
+- *Bhagavadgītā* 54, 64, 144, 181
+- *Bhāgavatapurāṇa* 56–7, 184, 202
+- *Bhāmatī* 12, 52, 73, 77, 143
+- *Bhāratasārasaṃgrahastotra*\* 31, 33, 35, 37, 50, 53–5, 59–60, 62–3, 65, 146, 181, 189, 227
+- *Bhāṣyaprakāśa* 13, 20, 184
+- *Bhāvaprakāśikā* 194–5
+- *Bhedadhikkāra* 191
+- *Bhūṣaṇa* 210
+- *Brahmamīṃāṃsābhāṣya* (BMB), *see* Index Locorum
+- *Brahmasūtrabhāṣya* (Madhva) 97
+- *Brahmasūtrabhāṣya* (Śaṅkara) 1, 7–8, 12, 58, 73, 76–7, 88, 98, 160, 166, 199, 205, 219
+- *Brahmasūtra*s (BS), *see* Index Locorum
+- *Brahmatarkastava*\*, *see* Index Locorum
+- *Brahmatarkastavavivaraṇa*\* 33, 50
+- *Bṛhadāraṇyaka Upaniṣad* 105
+- *Bodhapañcadaśikā* 15
+- *Caṇḍamāruta* 118, 191–3
+- *Cannabasavapurāṇa* 239
+- *Caturācāryacāritra* 239
+- *Caturmatasārasaṃgraha*\* 71–7, 100, 119, 133, 171, 174, 195–6, 220, 227
+- *Chāndogya Upaniṣad* (ChU) 42, 87, 89–91, 93, 126
+- *Cidgaganacandrikā* 26
+- *Citramīmāṃsā*\* 62
+- *Dharmasūtra*s 159
+- *Dhvanyāloka* 61, 63
+- *Durūhaśikṣā* 202
+- *Ekottaraśatasthalī* 24
+- *Gadyatrayabhāṣya* 162
+- *Gītābhāṣya* 64
+- *Gṛhyasūtra*s 170
+- *Hariharādvaitabhūṣaṇa* 221
+- *Īśvarapratyabhijñākārikā* 15, 80, 83
+- *Kaivalyasāra* 24
+- *Kaivalya Upaniṣad* 37
+- *Kalpasūtra*s 115–16
+- *Kalpataru* 73, 76–7, 170
+- *Kāmakalāvilāsa* 15
+- *Kāmikāgama* 110–11
+- *Kāraṇāgama* 110–11
+- *Kāśikā* (Sucaritamiśra) 122
+- *Kāśikāvṛtti* 193
+- *Kaṭha Upaniṣad* 38, 51, 66, 103
+- *Kāvyādarśa* 230
+- *Kāvyaprakāśa* 61, 63
+- *Khaṇḍanakhaṇḍakhādya* 102, 104
+- *Kiraṇatantra* 111–12
+- *Kriyākramadyotikā* 16, 110
+- *Kriyāsāra*, *see* Index Locorum
+- *Kṛṣṇakarṇāmṛta* 43
+- *Kūrmapurāṇa* 52, 137, 236
+- *Kuvalayānanda*\* 34, 62
+- *Lakṣmītantra* 142–3
+- *Lalitāsahasranāmastotra* 208
+- *Laukikanyāyaratnākara* 222
+- *Liṅgadhāraṇacandrikā* 210, 237–40, 246
+- *Liṅgapurāṇa* 11
+
+[[P274]]
+
+- *Madhvādhvakaṇṭakoddhāra* 175
+- *Madhvamatavidhvaṃsana*\* 31, 175
+- *Madhvamukhālaṃkāra* 176
+- *Madhvatantramukhamardana*\* 31, 33, 98–9, 118, 129, 175–6, 183, 202, 222–4, 232
+- *Mahābhārata* (MBh), *see* Index Locorum
+- *Mahābhāratatātparyarakṣā* 60, 189–90
+- *Mahānārāyaṇa Upaniṣad* 14, 36, 47–50, 67–8, 89–90, 106, 179, 188
+- *Mahānayaprakāśa* 26
+- *Mahārthamañjarī* 15, 26–7, 207–9, 217
+- *Manusmṛti* 159, 165
+- *Māpāḍiam* 203
+- *Mokṣakārikā* 60, 76
+- *Mṛgendrāgama* 108
+- *Mīmāṃsāsūtra*s (MS) 45, 120–1, 153
+- *Muṇḍaka Upaniṣad* (MU) 103–4
+- *Naiṣkarmyasiddhi* 57
+- *Nārāyaṇaśabdārthanirvacana* 179
+- *Nighaṇṭu* 83
+- *Nīlakaṇṭhavijayacampū* 4
+- *Nyāyamauktikamālā* 178, 181–3
+- *Nyāyāmṛta* 117, 176
+- *Nyāyarakṣāmaṇi*\* 58, 76–7, 147, 201
+- *Nyāyaratnāvalī* 183
+- *Nyāyasiddhāñjana* 142–3
+- *Pañcamāmnāyasāra* 60, 189–90
+- *Pañcamatabhañjana* 191–4
+- *Pañcapādikā* 232
+- *Pañcaratnastuti*\* 32–3, 139, 227
+- *Pāñcarātrarakṣā* 162, 166–7
+- *Pañcāvaraṇastava* 76
+- *Pañcavarṇamahāsūtrabhāṣya* 205
+- *Pāṇinisūtra*s (PāS) 50
+- *Paramapadanirṇāyakaprakaraṇa* 202
+- *Paramasaṃhitā* 162
+- *Paramatabhaṅga* 13, 29, 123, 173
+- *Paramātmāgama* 11
+- *Pārameśvarāgama* 111
+- *Pārāśaryavijaya* 194
+- *Paraśurāmakalpasūtra* 134, 208
+- *Paratattvaprakāśikā* 19, 178
+- *Parātriśikāvivṛti* 208
+- *Parimala*\* 1, 42, 73–4, 76–8, 109, 133, 166, 169–70, 195, 201–2, 219
+- *Parimala* (Maheśvarānanda) 15, 26, 208
+- *Pāśupatasūtra*s 11
+- *Pauṣkarabhāṣya* 16, 110
+- *Pauṣkaratantra* (=*Pauṣkarāgama*) 16, 111–12
+- *Prakāśikā* (Rāghavendra) 183–4
+- *Prameyamālā* 118
+- *Prapannāmṛta* 35, 191–3
+- *Praśna Upaniṣad* 91
+- *Pratyabhijñāhṛdaya* 15
+- *Pūrvottaramīmāṃsāvādanakṣatramālā*\* 71, 158–9, 193, 227
+- *Rahasyatrayasāra* 192
+- *Rāmāyaṇabhūṣaṇa* 189
+- *Rāmāyaṇatātparyasārasaṃgrahastotra*\* 31, 37, 60, 62, 189–90, 227
+- *Ratnatrayaparīkṣā* (Nīlakaṇṭha) 199
+- *Ratnatrayaparīkṣā* (RTP)\*, *see* Index Locorum
+- *Ratnatrayaparīkṣā* (Śrīkaṇṭha) 114, 134
+- *Ratnatrayollekhinī* 134
+- *Rudrapraśna* 14
+- *Śaivaparibhāṣā* 109–11, 113–14
+- *Śaktiviśiṣṭādvaitatattvatrayavimarśa* 205, 214–16, 244
+- *Saṃkṣepaśārīraka* 58, 84, 88, 147–9
+- *Śaṅkaravijaya* 12, 211, 216
+- *Sārasaṃgraha* 149
+- *Śārīrakamīmāṃsābhāṣya* 243
+- *Śārīrakaśāstrārthadīpikā* 74, 195–6
+- *Sarvadarśanasaṃgraha* 206
+- *Sarvajñānottarāgama* 108, 110–11
+- *Sarvasiddhāntasārāsāravivecana* 20, 176–8, 209
+- *Śatadūṣaṇī* 118, 191, 193–4
+- *Saubhāgyacandrātapa* 32, 202
+- *Saundaryalaharī* 134
+- *Siddhāntaleśasaṃgraha*\* 33, 58, 76–7, 84, 105, 118, 200–1, 209, 219–21, 223
+- *Siddhāntasārapaddhati* 111
+- *Siddhāntaśikhāmaṇi* 17–18, 22–7, 205–6, 217
+- *Śikhariṇīmālā*\* 33–4, 36–43, 68, 160, 179–80, 185, 227
+- *Śivadarpaṇa* 17, 203–4
+- *Śivadṛṣṭyālocana* 15
+- *Śivādvaitadarpaṇa* 18, 213–15, 217, 237–41, 244, 246
+- *Śivādvaitamañjarī* 205, 208, 217, 244
+- *Śivādvaitanirṇaya*\*, *see* Index Locorum
+- *Śivādvaitanirṇaya* (Nīlakaṇṭha) 199
+- *Śivādvaitaparibhāṣā* 214–15, 217, 239
+- *Śivādvaitaparyaṅkikā* 29, 210–12
+- *Śivajñānabodhasūtra* 203
+- *Śivakarṇāmṛta*\*, *see* Index Locorum
+- *Śivamahimakalikāstuti*\* 32–3
+- *Śivapurāṇa* 53, 110
+- *Śivārcanacandrikā*\* 2, 18, 32, 111, 202, 217, 219, 228
+- *Śivārkamaṇidīpikā* (ŚAMD)\*, *see* Index Locorum
+- *Śivasūtra*s 205, 217
+- *Śivatattvaviveka*\*, *see* Index Locorum
+- *Śivatattvavivekadīpikā* 202
+
+[[P275]]
+
+- *Ślokavārttika* 122
+- *Somaśambhupaddhati* 111
+- *Śrībhāṣya* 12–13, 18, 20, 44, 68, 73, 94, 118, 123, 153–4, 161, 166, 171, 194–5, 243
+- *Śrīkaṇṭhasamālocana* 20, 123, 195, 197–8
+- *Śrīkarabhāṣya* 17–18, 24, 217
+- *Śrutapradīpikā* 118
+- *Śrutaprakāśikā*, *see* Index Locorum
+- *Śrutisaṃyojinīṭīkā* 104
+- *Śrutisūktimālā* 14, 18–19, 48–50, 67, 73
+- *Śrutitātparyanirṇaya* 43, 190–1
+- *Stavacintāmaṇi* 15
+- *Stotraratnabhāṣya* 162
+- *Śuddhādvaitamārtaṇḍa* 13
+- *Śūnyasaṃpādane* 27
+- *Śvetāśvatara Upaniṣad* (ŚU) 81–3, 106, 183, 203, 213, 237
+- *Taittirīya Āraṇyaka* 14, 36
+- *Taittirīya Brāhmaṇa* 45
+- *Taittirīya Saṃhitā* 14
+- *Taittirīya Upaniṣad* 81, 90–1, 140–1, 240
+- *Tantrādhikārinirṇaya* 202
+- *Tantrāloka* 15, 83
+- *Tantravārttika* 115
+- *Tarkatāṇḍava* 176
+- *Tātparyacandrikā* (Veṅkaṭanātha) 64
+- *Tātparyacandrikā* (Vyāsatīrtha) 19, 44, 117, 176, 181, 183–4
+- *Tātparyadīpikā* 45, 47, 68
+- *Tattvakaustubha* 202
+- *Tattvamañjarī* 31
+- *Tattvamuktākalāpa* 20, 68
+- *Tattvanirṇaya* 44, 46, 68, 172
+- *Tattvapradīpikā* 25–6, 206, 217
+- *Tattvaprakāśa* 79, 111–12
+- *Tattvaprakāśavṛtti* 111
+- *Tattvasāra* 118
+- *Tattvaṭīkā* 118
+- *Turīyaśivakhaṇḍana* 179–81, 185
+- *Uṇādimaṇidīpikā* 76
+- *Upakramaparākrama*\* 31, 129, 175
+- *Upasaṃhāravijaya* 19, 31, 175
+- *Varadarājastava*\* 2, 33, 90, 195, 221
+- *Varivasyārahasya* 134
+- *Vātulatantra* 23–4
+- *Vāyusaṃhitā* 11, 110–11
+- *Vedāntadīpa* 13, 35
+- *Vedāntakataka* 199
+- *Vedāntakaustubha* 191, 193
+- *Vedāntasāra* 12
+- *Vedārthasaṃgraha* 12, 36, 44–7, 68, 118, 188
+- *Vīraśaivānandacandrikā* 18, 22, 29, 205–9, 217, 244
+- *Viṣayavākyadīpikā* 195
+- *Viṣṇupurāṇa* 145
+- *Viṣṇutattvaviveka* 183–4
+- *Vṛttivārttika*\* 6, 62–3
+- *Vyāsatātparyanirṇaya* 49, 221, 223
+- *Yādavābhyudaya* 2, 91, 195, 221
+- *Yātrāprabandha* 200
+- *Yoginīhṛdaya* 205
+- *Yuktimallikā* 183
+
+[[P276]]
+
+## General Index
+
+### A
+
+- *abheda* 16, 48, 104, 133, 137, 211, 214, 238, 244
+- *abhidhā* 61, 215
+- *abhidhāna* 10, 29, 38, 48, 81–2, 162, 181, 230–1
+- Abhinavagupta 15–16, 63, 83
+- *abhiprāya* 102, 107, 110, 195, 241
+- *abhiyuktasūkti* 15, 80, 85–6
+- *abhyudaya* 10, 65, 230
+- abundance 237–8, see *prācurya*, and also *ānandamaya*
+- *ācāryapāda* (Śaṅkara) 74–5
+- accessory 36, 143, 229, see *śeṣa*
+  - cf. principal thing
+- *acetana* 54, 94, 112
+- *acitprapañca* 78
+- Aḍaiyapālam 1–3, 218
+- *adhikāra* 16, 165, 168, 183, 229
+- *adhikārin* 97–8, 152, 166–7, 220
+- *ādhikya* 222
+- *adhiṣṭhāna* 124
+- *adhyāhāra* 120, 122–4
+- *adhyāsa* 201, 205–7
+- *advaitabhāj* 223
+- *advaitabuddhi* 102
+- *advaitaśraddhā* 105
+- *advaitavādin* 99, 140, 223–4
+- *advaitavāsanā* 101–4, 231
+- Advaita Vedānta v, 1, 3, 5, 7, 8, 12, 25, 40, 49, 71–2, 74–7, 84–5, 88, 96, 100, 104–6, 111, 114, 117, 119, 147, 149, 158, 161, 184, 193, 195, 198–9, 202, 209, 211, 218–21, 225
+  - cf. non-dualism (pure)
+- *advitīya* 25, 27–8, 78–9, 223
+- *āgama* 10–11, 15–16, 25–6, 79, 101, 107, 110–11, 113–15, 160, 172, 213, 229–31
+- *āgamaniṣṭha* 107
+- agent, *see* kartṛ
+- Aghoraśiva (or Aghoraśivācārya) 16, 76, 79, 110–13, 134–5
+- Ahobilamaṭha 189, 204
+- *aikaśāstrya* 20, 119, 152–4, 158–9, 171, 174, 182–3, 185, 193–4, 209
+- *aikya* 13–14, 25, 46, 135, 137, 143, 192, 221, 240
+- Akhaṇḍānanda 16
+- *akhaṇḍārtha* 40
+- *alaṃkāra* 63, 232
+- *alaṃkāradhvani* 62
+- Amalānanda 73, 76–7, 109, 170
+- Ambā 39–40, 43, 160, 179, 232
+- Amṛtānanda 205
+- Amṛtānandatīrtha 202
+- *aṃśa* 35, 59, 79, 86, 133, 137, 144, 146, 166, 230, 234–5, 243
+- *aṃśāvatāra* 11, 231
+- *anadīyabhāṣya* 123–4
+- *ānanda* 23, 25–6, 40, 42, 78, 80, 90, 92, 103, 132, 138–9, 142, 229, 234–8, 240–1
+- Ānandagiri 103–4
+- *ānandamaya* 140–1, 237–41
+- *ānandamayādhikaraṇa* 237–9
+- Ānandapūrṇa (Vidyāsāgara) 102
+- Ānandatīrthamuni, *see* Madhva
+- Ānandavardhana 61–3
+- Anantācārya 35, 191, 193
+- *ananyatva* 85
+- *aṅga* 121, 206–7, 214, 238, 244
+- *aṅgasthala* 22, 24
+  - see also *aṅga*
+- animal rite, *see* paśu
+- *antaḥkaraṇaśuddhi* 103
+- *antarātman* 190
+- *antaryāmin* 64, 77, 188, 243
+- *anugraha* 56, 59, 64, 78, 96, 101–5, 132, 219, 231–2
+- *anumāna* 107, 172
+- *anusaṃdhāna* 91, 104
+- *apakarṣa* 55, 223
+- Āpastamba 159
+- Appaya (Dīkṣita III) 202
+- *apṛthaksiddha* 86, 203
+- *āpta* 109, 116
+- *āptavacana* 15
+- *ārādhana* 13, 20, 166, 229
+- Ārādhya (lineage) 210, 239, 245–6
+- *ārādhya* 13, 20, 139, 157
+- Aravīḍu (dynasty) 2, 4–5
+- Ardhanārīśvara 2, 42, 232
+  - cf. form, goddess, Śiva
+- *arpaṇa* 104
+- *arvācīna* 192
+- *aśarīra* 41
+- *āśaya* 62, 74–5, 140, 152, 233, 237
+- *āspada* 94, 115
+
+[[P277]]
+
+- aspect 24, 82, 102, 133, 136, 230, 234, 236
+  - of Śiva’s *śakti* 132, 138–9, 145–6, 177, see *aṃśa*, *śaktyaṃśa*
+  - cf. part, Viṣṇu-Nārāyaṇa
+- aspirant (or adherent) 96, 99, 103, 138, 224, see *adhikārin*
+  - non-Vedic º (*avaidikādhikārin*) 166
+  - threefold classification of º 97–8
+  - Vedic º (*vaidikādhikārin*) 167
+- *āśraya* 84, 94, 134, 136, 234, 243
+- *atikliṣṭa* 126, 129
+- *ātmabodha* 74–5, 120, 219
+- *ātman* 34–5, 42, 45, 52, 104, 140, 171, 178, 182
+- attribute 39, 41–3, 48, 80, 92, 223, see *dharma*, *guṇa*, *viśeṣaṇa*
+  - devoid of / without º 130, 200, *see* attributeless, *nirguṇa*, *nirviśeṣa*
+  - with º 96, 99, see *saguṇa*, *saviśeṣa*, cf. embodied, form
+- attributeless, *see* nirguṇa, nirviśeṣa
+  - as the nature of Brahman 63, 70, 148, 152, 174, 220
+  - as the nature of Śiva 39, 43, 59, 101, 106, 200
+- *atyantabhedavādin* 156
+- *atyantābhedavādin* 12, 76, 85, 244
+- *ātyantikabheda* 214
+- authority 5, 13, 23, 71, 80, 115, 127, 202, 213, 216–17, 219, see *prāmāṇya*
+  - equal º of Vedas/Vedānta and Śaiva scriptures 26, 109–10
+  - of authors, *see* āpta cf. scriptures
+  - of Pāñcarātra scriptures 44, 73, 100, 124, 143–4, 161, 163–6, 169, 171, 174
+  - of Śaiva scriptures 16, 106, 111, 114, 116, 160, 167–8, 223–5, 238
+  - of the Śaiva/Pāśupata tradition 107, 172
+  - of the Upaniṣads 25
+  - of the Vedas 21, 110
+- *avadhāraṇa* 99, 128, 224
+- *avaidika* 34, 44, 68, 145, 160, 166–8, 170
+- *avatāra* 4, 57, 64, 164, 181, 186, 204
+- *avayava* 61, 137, 238
+- *avidyā* 96, 117, 124, 148, 206–8
+- *aviśiṣṭādvaita* 70–1, 85
+- Ayyaṇṇa (Dīkṣita) 49, 221, 223
+
+### B
+
+- Bādarāyaṇa 51,65,74–5,152,157,159,161,163,193,
+  - *see* Vyāsa
+- Banaras 175, 189, 198–202, 239
+- *bhāga* 23–4, 58, 137, 140, 153–4, 198, 236
+- *bhagavaddveṣin* 35, 192
+- Bhāgavata 163, 170,
+  - *see* Vāsudeva, Viṣṇu-Nārāyaṇa
+- *bhagavatpāda* (Śaṅkara) 8, 58, 76, 147
+- *bhakti* 11, 22–3, 44, 57, 59, 184, 220
+- Bhāskara 161, 172, 177, 243–4
+- Bhāskararāya 134, 208
+  - cf. Śrīvidyā
+- Bhaṭṭa (Bhāskarācārya) 6, 14, 21, 106, 184
+  - followers of º 145
+- Bhaṭṭa (Rāmakaṇṭha) 60
+- Bhaṭṭoji (Dīkṣita) 31, 202
+- Bhava 40–1, 179
+- *bhāvanā* 14, 25, 49, 138, 236
+- Bhavānī 180, 185, 235
+- *bheda* 16, 26, 49, 79, 83, 109, 135, 148, 191, 215–16, 221, 237–8, 244
+- *bhedābheda* 13, 215–16, 241–5
+- *bhedābhedavādin* 85, 171, 243–4
+- *bhedavādin* 12, 76, 85
+  - cf. Dvaita Vedānta
+- Bhoja(-deva) 79, 111–12
+- *bhrānti* 108, 163
+- *bhūtākāśa* 80, 94, 136
+- *bindu* 131
+- blame 223, see *nindā*
+  - of Śiva 34
+  - of deities in general 222
+- bliss 56
+  - as identical to *cicchakti* 139–41
+  - as identical to space 136, 234
+  - as the nature of Brahman, Śiva or Lakṣmī 94, 134, 141, 231, 234, see *ānanda*, *ānandamaya*, *saccidānanda*, cf. sheath
+  - as the nature of Śiva’s abode 235–6
+  - as the nature of Viṣṇu’s world 138
+- Bodhāyana 153–4
+- Bodhendra (Sarasvatī) 221
+- body 3, 4, 14, 24, 61, 83–4, 93–4, 108, 140, 143, 237, see *śarīra*
+  - of Brahman 13, see *śarīra*, *vigraha*
+  - of Śiva 40–2, 79, 179, 232, see *vapus*
+  - without a º 102, see *aśarīra*, formless
+  - º/embodied relation 87, 143, 244, cf. embodied
+- Brahmā 19, 36, 40–1, 46–7, 54–9, 90, 139, 144, 164, 171, 179, 186, 190, 196, 222, 235
+  - cf. *trimūrti*
+- *brahmakoṭi* 132, 136–7, 139, 144, 180, 221, 234
+- Brahman
+  - supreme º, see *parabrahman*
+  - as the cause of the world 13, 28, 53 77, 80, 107, 128, 213, see *jagatkāraṇa*
+  - as “six-station” in Vīraśaiva theology, see *ṣaṭsthalabrahman*
+  - as what ought to be worshipped 13, 20, 157, see *ārādhya*
+  - as an already realised entity, *see* siddhavastu
+
+[[P278]]
+
+  - as delimited by *māyā*, see *māyopahita*
+  - definition of º, see *svarūpalakṣaṇa*, *taṭasthalakṣaṇa*
+- *brahmavicāra* 156, 158, 183
+- *brahmavidyā* 14, 89, 133, 235
+- Brahmavidyādhvarīndra 17, 203–4
+
+### C
+
+- Caitanya
+  - the Vaiṣṇava theologian 184
+  - the author of an unknown *vṛtti* on the *Brahmasūtra*s 239
+- *caitanya* 134, 141–2, 148, 234
+- Candraśekhara (Śivācārya) 215–16
+- *caura* (or *cora*) 13, 151
+- cause 13, 27–8, 39, 41, 47, 80–1, 85, 88–90, 95, 127, 143, 159, 180, 184, 188, 198, 221, 229, see *kāraṇa*
+  - of liberation, see *muktihetu*
+  - of the world 42, 48, 86, 128, 177, 190, 200, 213, see *jagatkāraṇa*
+  - both material and efficient º, see *nimittopādānakāraṇa*
+  - efficient (or instrumental) º 67–8, 77, 108–10, 172, 208, see *nimittakāraṇa*
+  - material º 15, 16, 25–6, 67–8, 77, 82–4, 110–14, 131, 133, 136–8, 172, 203, 206, 235, see *upādāna*, *upādānakāraṇa*
+  - materialº as either insentient or sentient 112–13
+  - Śiva as only the efficient º of the world 107ff, see *kevalanimitta*
+  - supreme º, see *paramakāraṇa*
+- *cetana* 54, 94, 112, 141–3
+- *cicchakti* 14, 22, 26, 79–80, 83–4, 86–7, 89, 92–5, 100, 111, 132, 136, 139–43, 147–50, 177, 203, 227, 241
+- *cidacitprapañca* 12, 27–8, 78, 80, 86
+- *cidākāśa* 12, 26, 80
+- *cidambara* 26, 80
+- *cidambaraśakti* 136, 240
+- Cidambaram 191
+- *cidvyoman* 26
+- Cinnabomma (of Vellore) 1, 2, 5, 31, 62, 188, 198, 218, 221, 227, 232–3
+- *citprapañca* 78
+- coarse, see *sthūla*
+  - cf. subtle
+- coherence 89
+  - of Upaniṣads, see *samanvaya*
+- concealment 136, see *tirodhāna*
+  - cf. five actions of Śiva
+- conclusion 49, 97, 126, 143, 168, 177, 187, 190, 218, 221–2
+  - as a final position (*siddhānta*) 124, 149
+  - in hermeneutics, see *upasaṃhāra*, cf. introduction
+- consciousness 76, 131, 174
+  - as the nature of Brahman (or Śiva) 15–16, 40, 134, 207–8, 231, 234 see also *saccidānanda*
+  - as the nature of *māyā* 203
+  - as the nature of Śiva’s *śakti* 26, 112–14, 143
+  - power of º 232, see *cicchakti*
+  - space as º, see *cidākāśa*, *cidvyoman*
+  - void of º, see *cidambara*, *cidambaraśakti*
+- contemplation
+  - methods of º in Upaniṣads 37, see *brahmavidyā*
+  - cf. meditation
+  - of non-duality 25, 104, see *advaitabuddhi*, *bhāvanā*
+  - of Brahman 48–9, 80, 87, 89
+  - of Śiva 25, 70, 138–9, 219, see *śivadhyāna*
+  - of a deity 14, 90, 92, 138
+  - of non-difference 97, see *anusaṃdhāna*
+  - three types of º 138, 236, see *bhāvanā*
+- contextual postulation, see *vyavadhāraṇakalpanā*, cf. defects
+- contradiction 31, 77, 93, 125, 143–4, 147, 161–2, 180, 186, 203, see *pratiṣedha*, *vipratiṣedha*, *virodha*
+  - internal º, see *parasparavirodha*
+  - of Vedic scriptures, see *śrutivirodha*
+  - of how things really are, see *vastuvirodha*
+- controller 187, see *niyantṛ*
+  - inner º 215, see *antaryāmin*
+- coordination 89, 137
+  - of qualities, see *upasaṃhāra*
+  - of texts or textual passages, see *samanvaya*
+- creation 81, 83, 114, 127–8, 137, 144, 197, 208, 214, see *janma*, *sṛṣṭi*
+  - statements about º, see *kāraṇavākya*
+  - cf. cause, five actions of Śiva
+- critique 33, 76, 96, 191, 202, 219
+  - of *aikaśāstrya* 119, 194
+  - of Rāmānuja and/or Sudarśanasūri 35, 123, 127, 129
+  - of the Śaiva/Pāśupata tradition 173
+- cruelty 125
+  - on the part of Śiva 55–6, 222
+  - cf. defects [of Śiva]
+- crypto-heretic 219, see *pākhaṇḍaka*
+  - cf. heretics
+
+### D
+
+- *daharādhikaraṇa* 92, 94, 125, 184–6
+- *daharākāśa* 10, 19, 80, 96, 100, 125–6, 132, 184
+- *daharavidyā* 14, 92–3, 220, 229
+  - in *Chāndogya Upaniṣad* 87, 89
+  - in *Mahānārāyaṇa Upaniṣad* 89–90
+  - in *Praśna Upaniṣad* 91
+
+[[P279]]
+
+- Dakṣiṇāmūrti 42, 239
+- Daṇḍin 230
+- Dattātreya 104
+- debate(s) 1, 7, 98, 183, 198, 216, 223, 225
+  - between Śaivas and Vaiṣṇavas 5, 31, 46, 68, 189
+  - between schools of Vedānta 3, 83
+  - categories of philosophical º 206
+- deceit, see *vipralambha*
+  - cf. Pāñcarātra, Vāsudeva
+- defective 122, see *kliṣṭa*
+  - extremely º, see *atikliṣṭa*
+- defects 134, 181, 234
+  - absence of º in the *Brahmasūtra*s 122
+  - in Mīmāṃsā and grammar treatises 120–2, 125, see *kleśa*, cf. contextual postulation, modification (of case-endings), suppletion
+  - in Rāmānuja’s commentary on the *Brahmasūtra*s 123–9, see *kleśa*
+  - of Śiva 55–6, 222–3, see *doṣa*
+  - of Viṣṇu-Nārāyaṇa 222
+  - without º, see *nirdoṣa*
+- defence 16, 88, 242
+  - of *aikaśāstrya* 152ff., 158, 209
+  - of Pāñcarātra 73, 161
+  - of Śiva and/or Śaiva religion 5, 37, 184, 198, 217
+  - of Viṣṇu 145
+- definition 13, 98, 139, 154, 207, 214–15
+  - by essence, see *svarūpalakṣaṇa*
+  - *per accidens*, see *taṭasthalakṣaṇa*
+- deity 5, 14, 36–8, 43–4, 46, 51, 55–6, 59–60, 66, 70, 92, 106, 144–6, 179–81, 188, 192, 199–200, 215, 221–3, see *deva*
+  - personal/favorite º, see *iṣṭadevatā*
+  - worship of a º 37, 68, 96, 98, 102–3, 138, 219, 228
+- denotation 36, 44, 53, 61, 171
+- denoted sense, see *abhidhā*, *vācya*
+  - cf. figurative implication, suggested meaning, suggestion
+- destruction, see *saṃhāra*, cf. five actions of Śiva
+- *deva* (or *devatā*) 15, 36–8, 83–4, 123–4, 145, 188, 192, 232, 235
+- devotion 65, 89, 96, 98, 220, 222, see *bhakti*
+  - to Brahman 44
+  - to Kṛṣṇa 184
+  - to Pāñcarātra, see *pāñcarātrasthita*
+  - to *Śaivāgama*s, see *āgamaniṣṭha*
+  - to Śiva 34–5, 59, 101
+  - importance of º in Vīraśaiva theology 23, 100, 214
+  - role of º in the Vīraśaiva *ṣaṭsthala* scheme 22, see *bhakti*
+  - cf. self-surrender
+- devotional hymn 6, 8, 33, 70, 130, 227, see *stava*, *stotra*, *stuti*
+  - in praise of Śiva 51, 90, 200
+  - in praise of Viṣṇu-Nārāyaṇa 221
+- *dharma* 13, 20, 25, 48, 50, 53–5, 63, 78, 132, 134–7, 141–3, 152–4, 162, 168–70, 192, 234–5, 237–8
+  - two meanings of the word º 155–9, 182, see *sādhya*, *siddhavastu*, cf. unity [of the two Mīmāṃsās]
+- *dharmaśāstra* 159, 165
+- *dharmin* 43, 126–7, 132, 134–7, 234–5, 237–8
+- Dharmmaya (Dīkṣita) 199–202
+- *dhvani* 60–3, 65
+- *dhyāna* 43, 94
+- difference 5, 12, 74, 79, 87, 97, 115, 129, 135, 146, 149–50, 154, 191, 196, 200–1, 205, 237–8, 241, 245, see *bheda*
+  - between Brahman and the world 76
+  - between Brahman and *cicchakti* 87, 89
+  - between Śiva and the self in the liberating state 215–16
+  - between Rāmānuja’s and Śrīkaṇṭha’s system 127, 146, 150–1
+  - between Mīmāṃsā and Vedānta 154–6, 209, cf. unity [of the two Mīmāṃsās]
+  - tenants of º, see *bhedavādin*
+- difference and non-difference 13, 214–16, see *bhedābheda*
+  - acceptance of º by Vīraśaivas 242–4
+  - tenants of º, see *bhedābhedavādin*
+- dissolution 131, 136, see *pralaya*
+  - cf. five actions of Śiva
+- distinction 168, see *vibhāga*
+- domain
+  - of Brahman, see *brahmakoṭi*
+  - of the effects, see *kāryakoṭi*
+  - of the fourth (entity transcending the *trimūrti*), see *turīyakoṭi*
+- *doṣa* 28, 50, 55, 144, 146, 170, 243
+- doxography 8, 71–4, 77, 98, 120, 176, 178, 184–5, 206, 227
+- *droha* 34, 145
+- *dūṣaṇa* 151, 177
+- Dvaita Vedānta 5, 7, 9, 72, 75, 117–19, 175
+- *dveṣa* 197, 223
+- *dyotita* 11, 149–50
+
+### E
+
+- effect 13, 28, 81, 95, 184, 222, see *kārya*
+  - domain of the º, see *kāryakoṭi*
+  - effected state, see *kāryāvasthā*
+  - cf. cause
+- *ekavākyatā* 154
+
+[[P280]]
+
+- Ekāyanaśākhā 168–71, see *śākhā*
+  - cf. Pāñcarātra, scriptures
+- *ekottaraśatasthala* 22, 24
+- elements, see *mahābhūta*
+- eligibility, see *adhikāra*, *adhikārin*
+  - in Vedānta, see *sādhanacatuṣṭaya*
+- emanation
+  - of Śiva, see *vibhūti*
+  - of Viṣṇu-Nārāyaṇa, see *vyūha*
+  - as one of the five actions of Śiva 136, *see* creation, cf. five actions of Śiva
+- embodied 14, 43, 153, 160, 219
+  - º deity, see *mūrti*, *saguṇa*, *śarīrin*
+  - cf. embodied, form
+- emotional state, see *rasa*
+  - of peace, see *śāntarasa*
+  - as a type of poetic suggestion, see *rasadhvani*
+- epics 7, 31, 33, 37, 44, 51–2, 65, 70, 80, 139, 146, 174, 181, 198
+- error 162, 184, 220, see also *bhrānti*
+- eternality (of the self) 124–5, 162
+  - cf. individual self
+- etymology
+  - of the word *īśāna* 38, 51
+  - of the word *nārāyaṇa* 179
+  - of Upaniṣadic words 187
+- evil 7, 34–5, 176, 218, 222
+- exegesis 4, 7, 31, 51, 64, 70, 81, 117, 119, 124, 130, 137, 143, 154, 165, 181, 186, 188
+  - of Śaiva scriptures 27, 106–8
+  - of the *Brahmasūtra*s 65, 106, 245
+  - of Upaniṣads 37, 82
+  - by Vīraśaiva scholars 209, 213, 216
+
+### F
+
+- faith 96, 144, 152, see *śraddhā*
+  - in non-duality, see *advaitabhāj*, *advaitaśraddhā*
+- fault 56, 122
+  - see *doṣa*, *dūṣaṇa*, cf. defects
+- figurative implication (or meaning) 38, 48–9, 120, 142, see *guṇavṛtti*, *lakṣaṇā*
+- five actions of Śiva 136, 235, see *kriyā*, *pañcakṛtya*
+  - cf. creation, destruction, dissolution, emanation, stasis
+- form, see *mūrti*, *nāmarūpa*, *śarīra*, *vigraha*
+  - cf. body, embodied
+- formless 38, 279, see *aśarīra*
+- fruit, see *phala*
+
+### G
+
+- Gaṅgā 56–8, 187, 221
+- Garuḍa 14, 48–9
+- Gauḍapāda 34
+- Gaurī 131, 136, 142
+- generic words, see *sāmānyapada*
+  - cf. specific words
+- Giridhara 13, 189
+- God 2, 33, 61, 96, 139, see *deva*
+  - cf. deity, Īśvara, Lord
+- goddess 26, 31–2, 36, 56, 58, 79, 141–3, 207
+  - cf. power [of Śiva/Brahman]
+- Govindarāja 189
+- grace 61, 76, 105–6
+  - as arising from the worship of the personified Śiva 101ff., 150
+  - as leading to *advaitavāsanā* 101ff., 231
+  - as one of the five actions of Śiva 78, 132, 136, cf. five actions of Śiva
+  - of the Lord 100, 232, see *anugraha*, *īśvarānugraha*, *prasāda*
+  - role of Śiva’s º in achieving knowledge and liberation 39, 59, 101ff.
+- greatness 99, 224, see *mahiman*
+  - of Kṛṣṇa 60–1
+  - of Śakti 24
+  - of Śiva 7, 31, 34, 57, 62–3, 65, 70, 115, 211
+  - of Viṣṇu-Nārāyaṇa 59, 62, 138, 179, 187, 221
+- *guṇa* 10, 36, 41, 57, 59, 85, 91–2, 125, 190
+  - as attributes of Brahman 42, 94, 97, 99
+  - as attributes of deities of the *trimūrti* 40 see also *guṇamūrti*
+  - as attributes of Śiva 39, 48, 51, 80, 132, 134, 137, 234, 238, 244
+  - as attributes of Vāsudeva 91
+  - as *sattva*, *rajas* and/or *tamas* 55, 179, 181, 220
+- *guṇābhidhāna* 81–2
+- *guṇamūrti* 41
+- *guṇātīta* 40, 179
+- *guṇavṛtti* 61
+- *guṇin* 42, 85, 244
+
+### H
+
+- Hacker (Paul) 98
+- Hara 40, 52, 179, 185–6
+  - cf. *trimūrti*
+- Haradatta (Śivācārya) (or Sudarśanācārya) 6, 14, 16–21, 48–50, 67, 69, 72–3, 106, 187
+- Hari 40, 131, 179, 188, 221
+  - cf. *trimūrti*
+- hatred, see *bhagavaddveṣin*, *dveṣa*, *pradveṣa*
+- heart 14, 37, 66, 68, 90–4, 100, 126, 132, 140, 150, 188, 219, 223, 236, see *daharākāśā*, *hṛdaya*
+  - cf. space, worship
+- heretics 7, 119, see *avaidika*, *trayībāhya*
+  - cf. crypto-heretic
+- hermeneutics 4, 95, 129, 218–19
+  - cf. Mīmāṃsā, principle of interpretation
+- heterodox, see *vedabāhya*
+
+[[P281]]
+
+- *hetu* 56, 58, 80, 90–2, 121, 127–9, 133, 135, 138, 162, 164, 194, 201, 229, 241
+- *hṛdaya* 19, 34, 38, 75, 108, 207
+
+### I
+
+- *icchā* 15, 55, 83, 134, 142–3, 234
+- identity 12, 19, 23, 40, 44, 101, 181, 189, 201, 216, 221, 225, 240–1
+  - between Śiva and Brahman 6, 14, 50–3, 61, 70, 130, 133
+  - between Śiva and Śakti 16
+  - between Viṣṇu-Nārāyaṇa and Brahman 46, 48–9
+  - between Brahman and *cicchakti* 89, 94
+  - between Brahman and the phenomenal world, see *ananyatva*
+  - between Śiva/Brahman and the individual self 87, 95, 211, 214
+  - between the individual self and the space in the heart 126, cf. heart, space, worship
+  - between space, consciousness and the goddess 26, 79
+  - between Śiva/Brahman and space 89, 94
+  - between *cicchakti* and space 84, 87, 92, 94, 136
+  - between *prakṛti* and *māyā* 82, 84
+  - between Śiva and *māyā*’s products in non-dualist Kashmirian Śaivism 83
+  - between Śiva and the *paramātman* 90–1
+  - between Śiva and the individual self in Vīraśaiva theology, see *śivaikya*, cf. union
+  - between Śiva and the Sun 76, 135
+  - between the three jewels 137, see *abheda*
+  - between Brahman and bliss 238
+  - between Vāsudeva and Śrī 143, see *aikya*
+  - cf. non-difference
+  - of all deities 221
+- imagined (falsely), see *kalpita*
+- incarnation
+  - of Śiva 28, see *yogācārya*s
+  - of Viṣṇu-Nārāyaṇa 35, 56–9, 62, see *avatāra*
+  - partial º, see *aṃśāvatāra*
+  - Appaya as an º of Śiva 4
+  - cf. emanation
+- inclination 85
+  - towards non-duality 104, 106, 150, see *advaitavāsanā*
+  - cf. faith
+- inclusivism 95, 98–9, 138–9
+- individual self 27, 40, 127, 146, 178, 243–4, see *jīva*
+  - as a product or transformation of *cicchakti* 87, 95
+  - as the nature of Viṣṇu-Nārāyaṇa 144–6, 221
+  - in Vīraśaiva theology, see *aṅgasthala*
+  - origination of the º 44, see *jīvotpatti*, cf. Pāñcarātra
+- inference 127, 215, see *anumāna*
+  - proving the existence of Śiva 107–8, 172, cf. Śaiva Siddhānta
+- inferiority, see *nikarṣa*, *nyūnatva*
+  - of Śiva 57, 60, 63, 146, 183, see *apakarṣa*
+  - of Viṣṇu-Nārāyaṇa 46
+  - cf. superiority, supremacy
+- injunction 45–6, 81, 148, 156, see *vidhi*
+  - conflicting º, see *vikalpa*, *vyavasthā*
+  - restrictive º, see *niyamavidhi*
+- inquiry 105–6, see *jijñāsā*, *vicāra*
+- insentient (entities) 12–13, 84, 107–8, 112–14, 131, 144, 147–8, 203, 229, see *acetana*, *acitprapañca*
+  - see also *cidacitprapañca*, cf. sentient entities
+- inseparable connection, see *apṛthaksiddha*
+  - between Śiva and Śakti 25, 80, 82–5
+- intention (authorial) 31, 33, 90, 102, 110, 113, 140, 212, 221, 246, see *abhiprāya*, *āśaya*, *hṛdaya*, *paramatātparya*, *tātparya*
+  - of the author of the *Brahmasūtra*s 42, 74, 97, 100, 123, 130, 152, 175, 232
+  - of the author of the *Mahābhārata* 60–5
+- introduction (hermeneutics), see *upakrama*, cf. conclusion
+- *īśāna* 35, 190
+  - interpretation of the word º 38, 51, 66
+- *iṣṭadevatā* 75, 120
+- Īśvara 3, 46, 51, 64, 67, 77, 142, 172, 199, 219, 231
+  - cf. God, Lord, Śiva
+- *īśvarānugraha* 102–5
+- *īśvaratuṣṭi* 104
+
+### J
+
+- *jagatkāraṇa* 41, 53, 196, 201
+- Jaimini 120, 122, 153–4, 157, 159, 182, 193
+- *janma* 44, 78, 127, 180, 190, 204
+- Jayāditya 193
+- Jayatīrtha 31, 117
+- jewels 75–6, 101, 139, 145, 188, 231, 233, 238, see *ratna*, *ratnatraya*
+  - three º in Appaya’s Śivādvaita model 130–1, 137, 199
+  - three º in Śrīkaṇṭha’s Saiddhāntika model 131
+  - three º in Nīlakaṇṭha’s Advaita model 199
+- *jijñāsā* 20, 152–7, 182, 194
+- Jīva (Gosvāmī) 84
+- *jīva* 26, 38, 44, 66, 77–8, 86–7, 94–6, 100, 125–6, 133, 137, 140, 142, 144–7, 191, 196, 199, 211, 213–16, 221, 223, 243–4
+- *jīvanmukti* 25, 96
+- *jīvatattva* 213
+- *jīvotpatti* 162–5
+
+[[P282]]
+
+- *jñāna* 11, 23, 56, 68, 83, 112, 142–3, 153, 167, 204, 207, 231, 240
+- *jñānaśakti* 79, 81
+- Jyotiṣṭoma (sacrifice) 45, 121–2
+
+### K
+
+- *kaivalya* 10, 102, 230
+- *kalaha* 198
+- Kālakaṇṭheśvara (inscription) 1, 2, 21, 73, 76, 218–19
+- Kālāmukhas 11, 68
+  - cf. Mahāpāśupatas
+- *kalpita* 39–40, 201
+- Kāñcipuram 221
+- *kāraṇa* 27–8, 39, 41–2, 47–8, 54, 64, 78, 84–6, 89, 112, 143, 162, 172, 177, 180, 190
+- *kāraṇavākya* 52, 59, 172, 178
+- *kāraṇāvasthā* 12–13
+- *karma* 12, 19, 39, 82, 96, 103–4, 148, 153–5, 158–9, 168–70, 188, 200
+- Karmamīmāṃsā 152–4
+  - cf. Mīmāṃsā
+- *kartṛ* 19, 39, 109, 115, 136–7, 188, 200, 207–8, 234
+- *kārya* 27–8, 78, 85–6, 88, 113, 134, 143, 222, 234
+- *kāryakoṭi* 180
+- *kāryāvasthā* 13, 203
+- Kāśakṛtsna 243
+- *kevalādvaita* 37, 70, 85, 151, 210–11
+- *kevalanimitta* 67, 107–10
+- *kleśa* 120, 122–3, 125, 127, 151
+- *kliṣṭa* 124–5
+- knowledge 37, 56, 83, 102–4, 108–9, 111, 127, 141–3, 145, 151–7, 182, 186, 192, 204, see *jñāna*
+  - of Śiva’s non-dual nature 39, 59, 101, 106
+  - as the nature of Śiva/Brahman 112, 140
+  - as a power of Śiva 80, see *jñānaśakti*
+  - self-º 105, 220, see *ātmabodha*
+  - means of º 97, 127–8, 178, see *pramāṇa*, cf. inference, perception
+  - in Vīraśaiva theology 22–4, 214
+- *kośa* 140
+- *kriyā* 78, 82, 112, 136, 207, 242
+- *kriyāśakti* 89
+- Kṛṣṇa 50, 54, 60–5, 155–6, 184, 236, see *avatāra*
+- Kṣemarāja 15, 21, 106, 114
+- Kumārila 77, 115, 122, 125, 165
+
+### L
+
+- *lakṣaṇā* 61, 125
+- Lakṣmī 142–3
+- Lākulas 11, 68
+  - cf. Mahāpāśupatas
+- Lakṣaṇadeśikendra (or Lakṣmaṇārya) (Rāmānuja) 74–5
+- legitimacy
+  - of Advaita Vedānta 211
+  - of Pāñcarātra 119, 166
+  - of Śaiva scriptures 223–5
+  - cf. authority, scriptures
+- liberation 23, 33, 47–8, 65, 96, 98, 103–4, 106, 138–9, 152, 156, 167, 178, 182, 184, 199, 215–16, 219, 221, 230, 242, see *jīvanmukti*, *kaivalya*, *mokṣa*, *videhakaivalya*
+  - in Vīraśaiva theology 26, 244, cf. union
+- limited reference 165ff., see *vyavasthā*
+- limiting factor (or limitation), see *upādhi*
+- lineage 7, 10–11, 19, 20, 131, 201, 210, 217, 239
+- *liṅga* 139, 206–7, 214, 244
+  - supreme º 25
+  - Vīraśaiva practice of wearing a small º, see *liṅgadhāraṇa*
+- *liṅga* (distinctive mark, indication) 64, 66, 139, 150
+- *liṅgadhāraṇa* 24, 210, 237
+- *liṅgaikya* 25
+- *liṅgāṅgasāmarasya* 207, 214–15, 244
+- *liṅgāṅgasaṃyoga* 22
+- *liṅgasthala* 22, 24
+- linguistic capacity 40, see *śakti*
+- linguistic connection 215, see *vyutpatti*
+- locus 203, 237, *āśraya*
+  - Śiva as the º of *cicchakti*/*māyā* 84, 203
+  - Śiva’s *śakti* as the º of the phenomenal world 79
+  - Brahman as the º of bliss 238, see *āspada*
+- Lord 11, 24, 35, 37, 42, 57, 59, 74–5, 83, 97, 106, 164, 186, 191–2, 223, 231–3, see *īśāna*, *pati*
+  - supreme º 89, 92–3, 188, 243, see *paramaśiva*, *parameśvara*, cf. Maheśvara, Īśvara
+
+### M
+
+- Mādhava-Vidyāraṇya 11–12
+- Madhusūdana (Sarasvatī) 149, 199, 201, 219–20
+- Madhva 7, 13, 31, 44, 60, 64, 68, 72, 74–5, 97–8, 117–18, 123, 129, 175–8, 184, 197, 206
+- *mahābhūta* 80, 111, 146
+- Mahācārya 9, 20, 43–4, 118, 175, 189–95
+- *mahākāśa* 80, 136
+- Mahāpāśupatas 11, 68, 231
+- *mahāvākya* 40, 213
+- Maheśvara 47, 52, 77, 82, 90–1, 111, 137
+- Maheśvarānanda 15, 26, 207–8
+- *mahiman* 62, 99, 138, 188, 196, 224
+- major term, see *sādhya*
+  - cf. inference, reason
+- Mammaṭa 61–3
+- manifestation 43, 55, 83, 124, 139, 146, 174, 184, 199, 208, 219, 234, 243, see *prapañca*, cf. phenomenal world
+
+[[P283]]
+
+- *mantra* 24, 36, 45–50, 67–8, 145, 154, 170, 179, 187, 240
+  - five-syllable º, see *pañcākṣaramantra*
+  - six-syllable º, see *ṣaḍakṣaramantra*
+- Maritōṇṭadārya 22, 24, 27, 29, 205–11, 213–14, 216–17
+- *māyā* 39–40, 42, 63, 82, 111, 117, 134, 183, 206, 234
+  - as a principle of consciousness in Śivādvaita 83–4, 203
+  - as an insentient principle and efficient cause in Śaiva Siddhānta 83, 107, 131, 203
+  - as identical to Śiva in non-dualist Kashmirian Śaivism 83
+  - as the material cause of the world 84, 131, 203
+  - as an instrumental cause of the world 84
+  - having º as its limiting factor 41, see *māyopahita*
+  - qualified by º, see *māyāviśiṣṭa*
+  - mixed with º, see *māyāśabalita*
+- *māyāśabalita* 40, 179
+- *māyāvāda* 96
+  - cf. Advaita Vedānta
+- *māyāvapus* 42
+- *māyāviśiṣṭa* 83
+- Māyideva 22–6, 205, 213–14
+- *māyin* 82–4
+- *māyopahita* 185
+- Medhatīthi 159
+- meditation 24, 42–3, 103, see *dhyāna*, *nididhyāsana*
+  - on Brahman or Śiva 37, 92, 94, 98, 101–2, 106, 188, 232
+  - on Śiva in the heart 96, 150, see *śivadhyāna*
+  - on Viṣṇu-Nārāyaṇa 36, 57
+  - cf. contemplation
+- Mīmāṃsā 1, 6, 8, 13, 45–6, 71, 81–2, 92, 119–22, 129, 152–9, 161, 165, 175, 177, 182, 189, 193–4, 202, 209
+- misleading teaching 165, 169, see *mohaśāstra*, cf. Pāñcarātra, *prasiddhi*
+- mistaken view, see *bhrānti*
+- modification (of case-endings), see *vipariṇāma*
+- *mohaśāstra* 73, 164, 167
+- *mokṣa* 153, 168, 172
+- *mukhyārtha* 180
+- *muktihetu* 56, 138, 162
+- *mumukṣu* (or *mumukṣutva*)*:* 102–3, 178, 242
+- *mūrti* 23, 43, 179, 185, 235
+
+### N
+
+- Nāgaliṅga 29, 204, 210–13, 216
+- *nāmarūpa* 13, 207
+- name
+  - of deities 36, 38–41, 51–2, 65, 78, 122, 178–81, 232, 236, see *abhidhāna*, cf. denotation
+  - º and forms, see *nāmarūpa*
+- Nandikeśvara (Śivācārya) 210, 237–40, 246
+- Nārāyaṇācārya
+  - author of the *Advaitakālānala* 175–6, 183
+  - commentator on the *Paramatabhaṅga* 13, 29, 123
+- Naṭanānanda 25
+- Nāthamuni 118
+- *navīna* 189, 214
+- *navya* 20, 184
+- Navya-Nyāya 1, 7
+- nescience, see *avidyā*
+- *nididhyāsana* 103
+- *nigraha* 55–6, 151
+- Nijaguṇa (Śivayogin) 17
+- *nikarṣa* 223
+- Nīlakaṇṭha (Caturdhara) 199, 201–2, 219–20
+- Nīlakaṇṭha (Dīkṣita) 3–4, 32, 202
+- Nīlakaṇṭha (Śivācārya):
+  - author of a Śaiva commentary on the *Brahmasūtra*s, possibly identified to Śrīkaṇṭha 12, 16, 18, 28–9, 194, 206, 209, 214–17, 237–46
+  - followers of º, see *nīlakaṇṭhamatānusārin*
+- Nīlakaṇṭha (Śivācārya)
+  - author of the *Kriyāsāra* 24, 28, 215
+  - author of the *Śivādvaitadarpaṇa* 214–15, 239
+- *nīlakaṇṭhamatānusārin* (or *nīlakaṇṭhīya*) 194, 209
+- Nimbarka 7
+- *nimittakāraṇa* 67, 83, 107, 160
+- *nimittopādānakāraṇa* 67, 77, 160
+- *nindā* 34, 222–3
+- *nirdoṣa* 134, 183, 243
+- *nirguṇa* 37, 39, 43, 59, 70, 94–8, 101–2, 147–50, 179, 200, 232
+- *nirguṇabrahman* (or *nirguṇa* Brahman) 38, 63, 96, 101, 106, 220
+- Nirmalamaṇi 16, 110
+- Nirvāṇamantrirāja 210–11, 213, 242, 245
+- *nirvikāra* (or *nirvikāratva*) 82, 94–5, 113, 150
+- *nirviśeṣa* 86, 97, 99, 223–4
+- *niṣādasthapati* 47
+- *niyama* 158, 179–80
+- *niyamavidhi* 105
+- *niyantṛ* 40, 80, 139, 179, 186
+- non-difference 90, 104, 127, 146, 214, 244, see *abheda*
+  - between Brahman and the world 76
+  - between Brahman and *cicchakti* 89, 92, 94, 150, 210
+  - between Brahman and the individual self 87, 94–7, 147, 211
+
+[[P284]]
+
+  - between Brahman and bliss 237–8
+  - between Śiva and the world 25
+  - between Śiva and *cicchakti* 86, 149, 210
+  - between Viṣṇu-Nārāyaṇa and Brahman 48–9
+  - between Śiva and the worshipper in the liberating state 26, 216
+  - between Vedas and *Śaivāgama*s 109, 160
+  - pure º, see *ātyantikabheda*
+  - tenants of pure º, see *atyantābhedavādin*, cf. Advaita Vedānta
+  - cf. identity
+- non-dualism 83, 110, 201, 219, see *advaita*
+  - pure º 21, 75–6, 86, 94–8, 100, 120, 127, 130, 146, 150, 152, 174–5, 203–4, 209, 216, 219, 224, *see* Advaita Vedānta, *aviśiṣṭādvaita*, *kevalādvaita*, *śuddhādvaita*
+  - of the qualified 86, see *viśiṣṭādvaita*, Viśiṣṭādvaita Vedānta
+  - Śaiva º 4, 16, 114, 127, 211, 213, 215, see *śaktiviśiṣṭādvaita*, *śaktiviśiṣṭaśivādvaita*, Śaktiviśiṣṭādvaita Vedānta, *śivādvaita,* Śivādvaita Vedānta, *viśiṣṭaśivādvaita*
+  - Kashmirian º 15, 27, 79, 83, 114, 205, 207–8, cf. Pratyabhijñā
+- Nṛsiṃhāśrama 191, 199, 201, 219
+- *nyāya* 52, 108, 129, 163
+  - *piṣṭapeṣaṇa*º 209
+  - *sarvaśākhāpratyaya*º 92
+  - *sthālīpulāka*º 197
+  - *vanasiṃha*º 53
+- Nyāya (school) 1, 177
+- *nyūnatva* 222
+
+### O
+
+- offering, see *arpaṇa*
+- omnipotence 80, 164
+- omniscience 80, 164, 216
+- option 180, see *vikalpa*, cf. limited reference
+- orthodox 3, 70, 129, 152, 159, 171, 175, 198, 201, 224
+  - see also *vaidika*
+
+### P
+
+- *padārtha* 86, 122, 206, 215
+  - *ahaṃ*º 26, 90, 92, 229
+- *paddhati* 32, 111, 219, 228
+- Padmapāda 232
+- *pākhaṇḍaka* 199
+- Pālkuriki (Somanātha) 17, 22
+- *pañcācārya* 217, 239, 246
+- *pañcakṛtya* 43, 78, 132, 136, 234 (=*pañcaka*)
+- *pañcākṣaramantra* 57
+- Pañcamatabhañjana (Tātācārya) 8, 35, 191–2
+- Pāñcarātra 8, 34, 73–4, 100, 119, 224
+  - Appaya’s refutation of º 124–5, 129, 160–71, 174
+  - devoted to º, see *pāñcarātrasthita*
+  - as a misleading teaching 164–5
+  - º scriptures, *see* scriptures
+- *pāñcarātrādhikaraṇa* 44, 73–4, 124, 129, 133, 161, 166
+- *pāñcarātrasthita* 43–4, 160
+- Pāṇini 50, 122, 193, 232
+- *parabhāṣya* 35, 123, 128
+- *parabhāva* 36, 38, 43, 160
+- *parabrahman* 36, 41, 48–50, 53, 62, 79–80, 94, 97, 109, 133, 145, 180, 187, 235
+- *parākāśa* (or *paramākāśa*) 26, 80, 136
+- *paramakāraṇa* 172, 177
+- *paramatātparya* 212
+- *paramavyoman* 84
+- *parameśvara* 19, 48, 66, 77–8, 86, 90–1, 93, 107–8, 148, 188, 200, 202
+- *paraprakṛti* 78, 80
+- *paraśakti* (or *paramaśakti*) 19, 78, 80, 108
+- *paraśiva* (or *paramaśiva*) 1, 39, 42, 48, 73, 77, 133, 218, 238, 241
+- *parasparavirodha* 162
+- *paratattva* 36, 180
+- *parātman* (or *paramātman*) 15, 19, 26, 35–6, 38, 40, 51, 66, 90–2, 103, 229
+- *paratva* (or *paratā*) 43, 53, 133, 160, 180, 185
+- Paravastu (Vedāntācārya) 60, 189–91, 193, 195
+- *paravidyā* 35, 89
+- *pariṇāma* 80–1, 87–8, 95, 113–14, 124, 142–3
+- *pariṇāmadṛṣṭi* 148
+- *pariṇāmavāda* 71, 77, 80–1, 87–8, 95, 100, 220
+- *pariṇāmin* 88, 112, 133, 147, 149–50
+- part, see *aṃśa*, *avayava*, *bhāga*, *śakala*, *śeṣa*
+  - cf. aspect
+- *paśu* 26, 34, 45–6, 121
+- Pāśupata
+  - as a Śaiva system 11, 106–7, 109, 160, 166–8, 173, 177
+  - as a type of Śaiva practitioner 20, 47, 50, 67–8
+  - º scriptures 172, 223
+  - Vedic and non-Vedic º 67–8
+  - cf. Mahāpāśupatas
+- *pāśupatādhikaraṇa* 71, 107–11, 113, 160, 167, 171–2
+- Paśupati 232–3
+- *pati* 26, 28, 75, 185
+- patronage 2, 4–6, 31, 188, 198, 227
+- perception 76, 159, 215
+- person 14, 81, 105, see *puruṣa*
+  - thumb-sized º 38, 51, 66
+  - primordial º 64
+- personified 98, 138, see *saguṇa*
+  - º Brahman 37, 99
+  - º Śiva 22–3, 39, 43, 63, 96, 101–2, 106, 150, 179
+  - cf. embodied
+- *phala* 13, 64, 102, 120, 153, 159, 236
+
+[[P285]]
+
+- phenomenal world 39–40, 55, 78–80, 124, 131, 139, 148, 179, 184, 208, see *prapañca*
+- power 57, 61, 91, 143, 148, 186, 192
+  - of knowledge and action, see *jñānaśakti* and *kriyāśakti*
+  - of *māyā* 40, 134, 234
+  - of Śiva/Brahman, see *cicchakti*, *paraśakti*, *paraprakṛti*
+  - of Viṣṇu-Nārāyaṇa 133, 142
+  - as the void of consciousness, see *cidambaraśakti*
+  - in the Vīraśaiva *ṣaṭsthala* scheme 22, cf. devotion [in Vīraśaiva theology]
+  - supreme º, see *paraśakti*
+  - two º of the Lord 147–8
+- power of consciousness 232, 241, see *cicchakti*
+  - as either pure consciousness (*caitanya*) or a conscious being (*cetana*) 141–4
+  - as a synonym of *jñānaśakti* and/or *kriyāśakti* 79
+- *prācurya* 237–8
+- *pradveṣa* 197
+- Prajāpati 54, 68
+- *prakāśa* 80, 192, 205, 207–8, 243
+- *pralaya* 78, 81
+- *pramāṇa* 52, 112–13, 127–9, 169, 178, 182, 215
+- *prāmāṇya* 44, 80, 127, 143, 165, 167, 169, 172
+- *prapadana* 60, 133, 235
+- *prapañca* 12, 19, 27–8, 39, 43, 76, 78–80, 85–6, 88, 94–5, 115, 150, 160, 200, 229–30, 244
+- *prapatti* 48, 60, 133
+- *prasāda* 34, 39, 59, 101, 122
+- *prasiddha* 33, 41, 60–1, 67, 108, 122, 133, 136, 140, 142, 235
+- *prasiddhi* 164
+- *pratijñā* 128, 155, 157, 182
+- *pratiṣedha* 125, 161
+- *pratiṣṭhā* 140, 236, 238, 240
+- Pratyabhijñā
+  - as a philosophical system 15–16, 177, 208, 217
+  - influence of º on Śrīkaṇṭha 21, 114
+- *pratyagātman* 126
+- prescription, see *vidhāna*
+- primary referent, see *mukhyārtha*
+- principal thing, see *śeṣin*
+  - cf. accessory
+- principle of existence (or ontological principle)
+  - in Appaya’s *Ratnatrayaparīkṣā* 131–4
+  - in Śaiva theology 82–4, 108, see *śivatattva*, *tattva*
+  - in Vedānta 12, 199
+  - in Vīraśaiva theology 22–3
+  - supreme º, see *paratattva*
+  - transcendence of º, see *tattvātīta*
+  - see also *jīvatattva*, *viṣṇutattva*
+- principle of interpretation, see *nyāya*
+  - forest and the lion, see *vanasiṃhanyāya* (under *nyāya*)
+  - grinding the flour, see *piṣṭapeṣaṇanyāya* (under *nyāya*)
+  - rice in the cooking pot, see *sthālīpulākanyāya* (under *nyāya*)
+  - *upakrama-upasaṃhāra* º 129
+  - see also *niṣādasthapati*, *vyavasthā*
+- property 94, 201, see *dharma*
+  - as Śiva’s *śakti* 134, 137
+- property-bearer (or property-possessor), see *dharmin*
+  - as Śiva 134, 136–7
+  - cf. quality-possessor
+- *pūjā* 59, 232
+- punishment, see *nigraha*, cf. defects [of Śiva]
+- Puṇyānanda 15
+- Purāṇa 4, 7, 25, 31, 37, 44, 48, 51–3, 55, 65, 70, 80, 101, 106, 114–15, 139, 145–7, 167, 174, 179, 222–3, 231, 239
+  - *Bhāgavata*º 56–7, 184, 202
+  - *Kūrma*º 137, 236
+  - *Liṅga*º 11
+  - *Śiva*º 53, 110
+  - *Viṣṇu*º 144–5
+- *puruṣa* 19, 38, 51, 63–4, 66, 81–2, 91, 107–8, 111, 132, 136, 162, 190, 200–1, 235
+- Puruṣottama 9, 13, 20, 58, 76, 175, 184–9, 191–2
+- *pūrvācārya* 21, 29, 58, 109, 120, 123, 130, 176, 197, 230
+- Pūrvamīmāṃsā, *see* Mīmāṃsā
+
+### Q
+
+- qualificand, see *viśeṣya*
+- qualification, see *viśeṣaṇa*
+- qualified 92, 211, see *saviśeṣa*, *viśiṣṭa*
+  - in the sense of an entity endowed with a quality, see *guṇin*
+  - in the sense of being eligible to a teaching 167, see *adhikāra*, *adhikārin*
+  - non-dualism of the º, cf. non-dualism
+  - º by Śakti 23, 79, 210, 214, 216, see *śaktiviśiṣṭa*, *śaktiviśiṣṭādvaita*, *śaktiviśiṣṭaśivādvaita*, Śaktiviśiṣṭādvaita Vedānta
+  - º by *māyā*, see *māyāviśiṣṭa*
+- quality 51, 55, 83, 232, see *dharma*, *guṇa*
+- quality-possessor, see *dharmin*
+- quarrel 198, see *kalaha*
+
+### R
+
+- Radhakrishnan (Sarvepalli) 98, 220, 225
+- Rāghavendra(tīrtha) 31, 183–4
+
+[[P286]]
+
+- Raghunātha Varma 222–3
+- *rahasyārtha* 23, 71, 131, 227
+- Rāmacandra (Dīkṣita) 76
+- Rāmakṛṣṇabhaṭṭa 13
+- Rāmāśrama (Dīkṣita) 202
+- Raṅgarāmānuja 74, 175, 192, 194–5
+- *rasa* 63, 230
+- *rasadhvani* 63
+- *ratna* 101, 115, 231, 233
+- *ratnatraya* 131, 137, 199
+- reason 124, 126, see *hetu*, *sādhana*
+  - cf. inference, major term
+- reasoning 108, 142, 162, 165, see *tarka*, *yukti*
+- recent, see *arvācīna*, *navīna*, *navya*
+- reflective awareness, see *vimarśa*, and also *prakāśa*
+- relation 25, 40, 88
+  - between Brahman/Śiva and the world 6, 85, 213, 242–4
+  - between Brahman/Śiva and the self 87, 90, 214, 216, 243
+  - between Brahman, world and self 12, 26, 77, 244
+  - between Brahman and bliss 237–8
+  - between Viṣṇu-Nārāyaṇa and Brahman/ Śiva 136ff., 222
+  - between Śiva and Śakti 79, 134–5, 142–3, 210, 213
+  - between Brahman, *cicchakti* and space 79–80, 93ff.
+  - between *cicchakti* and space 80, 83, 136
+  - between *dharma* and *dharmin* 134ff., 237–8
+  - between body and embodied 87, 143, 244
+  - between Śrīkaṇṭha’s and Śaṅkara’s theologies 130, 146ff.
+  - between *liṅgāṅgasāmarasya* and *bhedābheda* 244
+  - between the two Mīmāṃsās 153ff.
+- restriction 38, 45, see *avadhāraṇa*
+- result, see *phala*
+- ritual
+  - Saiddhāntika 43
+  - Śaiva 32, 172–3
+  - Vedic 82, 92, 115, 121, 166–71
+  - Vīraśaiva 22, 24, 28, 32
+  - Mīmāṃsā º theory 81
+  - cf. worship
+- ritual action 104, 106, see *arpaṇa*, *karma*, *kriyā*
+  - as an aspect of the twofold nature of *dharma* 152–9, 182, 193, see *dharma*
+  - cf. ritual
+- ritual manual 2, 16, 18, 111, 202, 217, 227, see *paddhati*
+- rivalry 5, 35, 191
+- Rudra 41–2, 46–7, 52, 63, 68, 77, 139, 144, 164, 172, 179, 186, 190, 222
+  - as the Destroyer, see *saṃhārarudra*
+
+### S
+
+- Śabara(-svāmin) 45, 47, 77
+- *saccidānanda* 25–6, 40, 78, 90, 92, 103, 229
+- *ṣaḍakṣaramantra* ^{57}
+- Sadāśiva 43, 46, 48, 76, 109, 111, 160
+- *sādhana* 81–2, 128, 133, 155, 157, 168, 182
+- *sādhanacatuṣṭaya* 152, 183
+- *sādhya* 82, 120–1, 126–9, 155–7, 159, 182
+- Sadyojyotis 60
+- *saguṇa* 37, 39–40, 62, 70, 96–8, 101–2, 136, 138, 149–50, 179, 200–1, 219–20, 223, 232, 236
+- *saguṇabrahman* (or *saguṇa* Brahman) 63, 99, 152, 224
+- *saguṇopāsanā* 99
+- *śaivāgama* (or *śivāgama*) 16, 25, 106–11, 114–16, 160, 215, 224–5, 238, 252
+- Śaiva Siddhānta 16, 32, 43, 60, 76, 79, 83–4, 107–8, 110–14, 131, 176, 203
+- Śaiva Vedānta 2, 3, 6–8, 27, 32, 70, 117, 119, 208–10, 217
+  - cf. Śivādvaita Vedānta, Śaktiviśiṣṭādvaita Vedānta
+- Śaivism 2, 6–7, 9, 17, 111, 198, 201, 218–19
+  - Atimārga º 11
+  - Kashmirian º 79, 83
+  - Pāśupata º 11, 68
+- *śakala* 4, 177
+- *śākhā* 36, 50, 92, 168–71
+- *śaktiviśiṣṭa* 79, 86, 214, 240
+- *śaktiviśiṣṭādvaita* 22, 205, 212–16
+- Śaktiviśiṣṭādvaita Vedānta 9, 22–3, 70, 119, 175, 204–16, 239, 244
+  - differences with Śrīkaṇṭha’s and Appaya’s Śivādvaita 215–16
+- *śaktiviśiṣṭaśivādvaita* 22, 205, 207
+- *śaktyaṃśa* (or *śaktyavayava*) 86, 132, 137, 144
+- *samanvaya* 27, 78, 92, 199, 214, 241–2
+- *sāmānyapada* 45, 52
+- Samarapuṅgava (Śrīvaiṣṇava author) 60, 189
+- Samarapuṅgava (Dīkṣita) 200–1
+- *sāmarasya* 86, 107, 205, 243
+  - in Vīraśaiva theology 207, see *liṅgāṅgasāmarasya*
+- Sāmbaśiva 43, 63
+- Śambhu 36, 66, 76, 131, 135–6, 231, 235
+- *saṃhāra* 39, 139
+- *saṃhārarudra* 55, 146
+- *saṃsāra* 43, 102, 133, 212
+- *saṃskāra* 102, 169–70
+- *saṃyoga* 207
+
+[[P287]]
+
+- *śāntarasa* 63
+- *śarīra* 28, 78, 87, 143, 187–8, 244
+- *śarīrin* 87, 143, 244
+- Sarvajñātman 58, 84, 88, 100, 114, 147–9, 175, 219
+- *śāstraikya* 209
+- *ṣaṭsthala* ^{22}–^{4}, ^{205}, ^{215}
+- *ṣaṭsthalabrahman* ^{23}, ^{207}
+- Satyanātha (Yati) 175–6
+- *saviśeṣa* 97, 211
+- Sāyaṇa 4–5, 11
+- scriptures
+  - Vedic º 36–8, 41, 46, 66, 83, 94, 97–8, 101, 103, 105, 109, 114–15, 126–7, 129–30, 136, 146–7, 159, 169–71, 178, 181, 188, 190, 235, 238, 244, see *āgama*, *śruti*
+  - Śaiva º 8, 16, 26, 29, 71, 131, 167–8, 172–3, 205, 217, 223–4, see *āgama*, *śaivāgama*, *śivaśāstra*, *śivasiddhāntatantra*, *śivavākya*
+  - º of Śaiva Siddhānta 79, 111, see *siddhāntaśāstra*, *siddhāntatantra*, *upabheda*
+  - Pāśupata º, *see* Pāśupata
+  - Vaiṣṇava or Pāñcarātra º 13, 125, 142–4, 161–6, 168–9
+  - wrong interpretation of Śaiva º by Śaiva commentators 107–11, cf. mistaken view, *tāntrika*s
+  - non-dualist vs. dualist Śaiva º 110–11
+  - directly perceivable (extant) º (*pratyakṣaśruti*) 115, 168
+  - texts supporting º, see *upabṛṃhaṇa*
+- self
+  - individual º 26–7, 40, 80, 87, 96, 125, 127, 138, 142–7, 178, 186, 201, 243–4, see *jīva*
+  - supreme or inner º 51, 91–2, 103–6, 126, 140, 178, 192, 221, see *antarātman*, *ātman*, *parātman*, *pratyagātman*
+  - as made of bliss 240, see *ānandamaya*
+  - in Vīraśaiva theology, see *aṅga*, *aṅgasthala*
+- self-knowledge 59, 97, 105, 220, see *ātmabodha*
+- self-realization 77, 99, see *ātmabodha*
+- self-surrender, see *prapadana*, *prapatti*
+- sentient (entities) 12–3, 28, 112–14, 131, 144–5, 148, 150, 178, 209, 213–14, 229, see *citprapañca*, *cetana*
+  - see also *cidacitprapañca*, cf. insentient entities
+- *śeṣa* 20, 143, 186, 229
+- *śeṣin* 143, 186
+- Sevappa Nāyaka (of Tañjāvūr) 3, 176
+- sheath, see *kośa*
+  - as consisting of bliss, see *ānandamaya*
+- *siddhāntaśāstra* 131
+- *siddhāntatantra* 110–11
+- *siddhavastu* 156, 182
+- simile
+  - of two types of grain 135
+  - of fire and sparks of fire 242–3
+  - of serpent and its coil 243
+  - of light and its substratum 243, cf. *bhedābheda*
+- Śiva
+  - supreme º, see *paraśiva*
+  - as the authoritative author of the Vedas and Śaiva scriptures 109, 115–16, see *kartṛ*
+  - as both the material and efficient cause of the world 68, 77–8, 81ff., 107, 110ff., 203, see *nimittopādānakāraṇa*
+  - as only the efficient cause of the world, see *kevalanimitta*, *nimittakāraṇa*
+  - as qualified by Śakti, see *śaktiviśiṣṭa*, *śaktiviśiṣṭādvaita*, *śaktiviśiṣṭaśivādvaita*
+  - as endowed with a body or form, *see* body, form
+  - as connected to *māyā*, see *māyāśabalita*, *māyāvapus*, *māyāviśiṣṭa*
+  - as the thumb-sized person, *see* person
+  - as transcending the *trimūrti* 40–1, 46, 185–6, 192, 199, see *turīyaśiva*
+  - as granting liberation, see *muktihetu*
+  - as half-female, *see* Ardhanārīśvara
+  - as *dharmin* 134ff.
+  - as possessor of *māyā*, see *māyin*
+  - in Vīraśaiva theology, see *liṅga*, *liṅgasthala*
+  - incarnations of º, see *vibhūti*, *yogācārya*s
+  - relation to the Gaṅgā 56–8
+  - role in the *Mahābhārata* 50, 54, 63
+  - world of º, see *śivaloka*
+- *śivādvaita* 23, 25, 27, 205, 207, 211, 223–5
+  - Śrīkaṇṭha’s use of the term º to define his position 27–8, 78, 213
+- Śivādvaita Vedānta 1–3, 7–8, 10, 32–3, 38–9, 59, 65, 70–5, 84, 95, 97, 100, 117–19, 130, 171, 174, 176, 191, 194–5, 201, 218, 220, 227
+- Śivāgrayogin 17, 108–11, 113–15, 203
+- *śivaikya* (or *śivaikyatā*) 22, 25
+- *śivajīvaikya* 22, 25
+- Śivajñānayogin 203
+- Śivaliṅgabhūpa 18–19, 21, 48, 73
+- *śivaloka* 133, 138
+- Śivānubhava (Śivācārya) 213–14, 239
+- *śivapāramya* 60, 211
+- *śivaśāstra* 108
+- *śivasiddhāntatantra* 23
+- *śivatattva* 39, 111–12, 144, 200, 213
+- *śivātmaikya* 25
+- *śivavākya* 107
+- Śivayogi (Śivācārya) 24–7
+- *śivopāsanā* 133, 235
+- *smārta* 5, 117, 218
+
+[[P288]]
+
+- *smṛti* 3, 39, 48, 80, 101, 114–16, 129, 165, 180–1, 187, 200, 231, 243
+- space
+  - material º 23, 86, 95, 235, see *bhūtākāśa*, *mahābhūta*
+  - supreme º 79–80, 83, 92, 207, 234–5, see *mahākāśa*, *parākāśa*, *paramavyoman*
+  - of/as consciousness, see *cicchakti*, *cidākāśa*, *cidvyoman*
+  - in the heart 66, 91–4, 126–7, see *daharākāśa*
+  - difference between material º and supreme º 80, 94
+- specific words, see *viśeṣapada*
+  - cf. generic words
+- *śraddhā* 34, 106
+- *śraddhālu* 148–9
+- Śrīharṣa 102–4, 106
+- Śrīkaṇṭha (form of Śiva) 122, 204
+- Śrīkaṇṭha (author of Saiddhāntika works) 131, 134–5
+- Śrīkaṇṭha (Śivācārya)
+  - as an *avatāra* of Śiva 204
+  - teachers of º 10–11
+  - Rāmānuja’s influence on º 12–14, 21, 129
+  - as an invention of Appaya Dīkṣita 195–8
+  - followers of º 245, see *śrīkaṇṭhīya*
+- Śrīkaṇṭhayogi (or Śrīkaṇṭhācārya), *see* Śrīkaṇṭha
+- *śrīkaṇṭhīya* 210, 230, 242
+- Śrīpati
+  - early exponent of Śaivism 17, 217
+  - Vīraśaiva author of the *Śrīkarabhāṣya* 17, 24
+- Śrīvaiṣṇava
+  - scholarship prior to Appaya 118
+  - as Appaya’s opponents 31, 33, 35, 38, 44, 73, 123ff., 129, 152, 160
+  - reuse of º arguments by Appaya 162ff., 174
+- Śrīvatsa 26
+- Śrīvidyā 134
+- *sṛṣṭi* 39, 78, 136, 139, 234
+- *śruti* 4–5, 29, 36, 39, 48, 51, 53, 79–80, 82, 115, 124, 129, 133, 161–3, 165, 178, 200–1, 213–14, 236, 244
+- *śrutiśiras* (or *śrutiśikhara*) 44, 101, 115, 223, 231, 235
+- *śrutivirodha* 124, 161, 163
+- stasis 136, see *sthiti*, cf. five actions of Śiva
+- statement
+  - of qualities, see *guṇābhidhāna*
+  - about creation, see *kāraṇavākya*
+  - Upaniṣadic º presupposed by a [*Brahma*]*sūtra*, see *viṣayavākya*
+  - by experts, see *abhiyuktasūkti*, *āptavacana*
+- station (Vīraśaiva) 23, see *ekottaraśatasthala*, *ṣaṭsthala*, *ṣaṭsthalabrahman*, *sthala*
+- *stava* 31, 51
+- stealer 151, see *caura*
+- *sthala* 22–3
+- *sthiti* 39, 75, 78, 85, 139, 230
+- *sthūla* 28, 86, 214
+- *stotra* 31, 33, 39, 52, 59, 130–1, 139
+- *stuti* 31, 39, 82, 200
+- subordination
+  - in a ritualistic context, see *aṅga*
+  - of Kṛṣṇa to Śiva 61
+  - of Viṣṇu-Nārāyaṇa to Brahman 68
+  - of Viṣṇu-Nārāyaṇa to Śiva 35, 59, 100, 137ff., 177, 179–81, see *upasarjana*
+- substance 81, 159, 167, see *guṇin*
+- substratum, see *adhiṣṭhāna*, *āśraya*
+- subtle 81, 111, see *sūkṣma*, cf. coarse
+  - º matter, see *bindu*, cf. cause, Śaiva Siddhānta
+- Sucarita (Miśra) 122
+- Sudarśanasūri 7–8, 12, 20, 36, 44–7, 52, 68, 118–19, 123, 125, 128–30, 152, 154–9, 161, 163, 166–9, 174, 182–3, 191, 193–5, 223
+  - as Appaya’s nemesis 171–3
+- *śuddhādvaita* 37, 70–1, 76, 85, 94, 96–7, 146–7, 149–51, 211–12, 227
+- Śuddhādvaita Vedānta 9, 13, 20, 151, 175, 184–5, 189
+- suggested meaning 61–3, 91, 158, see *dyotita*, *vyaṅgya*, *vyañjita*
+  - cf. suggestion
+- suggestion (poetic) 61, 65, see *dhvani*, *vyañjana*
+  - º of a matter of fact, see *vastudhvani*
+  - see also *alaṃkāradhvani*, *rasadhvani*
+- *sūkṣma* 13, 28, 86, 209, 214
+- superimposition, see *adhyāsa*
+  - refutation of º 207
+- superiority 21, see *ādhikya*
+  - of Śiva over Viṣṇu-Nārāyaṇa 7, 31, 37, 49–50, 70, 74, 133, 139, 184
+  - of Viṣṇu-Nārāyaṇa over Śiva 56–7, 186, 222
+  - of Śiva over Kṛṣṇa 54, 62
+  - of Brahman over the *trimūrti* 46
+  - of Śrīkaṇṭha’s Vedānta over Rāmānuja’s 8, 75, 119–20, 129, 150–1, 174–5
+  - of Advaita Vedānta over other schools 75, 100, 119
+  - cf. inferiority, supremacy
+- suppletion 123, see *adhyāhāra*, cf. defects
+- support 15, 87
+  - Brahman as º of the self 140–1, see *pratiṣṭhā*
+  - Brahman as its own º 141
+  - Śakti as º of the world 132
+
+[[P289]]
+
+- support (*cont.*)
+  - space as º of the world 234
+  - Viṣṇu-Nārāyaṇa as º of the world 143, 186
+- supremacy
+  - of Śiva 3, 31–2, 49, 53, 56, 146, 174, 177, 181, 191, 202, 221, see *parabhāva*, *paratva*, *śivapāramya*
+  - º of Śiva suggested in the *Mahābhārata* 55, 60–3, see *śivapāramya*, cf. suggestion
+  - of Viṣṇu-Nārāyaṇa 144, 176, 183, 191, see *paratva*
+- Sureśvara 57, 88
+- Sūryanārāyaṇa (Dīkṣita) 200
+- Svaprabhānanda (Śivācārya) 27, 205, 208, 217
+- *svarūpa* 80, 94, 99, 187, 224
+- *svarūpalakṣaṇa* 78
+- *svavacana* 163, 165, cf. Vāsudeva
+- Śveta 10–11, 230
+
+### T
+
+- *tamas* 55–6, 222–3
+- *tāntrika*s 107–9
+- *tarka* 51, 107
+- Tātācārya (lineage) 8, 35, 176, 191
+- *taṭasthalakṣaṇa* 78
+- *tātparya* 29, 60, 93, 108–9
+- *tattva* 23, 25, 40–1, 43, 48, 54, 60, 85, 97, 108, 111–12, 144, 148, 172, 180, 206, 211, 215
+- *tattvātīta* 112
+- theory of apparent transformation, see *vivarta*, *vivartadṛṣṭi*, *vivartavāda*
+  - defence by Appaya 84, 86–9, 95, 100, 114, 149, 175
+  - refutation by Saiddhāntikas 112–13
+  - refutation by Vīraśaivas 206–8, 213
+- theory of real transformation 77ff., see *pariṇāma*, *pariṇāmadṛṣṭi*, *pariṇāmavāda*
+  - as a preliminary step towards *vivartavāda* 87–8, cf. Sarvajñātman
+- thesis, see *pratijñā*
+  - cf. inference
+- *tirobhāva* (or *tirodhāna*) 78, 132, cf. five actions of Śiva
+- tolerance 98, 100, 138, 146, 174
+- transcendence, see *turīya*, *turīyakoṭi*
+  - of Śiva over the *trimūrti* 55, 179, 192–3, 199, see *trimūrtyatirikta*, *trimūrtyuttīrṇa*, *turīyaśiva*
+  - of Viṣṇu-Nārāyaṇa over the *trimūrti* 179, 181, 186
+  - of Śiva over the *guṇa*s, see *guṇātīta*
+  - of Śiva over the *tattva*s 111, see *tattvātīta*
+  - of Viṣṇu-Nārāyaṇa over emanations 186
+- transformation
+  - apparent º, see *vivarta*
+  - real º, see *pariṇāma*
+  - of Śiva into the world 81–2
+  - of Śiva’s *śakti* into the world 14, 95
+  - impossibility of º for *cicchakti* 112–13
+  - *jīva* as a º of Śiva or *cicchakti* 95, 133, 142
+  - psychical º of Śiva’s *cicchakti* 141–3
+  - space, etc. as a º of Viṣṇu-Nārāyaṇa 235
+  - Śrīkaṇṭha’s theory of º 77, 86, 114, 203
+  - see also *vikāra*
+- *trayībāhya* 167
+- treachery, see *droha*
+- *trimūrti* 40–3, 46, 55, 63, 146, 179–80, 181, 185–7, 192–3, 199, 220
+- *trimūrtyatirikta* 46
+- *trimūrtyuttīrṇa* 146
+- *turīya* 42–3, 186
+- *turīyakoṭi* 179–80, 185–6
+- *turīyaśiva* 179
+- Tyāgarāja (Śāstri) 33, 202
+
+### U
+
+- Umā 19, 38–9, 41–3, 96, 132–3, 136–7, 201, 235
+- Umāpati (Śivācārya) 16–17, 29, 110, 203
+- union
+  - of Śiva with the worshipper in Śrīkaṇṭha’s theology 96
+  - between Śiva (*liṅga*) and self (*aṅga*) in Vīraśaiva theology 27, 214, see *advaita*, *liṅgaikya*, *liṅgāṅgasāmarasya*, *liṅgāṅgasaṃyoga*, *sāmarasya*, *saṃyoga*, *śivādvaita*, *śivaikya*, *śivajīvaikya*, *śivātmaikya*
+  - with one’s favorite deity, see *iṣṭadevatā*
+- unity 14, 169, 220, 225
+  - of the two Mīmāṃsās 13, 155–6, 159, 183, 194, see *aikaśāstrya*, *aikya*, *śāstraikya*
+  - of the sentence, see *ekavākyatā*
+  - of the deities of the *trimūrti* 45, 192, see *aikya*
+  - of the self 221
+  - between the worshipper and Śiva 24–6, 214, cf. union
+- *upabheda* 108, 111
+- *upabṛṃhaṇa* 51, 53, 55, 140, 147
+- *upādāna* 82, 111–13, 136, 203, 207, 234
+- *upādānakāraṇa* 35, 59, 79, 81, 83, 107, 131, 137, 146, 160, 207
+- *upādhi* 39, 158
+- *upakrama* 31, 129
+- Upaniṣads, see *śrutiśiras*, *vedāntavākya*
+  - coherence of º, see *samanvaya*
+  - great sayings in the º, see *mahāvākya*
+- *upāsaka* 48–9, 67, 244
+- *upasaṃhāra* 31, 91–2, 100, 129, 196, 220
+- *upāsanā* 93, 97, 133, 138, 212, 235–6
+- *upasarjana* 180, 185–6
+- *upāsti* 148, 234
+
+[[P290]]
+
+- Utpaladeva 15–16, 21, 80, 106, 114
+- Uttaramīmāṃsā (Vedānta) 13, 119, 152–8, 182, 209
+
+### V
+
+- *vacana* 15, 21, 33, 40, 51, 60, 86, 110, 131, 143, 145, 163–5, 167–8, 197, 238
+- Vācaspati (Miśra) 12, 52, 73, 77, 109, 143
+- *vācya* 61–2
+- Vādirāja 117, 183
+- *vaidika* 43–4, 68, 83, 111, 122, 129, 145, 160, 165, 167–9, 177, 187
+- Vaikhānasa 160, cf. Pāñcarātra
+- Vājasaneyaśākhā 170, cf. Ekāyanaśākhā
+- Vallabhācārya 7, 13, 20, 184, 189
+- Vāmana (grammarian) 193
+- Vanamālī (Miśra) 176
+- *vapus* 4, 40, 42, 179
+- Varadācārya 9, 20, 123, 175, 195, 197–8
+- *vastudhvani* 62–3
+- *vastuvirodha* 243–4
+- Vāsudeva 91, 161
+  - as author of Pāñcarātra scriptures 162–5
+  - relation to Lakṣmī 142–3
+- Vātsyavarada(guru) 20, 44, 46, 68, 118, 172
+- *vedabāhya* 25
+- *vedāntavākya* 242, *see* Upaniṣads
+- Vedas 21, 23, 34, 43–4, 54, 113, 128, 145, 152–6, 162–3 170, 180, 184, 221, 223–5, 234, see *śruti*
+  - equality to Śaiva or Vīraśaiva scriptures 16, 25, 107–10
+  - status vis-à-vis Śaiva scriptures according to Appaya 115–16, 160
+  - as stolen by Vāsudeva 164
+  - eligibility to the study of º and Pāñcarātra 165–9
+- Vellore 2–3, 31, 218, 221
+- Veṅkaṭanātha 2, 7, 13, 20, 29, 60, 64, 68, 91, 118, 123, 142–3, 161–3, 166, 173–4, 189, 191–3, 221
+- *vibhāga* 13, 39, 145, 155
+- *vibhūti* 19, 24, 36, 43, 55, 63, 80, 146, 160, 180–1, 187
+- *vicāra* 105, 156–8, 182–3
+- *videhakaivalya* 102
+- *vidhāna* 93, 121, 148, 169
+- *vidhi* 46, 93, 105
+- Vidyāraṇya 11, 103–4, 106
+- view
+  - of apparent transformation, see *vivartadṛṣṭi*
+  - of real transformation, see *pariṇāmadṛṣṭi*
+- *vigraha* 42–3, 97, 179, 232
+- Vijayanagara (empire) 2, 4, 5–6, 8, 22, 35, 117, 189
+- Vijayīndra 3, 9, 19–20, 31, 117, 175–85, 191–2, 194, 209
+- Vijñānabhikṣu 184
+- *vikalpa* 26, 165
+- *vikāra* 88, 133
+- *vimarśa* 16, 207–8
+- *vipariṇāma* 120, 122
+- *vipralambha* 164
+- *vipratiṣedha* 123–5, 161–3, 165
+- Virakta (Tōṇṭadārya) 24
+- Vīraśaiva
+  - º school of Vedānta, *see* Śaktiviśiṣṭādvaita Vedānta
+  - º *maṭha* 239
+  - synonyms of the word º 215
+  - º doctrine of “six stations”, see *ṣaṭsthala*
+  - º *ācārya*s, see *pañcācārya*
+- *virodha* 54, 79, 95, 107, 125, 143–4, 180, 185, 238, 243
+- Virūpākṣa 5, 19
+- *viṣayavākya* 124
+- *viśeṣaṇa* 28, 55, 85–6, 90–2, 142, 207
+- *viśeṣapada* 45
+- *viśeṣya* 85, 90–1, 123
+- *viśiṣṭa* 19, 27–8, 41, 43, 78–9, 83, 85–6, 97, 201, 203–4, 207, 213–14, 219, 240, 244
+- *viśiṣṭādvaita* 12, 29, 78, 86, 96, 149, 151, 211, 219, 227, 242
+- *viśiṣṭādvaitavādin* 12, 85, 140–1, 244
+- Viśiṣṭādvaita Vedānta 3, 5, 7–8, 12–13, 20–1, 28, 37, 72–7, 83, 85, 97, 117–19, 123, 130, 146–7, 155, 161, 169, 171, 174, 176, 183, 195, 199, 206, 218, 220
+- *viśiṣṭaśivādvaita* 12, 27–8, 78, 85, 213
+- *viṣṇuloka* 133, 138
+- Viṣṇu-Nārāyaṇa
+  - as the material cause of the world 131, 136ff., 146
+  - as an aspect of Śakti 137–9, 177, see *aṃśa*, *śaktyaṃśa*
+  - as either an individual self or a deity 100, 137–8, 144–6, 221
+  - as the fourth entity transcending the *trimūrti* 180–1
+  - as a worshipper of Śiva or Brahman 35, 48–9, 59, 62, 140, see *upāsaka*
+  - as endowed with defects 56, 222
+  - origination of the Gaṅgā river from º’s toe 56–8
+  - world of º 236, see *viṣṇuloka*
+- *viṣṇutattva* 185–6
+- Viśvanātha (Vājapeyin) 202
+- Viśvārādhya 217, 239
+- *vivarta* 95, 114, 124, 150
+- *vivartadṛṣṭi* 148
+- *vivartavāda* 77, 83–4, 87–8, 95–6, 112–14, 147, 149, 175, 206, 208, 213, 220
+- *vivartavādin* 100, 207
+- Vivekananda (Swami) 220
+
+[[P291]]
+
+- void 26
+  - of consciousness 136, see *cidambara*, *cidambaraśakti*
+- *vyaṅgya* 61
+- *vyañjana* (or *vyañjanā*) 61, 91
+- *vyañjita* 55, 61, 150
+- Vyāsa (or Dvaipāyana, Vedavyāsa) 145
+  - as author of the *Brahmasūtra*s 39, 51, 54, 101, 120, 163, 197, 206, 230, 232, 239
+  - as author of the *Mahābhārata* 51, 54, 60–1, 65
+  - as author of Pāñcarātra scriptures 163
+  - as Viṣṇu 65
+  - cf. Bādarāyaṇa
+- Vyāsatīrtha 5, 19, 31, 35, 44, 117, 129, 175–6, 181, 183–4
+- *vyavadhāraṇakalpanā* 120, 125
+- *vyavasthā* 165–6
+- *vyoman* 26, 84, 240
+- *vyūha* 186
+- *vyutpatti* 41, 214
+
+### W
+
+- will, see *icchā*
+- worship, see *dharma*, *pūjā*, *upāsaka*, *upāsanā*, *upāsti*
+  - of Śiva 2, 7, 22, 24, 32, 34, 39, 43, 48, 59, 61, 68, 80, 96, 101–6, 115, 139, 198, 212, 218–20, 228, see *ārādhana*, *śivopāsanā*
+  - of Śiva in the heart 26, 90–4, 100, 200, see *daharākāśa*, *daharavidyā*
+  - of Śiva/Brahman by Viṣṇu-Nārāyaṇa, *see* Viṣṇu-Nārāyaṇa
+  - of Śiva by Kṛṣṇa 61, 64–5
+  - of Viṣṇu-Nārāyaṇa 37, 47, 100, 119, 133, 138, 145, 160, 174, 178, 188, 221, 223
+  - of Viṣṇu-Nārāyaṇa by Śiva 57
+  - of the embodied Brahman 37, 42, 67, 97–9, 224, see *saguṇabrahman*, *saguṇopāsanā*
+  - of Umā 133
+  - of space 132
+  - as the object of the Pūrvamīṃāṃsā, see *ārādhana*
+  - purificatory role of º, see *antaḥkaraṇaśuddhi*
+
+### Y
+
+- Yādavaprakāśa 172, 177
+- Yāmuna 73, 118, 161–4, 170–1, 174
+- Yoga 166–7, 236
+- *yogācārya*s 11, 231
+- *yogarūḍhi* 181
+- *yojanā* 99, 126–7
+- *yukti* 27, 33, 78, 163, 165
