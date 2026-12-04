@@ -1,0 +1,686 @@
++++
+title = "General Index"
+proofreader = ["Gemini 4 Hydrogen"]
++++
+
+[[P380]]
+
+## General Index
+
+Sanskrit, Tamil, and Prakrit words, including titles of works, are typeset in italics. Sanskrit and Tamil proper names are written in a non-italic, standard typeface with capitalised initial letters. English words are presented in a non-italic, standard typeface. The boundaries between these categories are sometimes fluid.
+
+- Abhayadatta, 126–129
+- Abhidhamma, 308
+- Abhinanda, 214
+- Abhinavabhāratī, 237
+- Abhinavagupta, 140, 171
+- abhiṣeka, consecration, 135, 136, 148, 150–153
+- Abhona plates, 81, 82
+- Acala (Vighnāntaka), 26
+- Agni, 106, 153
+- Aihole stone inscription, 252, 253
+- Ajanta, 83, 90
+- Ājīvikas, 335–337
+- Amaruśataka, 219
+- Amoghapāśa Lokeśvara, 27, 90
+- Ānandavardhana, 216, 218, 221
+- Andhakāsuravadha, 30, 36, 62
+- Āndhradeśa, XI, 249, 250
+- Appar, 296, 300, 301, 303, 317
+- aptitude, as qualification of donors, 271–273, 275, 276, 279, 282, 286, 287
+- Arhat, VII, 56
+- Aruṇanti Civācāriyar, 307–314, 316, 321
+- Atiśa, 57
+- Aurangabad, 75, 82, 84, 85, 87–93, 95
+- Avalokiteśvara, 34, 41–43, 46, 52, 58, 59, 61, 90, 91, 93, 219, 226, 228, 234
+  - Amoghapāśa Lokeśvara, 27, 90
+  - Hālāhala Lokeśvara, 42, 45, 47
+  - Lokeśvara, X, 218, 228, 229, 232, 233
+  - Nīlakaṇṭha Lokeśvara, 46
+  - Padmanartteśvara, 41, 42
+  - Siṁhanāda Lokeśvara, 47, 48, 51
+- awakening, 26, 30, 302
+- Aṭaikkalappattu, 301, 303
+- Aṭṭahāsa, 16, 17
+- Bādāmi Cālukyas, 252
+  - Pulakeśin II, 252, 253
+- Balarāma, 29, 106
+
+[[P381]]
+
+- Bāṇa, 214, 215, 219, 220, 225, 237, 238, 246
+- Bangarh (Koṭīvarṣa, Devīkoṭa), IV, 2, 12–14, 16, 37
+  - plate, 19
+  - stone inscription, 17, 19
+- belligerence, as qualification of donors, 252, 253, 268
+- Bengal, I, III, IV, X, 1, 11, 12, 14, 15, 17, 25, 26, 28, 30, 33, 34, 37, 41, 42, 47, 49–51, 53, 57–62, 104, 127, 194–196, 201, 206, 213, 214, 225, 335, 336
+- Bhagalpur, 17, 102
+  - copperplate inscription, 2, 5, 7, 8, 12, 18
+- Bhagavadgītā, 330
+- Bhairava, 16, 17, 27, 31, 33, 34, 36, 37, 39, 54, 62, 70, 140, 149, 150, 152, 169
+  - Śabdarāśibhairava, 149, 150
+- Bhairavī, 149, 150
+- Bharuch, 82
+- Bhauma-Karas, IX, 185, 187, 188, 191, 192, 194, 195, 197–201, 266, 286, 329
+  - Bhauma-Kara era, 187, 188, 190
+  - Daṇḍimahādevī, 187, 204, 205, 207
+  - Dharmamahādevī, 187, 192, 205
+  - Śivakara II, 201
+  - Śivakara III, 189, 191, 203, 204, 254, 255, 289
+  - Śubhākara I, 188, 200, 201, 254, 255, 289
+  - Śubhākara II, 190, 200, 201
+  - Śubhākara III, 187–189, 191, 203
+  - Śubhākara IV, 187, 203, 255
+  - Śubhākara V, 187
+  - Tribhuvanamahādevī II, 187, 189, 204
+  - Tribhuvanamahādevī III, 187, 190, 204
+  - Vakulamahādevī, 187, 192, 205
+- Bhavabhaṭṭa, 140, 144, 154–156, 158, 161–163, 177
+- Bhavabhūti, 214
+- Bhaviṣyapurāṇa, VIII
+- Bhīma I, 259
+- Bhoja, 14, 237
+- Bhrikutī, 41
+- Bhāgīrathī, 17
+- Bihar, I, VI, 1, 5, 6, 12, 15, 17, 25–27, 33, 42, 51, 62, 102, 104, 116, 119, 126, 195, 201
+- bīja, bījamālā, 159
+- Biramapuram, 298
+- Bodhgaya, 10, 17, 28, 33, 53
+- bodhi tree, 308, 318
+- Bodhisattva, 27, 41, 42, 46, 47, 52, 53, 56, 58, 59, 89–93, 120, 213, 214, 218, 229
+
+[[P382]]
+
+- Brahmā, 25, 27, 29–31, 59, 61, 106, 153, 227, 228, 232, 233, 236, 240, 265
+- Brahmanism, 20, 21, 28, 29, 61, 76, 93, 102–104, 106–112, 124–126, 133, 164, 167, 188, 190–195, 197–201, 254, 260–262, 265, 266, 295, 318
+- Brahmayāmala, IV, VIII, 137–139, 141, 143, 144, 158, 159, 165, 167, 174
+- Brahmin, 112, 126, 162, 164, 167, 188, 190–193, 195, 198–201, 254, 260–262, 265, 266, 318
+- Br̥hatkathā, 237–240, 242
+- Buddha, VII, X, 1, 3, 5, 8, 14, 15, 20, 25, 28–30, 36, 51, 56, 58, 61, 76, 80, 89, 90, 93, 109, 126, 130, 166, 167, 171, 172, 213, 218, 219, 222, 225, 240–242, 301, 305, 311, 312, 318, 319, 332
+  - as a teacher, 129, 240
+  - Tathāgata, 58–60, 77, 151, 152
+- Buddhabhaṭṭāraka, 192
+- Buddharāja, 81, 82
+- Buddhism, I–XII, 1, 56, 57, 75–81, 83, 84, 86–91, 93, 95, 101–112, 115, 119, 120, 124–130, 135, 136, 139–141, 146, 151–153, 162, 165, 166, 169, 171, 185, 187–189, 191–201, 214, 218, 219, 230, 234, 242, 249–252, 254–256, 259–263, 265–269, 271–275, 280, 282–288, 295, 297–309, 311–315, 317–322, 324, 325, 327, 329–332, 335
+  - Tamil, 295, 296, 298–300
+  - Tantric, III, VIII, IX, 90, 126, 135, 136, 140, 141, 150, 165–167, 170
+- Buddhist teachers, 57, 102, 105, 126
+- cākkiyar, 304, 306
+- Cakrasaṁvara, 33, 34
+- Cala mantra, 149, 157
+- Campā, 16, 17
+- Campantar, 296–301, 304–306, 313, 317, 321
+- Cāmuṇḍā, 34, 36, 38, 62, 70
+- Caṇḍikā, 15, 16
+- Candragupta II, 336
+- Carcā, IV, 3, 12, 14, 16, 17
+- Cariyāpiṭaka, 319
+- Cauttirāntika, 307–311, 314–316
+- Chandonuśāsana, 237
+- Chidambaram, Puliyūr, 317, 318
+
+[[P383]]
+
+- Civañāṉa Cittiyār, 297, 307, 319, 321, 322
+  - Parapakkam, 327
+- Cīvaravastu, 332
+- Civañāṉa Pōtam, 297
+- compassion, 221, 251, 255
+- consecration, abhiṣeka, 135, 136, 148, 150–153
+- copperplate inscriptions, 1–3, 7, 8, 11, 12, 15, 18–20, 37, 62, 81, 82, 109, 185, 187, 189, 194, 198, 199, 234, 239, 250, 254–256, 258, 260, 267, 283, 285–287, 289, 295
+- cremation ground, śmaśāna, 34, 36, 143–146, 168
+- Cuntarar, 296, 298, 300, 317
+- Cākkiyar, 305, 306, 322
+- cākkiyar, 299
+- Cāri Puttaṉ, 304, 305
+- Cēkkiḻār, 296, 298, 304, 305
+- Ḍākinī, 155
+- Dakṣiṇāmūrti, 104, 105, 113–119, 123, 128–130, 139–141
+  - Jñāna-Dakṣiṇāmūrti, 117
+  - Vīṇādhara-Dakṣiṇāmūrti, 117
+  - Vyākhyāna-Dakṣiṇāmūrti, 113, 116–118
+  - Yoga-Dakṣiṇāmūrti, 117
+- Dakṣa (poet), 234
+- Dakṣa’s sacrifice, 320
+- Daṇḍimahādevī, 187, 204, 205, 207
+- Deccan, V, 75, 76, 79–81, 83, 84, 86, 89, 95, 249, 252, 283
+- Devapāla (811–846? ce), 3, 15, 18, 20, 109, 226, 227, 254, 289
+- Devīpurāṇa, VIII
+- dharmacakra, 1
+- Dharmamahādevī, 187, 192, 205
+- Dharmapāla (779–811? ce), 3, 5, 7, 10, 15, 18, 20, 109
+- Dharmāraṇya, 16, 17
+- Dharmaśiva, 13
+- Dhruvasena (625–643 ce), 331
+- dhyānāsana, 89, 93, 120
+- divinity, as qualification of donors, 270, 272, 273, 275, 277, 278, 282, 286
+- Divyāvadāna, 76, 332
+- Durgā, 15, 30
+- Durvāsas, 13, 14
+- Dīpavaṁsa, 76
+- Early Inscriptions of Āndhradeśa Project, 259, 261, 262, 265, 266, 281, 282, 285, 286
+- East India, I, III, IV, VI, X, 335
+- Eastern Cālukyas, 250, 255, 258–260, 262, 263, 265, 266, 274–276, 279–282, 284
+- Elephanta, 81–85, 87
+- Ellora, 75, 81–90, 93, 120
+- epigraphy, III, IX–XI, 1–21, 185–205, 249–289, 331–348
+
+[[P384]]
+
+- Gaja-Lakṣmī, 106
+- Gaṇeśa, Gaṇapati, Vināyaka, 16, 26, 28, 219, 225
+- Gaṅgā, 17, 237
+- Gauḍa, 13
+- Gaüḍavaho, 235, 241
+- Gaurī, 236, 237, 239
+- Genghis Khan, 47
+- Ghaṇṭākarṇa, 34, 47, 49–51
+- Ghaṇṭīśa, 16, 17
+- Gilgit manuscripts, 151, 152
+- Godan Khan, 47
+- Goddess, 14, 17, 26, 34, 36, 62, 103, 106, 124, 235–237, 240, 241, 306, 320
+  - Bhairavī, 149, 150
+  - Cāmuṇḍā, 34, 36, 38, 62, 70
+  - Caṇḍikā, 15, 16
+  - Carcā, 12, 14
+  - Durgā, 15, 30
+  - Gaurī, 236, 237, 239
+  - Pārvatī, 62, 103, 106, 124, 235–237, 306
+  - Umā, 33, 127, 238
+- Golagīmaṭha, 13, 14
+- Gopakṣetra, 14
+- Gopāla I (–779? ce), 3, 5
+- Gopāla II (873–878? ce), 7, 8, 10, 19, 20
+- Gopāla III (969–975? ce), 19
+- Gopāla IV (1144/45–1158 ce), 19
+- Govindavarman I, 265, 267
+- Guhyasamāja, VIII, 141, 159
+- Guhyasūtra, 140, 145, 146, 174, 175
+- Gujarat, 76, 79, 82–84, 198, 201, 337
+- Guptas, 109, 335, 337
+  - Gupta period, 253
+  - Gupta seals, 108, 109
+  - late Gupta period, 28
+  - post-Gupta period, 28
+- guru, 318–320
+- Gwalior, 14
+- Gārgya, 120
+- Hālāhala Lokeśvara, 42, 45, 47
+- Hara, 31
+- Haracaritacintāmaṇi, VIII
+- haraṇa, 213, 216
+- Haravijaya, 159, 241
+- Hari, 31
+- Hariścandra mountain, 80
+- Harṣa (poet), 220, 236
+- Harṣacarita, 220, 237, 243
+- Harṣavardhana, 108, 109, 220, 237
+- Hayagrīva, 41
+- Hemacandra, 218, 237
+- Hetukeśa, Hetukeśvara, IV, 15, 17
+- Hevajra, 27, 30, 31, 33, 34, 52, 61
+  - Cakrasaṁvara, 33, 34
+  - Kapāladhara, 32, 34
+- Hevajratantra, 27, 30, 31, 136, 143, 166–172
+- Hevajravyākhyāvivaraṇa, 31
+- Himālaya, 15, 116, 245
+- Hinduism, 25–31, 34, 36, 57, 58, 60–62, 106, 116, 130, 193, 198, 199, 227, 240, 249–251, 287, 295
+
+[[P385]]
+
+- Huviṣka, 91, 342
+- HŪṀ syllables, 157–159
+- Indian Ocean, 76, 82, 83
+- Indra, Śakra, Sakka, 25, 29–31, 61, 190, 228, 230
+- Indraśiva, 13
+- initiation, II, IV, 127, 128, 150
+  - Buddhist, 135, 150, 152, 153
+  - imparted on kings, 17
+  - Mantramārga, 137, 139, 172
+  - Pāśupata, 79, 118
+  - Śaiva, III, VIII
+- Jainism, XII, 133, 215, 218, 252, 259–263, 265, 266, 271, 274, 276, 277, 280, 287, 291, 295, 298, 300, 304, 312, 335
+- Jayabhadra, 140, 143, 147, 152, 154, 157, 160, 161, 163, 164, 176, 177
+- Jayadrathayāmala, VIII, 137–139, 141, 143, 145, 146, 154, 174, 176, 177
+- Jayanātha, 338
+- Jayapāla, 5
+- Jayaratha, 171
+- Jayāśramavihāra, 192, 196
+- Jina, VII, 36
+- Jiṣṇugupta, 341
+- Jvarāsura, 50
+- Kailāsa, 231
+- Kalacuris, V, 14, 81–84, 95, 255
+  - Buddharāja, 81, 82
+  - Kr̥ṣṇarāja I, 81, 82, 84–86
+  - Śaṅkaragaṇa, 81–83
+- kālakūṭa, 216
+- Kālidāsa, 253
+- Kaliṅga, 226
+- Kalyan (Konkan), 83
+- Kambala, 57, 140, 143, 144, 178
+- Kāmikāgama, VIII
+- Kanauj, 214, 215, 234
+- Kanheri, V, 78, 79, 83, 84
+- Kapāladhara Hevajra, 32, 34
+- Kāraikkāl Ammaiyār, 296
+- Kaṭavuḷ Māmuṉivar, 297, 317, 319, 320
+- Kauruṣya, 120
+- Kauśika, 120
+- Kāvyādarśa, 229, 233, 234
+- Kāvyānuśāsana, 218
+- Khilchipura, 83
+- Khoh, 338–340
+- Konkan, 75, 76, 78, 80, 81, 83, 84, 95
+- Koṭīvarṣa (Devīkoṭa, Bangarh), IV, 14, 16
+- Kr̥ṣṇa, 16, 29, 42, 110
+- Kr̥ṣṇarāja I, 81, 82, 84–86
+- Kṣatriya, 162
+- Kubjikāmata, 143, 170
+- Kumāragupta I, 335, 343
+- Kuṣāṇas, 91
+  - Huviṣka, 91
+  - Vāsudeva, 91
+- Kāśyapa, 332
+- Kṣemarāja, 140, 178
+- Kṣemeśvara, 15, 16
+
+[[P386]]
+
+- Laghuśaṁvara, VIII, IX, 135–141, 143, 145, 146, 148, 150–155, 157–166, 168, 176–178
+- Lajjā Gaurī, 85–88
+- Lakṣmī, 106, 199, 230, 233
+  - Gaja-Lakṣmī, 106
+- Lakulīśa, 10, 79, 81–83, 86, 89, 93, 94, 105, 116, 119–123, 129, 130
+- land grant, 227, 254, 255, 259, 260
+- liṅga, 4, 10, 11, 16, 28, 85, 88–90, 93, 102, 110, 120–122, 124, 125, 130, 140, 153, 261, 262, 306, 341
+  - attribute of Lakulīśa, 120–122
+  - installation of, 4, 11, 262
+  - worship of, 93, 124, 125, 306, 333
+- Lokeśvara
+  - Amoghapāśa, 27, 90
+  - Avalokiteśvara, X, 218, 228, 229, 232, 233
+  - Hālāhala, 42, 45, 47
+  - Nīlakaṇṭha, 46
+  - Siṁhanāda, 47, 48, 51
+  - Śiva, 57, 58
+  - Viṣṇu, 57, 58
+- lotus throne, 122
+- Madanapāla (1144/45–1165 ce), 19
+- Madhya Pradesh, 14, 79, 83
+- mahābhūta, 308, 309, 313
+- Mahādeva, 87, 118, 127
+- Mahākāla, 36, 37, 40, 62
+- Mahānipāta, 319
+- Maharashtra, 75, 76, 80
+- Mahāsubhāṣitasaṁgraha, 219
+- Mahāvaṁsa, 76
+- mahāvihāra, VI, 30, 126
+  - Nālandā, VI, 7, 18, 28, 29, 33, 49, 50, 53, 56, 57, 101–105, 108–110, 112, 113, 115–120, 122–124, 126, 129, 130
+  - Somapura, VI, 1, 7, 28, 31, 110, 111
+  - Vikramaśīla, VI, 1, 28, 42, 43, 52, 53, 57, 111
+- Mahāvratadhārin, 193
+- Mahendrapāla (846–861? ce), 3, 5, 7, 16–18, 109, 227
+- Maheśvara, 31, 33, 52, 78, 80, 81, 125, 126, 128, 251
+  - Yakṣa, 77
+- Mahīpāla I (987–1035? ce), III, 13–15, 19, 21
+- Maitrakas, 198, 286, 331, 338
+- Mandsor, 83, 84
+- Māṇikkavācakar, 296, 297, 300, 301, 303, 317, 320, 323
+- Mañjuśrī, 52, 59, 234
+- Mañjuśrīmūlakalpa, 56
+- mantra, 91, 152, 155–160, 169, 170
+  - Cala, 149, 157
+  - HŪṀ, 157–159
+  - manipulation rituals, 153, 156–158, 160
+  - [[P387]] Oṁ Maṇipadme Hūṁ, 91
+  - Oṁ Namaḥ Śivāya, 91
+  - recitation, 334
+  - Tantric, 152, 153, 155–160, 169, 170
+- Mantranaya, VIII
+- manuscript colophons, 194, 195, 227
+- Maraiñāṉa Campantar, 307
+- Mārīcī, 26, 27
+- martiality, as qualification of donors, 269, 271–273, 275–278, 283–287
+- maṭha, IV, 2, 11, 13, 15–17, 21, 27, 29, 53, 190, 201, 329, 331
+  - Golagīmaṭha, 13, 14
+- Mathurā, 93, 120
+- Mattamayūras, 14
+  - Dharmaśiva, 13
+  - Indraśiva, 13
+  - Mūrtiśiva, Mūrtiśambhu, 12–14
+  - Rūpaśiva, 14
+  - Sarvaśiva, 13, 14
+  - Vidyāśiva, 13
+- Mausula, 79
+- Mayūra, 220–223, 227, 234
+- Meykaṇṭa Cāttiraṅkaḷ, 297, 307, 316
+- Meykaṇṭa Tēvar, 307
+- Mīnapa, Matsyendra, 127, 128
+- Mitra, disciple of Lakulīśa, 120
+- morality, as qualification of donors, 269, 271
+- Mr̥tyuñjaya, 37, 46
+- Mūlarāja, 258, 259, 262, 263, 266, 268, 273, 275, 282, 285, 286
+- Mūlasarvāstivādavinaya, 76, 332
+- Mūlasarvāstivādins, 332, 335
+- Mumbai, 78, 82
+- Murāri, 214
+- Mūrtiśiva, Mūrtiśambhu, 12–14
+- Musula, Musulendra, 79
+- Nāgapaṭṭiṉam, 295
+- Nagardhan plates, 82
+- Nairātmyā, 34
+- Nālandā, VI, 7, 18, 28, 29, 33, 49, 50, 53, 56, 57, 101–105, 107–113, 115–120, 122–126, 129, 130
+- nālvar, 296, 300
+- Nampi Āṇṭar Nampi, 296, 298
+- Nānna, 190, 192
+- Nānneśvara, 190, 192
+- Nannrāja I, 343
+- Nārāyaṇapāla (878–932? ce), III, 2, 5–8, 18, 20, 21, 196
+- Narendra (king), 342
+- Nasik, 82
+- Nāthacandra, 336
+- Nāṭyaśāstra, 237
+- nāyaṉmār, 298, 303, 304, 317
+- Nayapāla (1035–1050? ce), III, IV, 2, 8, 12–15, 17, 19, 21
+- Neulpur (Darpan) plate, 188, 254, 255
+- Nīlakaṇṭha, 46
+  - [[P388]] Lokeśvara, 46
+- Niśvāsamukha, 139
+- Niśvāsatattvasaṁhitā, 139, 143, 145, 146, 174, 175
+- non-violence, 251
+- Odisha, 17, 120–122, 185, 190, 194
+- Oṁ Maṇipadme Hūṁ, 91
+- Oṁ Namaḥ Śivāya, 91
+- Padmanartteśvara, 41, 42
+- Padmavajra, VIII
+- Pāhārpur, Somapura, VI, 1, 7, 28, 31, 110, 111
+- Paiśācī, 237
+- Pālas, III, IV, VI, 1–3, 5, 7, 8, 11–13, 17–22, 71, 102, 108, 109, 124, 196, 197, 214, 215, 219, 226, 234, 255, 286
+  - Devapāla (811–846? ce), 3, 15, 18, 20, 109, 226, 227, 254, 289
+  - Dharmapāla (779–811? ce), 3, 5, 7, 10, 15, 18, 20, 109
+  - Gopāla I (–779? ce), 3, 5
+  - Gopāla II (873–878? ce), 7, 8, 10, 19, 20
+  - Gopāla III (969–975? ce), 19
+  - Gopāla IV (1144/45–1158 ce), 19
+  - Jayapāla, 5
+  - Madanapāla (1144/45–1165 ce), 19
+  - Mahendrapāla (846–861? ce), 3, 5, 7, 16–18, 109, 227
+  - Mahīpāla I (987–1035? ce), III, 13–15, 19, 21
+  - Nārāyaṇapāla (878–932? ce), III, 2, 5–8, 18, 20, 21, 196
+  - Nayapāla (1035–1050? ce), III, IV, 2, 8, 12–15, 17, 19, 21
+  - Rājyapāla II (932–969? ce), 2, 8, 10–12, 18–21
+  - Śūrapāla I (861–873? ce), III, 2, 3, 5, 10, 18, 21
+  - Vigrahapāla I, 5, 6, 8, 15
+  - Vigrahapāla II (975–987? ce), 255
+  - Vigrahapāla III (1050–1076? ce), 19
+- Pallavas, 295
+- Pāṇini, 125, 126
+- parama
+  - -bhāgavata, 108, 266
+  - -bhaṭṭāraka, 3, 5
+  - -brahmaṇya, 266
+  - -dhārmika, 265, 266
+  - -kāruṇika, 265
+  - -māheśvara, 81, 187, 189, 254, 266
+  - -māheśvarī, 187
+  - -saugata, III, 1, 3, 187–189, 200, 262, 265
+  - -tāthāgata, 187, 254
+  - -vaiṣṇavī, 187, 189
+- parameśvara, 3, 5
+- paramopāsaka, 187, 200
+
+[[P389]]
+
+- Parṇaśabarī, 26, 50, 51
+- Pārvatī, 62, 103, 106, 124, 235–237, 306
+- Pāśupata Śaivism, III, V, 6, 7, 10, 79–83, 86, 87, 89, 91, 93, 95, 108, 118, 120, 139, 342, 345
+  - ācāryas, III, 6, 7, 10, 86
+  - Mausula, 79
+- Paśupati, 13, 91, 230
+- Periya Purāṇam, 296–298, 303, 304, 306, 313, 317, 322
+- Peryplus of the Erytheran Sea, 83
+- Prasannasāhityaratnākara, 214, 220, 222, 223, 237
+- praśasti, 2, 225, 239, 240, 252, 255, 256, 262, 263, 277, 284, 285, 287
+- prestige, 268, 269
+- Pr̥thivī(śrī)mūla, 258, 259, 262, 263, 266, 268, 273, 275, 282, 285, 286
+- prāyaścitta, 312
+- Pulakeśin II, 252, 253
+- Purāri, 15
+- Pūrṇāvadāna, 76, 78–80
+- puttar, 299
+- qualifications of donors
+  - aptitude, 271–273, 275, 276, 279, 282, 286, 287
+  - belligerence, 252, 253, 268
+  - divinity, 270, 272, 273, 275, 277, 278, 282, 286
+  - martiality, 269, 271–273, 275–278, 283–287
+  - morality, 269, 271
+  - virtue, 269, 271, 272, 275–279, 282, 284–286
+- Rājaśekhara, 213, 214, 216–218, 221, 222, 224, 225, 229, 231–233, 237–240, 242
+- Rājendra Cōḻa I, 295
+- Rājyapāla II (932–969? ce), 2, 8, 10–12, 18–21
+- Rāmacarita
+  - of Abhinanda, 214
+  - of Sandhyākaranandin, 16
+- Rāvaṇa, 239, 240
+- Ravikīrti, 252, 253
+- rock-cut architecture, V, 79, 83, 84, 87, 88
+- Rudra, 15, 33, 91, 237–240, 334
+  - -loka, 265, 334
+- Rudraṭa, 241
+- Rūpaśiva, 14
+- Śabdarāśibhairava, 149, 150
+- Sadāśiva, 16, 37, 46, 62
+- Sādhanamālā, 27, 31, 41, 42, 46, 47, 58, 61
+- Sādhananidhi, 174, 178
+- Saduktikarṇāmr̥ta, 214, 215, 218–220, 222, 225, 234–236
+- Sagar Island, 17
+- Sahyadri, 76, 80, 83
+- Śaiva ascetics, V, 1, 2, 12, 14, 16, 21, 78–80, 86, 87, 93, 114, 120, 125–127, 129, 130, 169, 193, 201, 232
+  - [[P390]] Mahāvratadhārin, 193
+- Śaiva teachers, Śaivācāryas, III, VI, 52, 53, 55–57, 104, 114–124, 127, 129, 193, 201
+  - as royal preceptors, 1, 13, 14, 17, 21
+- Śaivism, I–X, 1–3, 5, 6, 8, 10–12, 14–21, 25, 28, 30, 34, 37, 41, 42, 52, 56, 62, 67, 75–77, 79–85, 87–91, 93, 95, 102–106, 108–110, 113–116, 119, 123, 124, 128–130, 135–137, 139–141, 148, 150–153, 157, 158, 160, 161, 163–165, 169–171, 185, 187, 188, 191–201, 206, 242, 250–252, 254–256, 259–263, 265–269, 273, 275–278, 280–289, 292, 295, 302, 316, 320, 330, 331, 335
+  - Atimārga, IV
+  - Mantramārga, VIII
+  - Pāśupata, III, V, 6, 7, 10, 79–83, 86, 87, 89, 91, 93, 95, 108, 118, 120, 139, 342, 345
+  - Śaiva Siddhānta, III, IV, 10, 14, 150, 169, 172, 295, 344
+  - Tamil Śaivism / Caivism, XI, XII, 296, 297, 305, 316, 321
+    - Caiva saints (nāyaṉmār), 296, 298, 300, 304–306, 317–320
+  - Tantric, IV, 120, 126, 127, 135, 137–139, 141, 145, 165, 166, 295
+  - Vidyāpīṭha, VIII
+- Śakra, Sakka, Indra, 25, 29–31, 61, 190, 228, 230
+- Sakya Pandita, 47
+- Śambhu, 15, 16, 229, 237
+- Saṁkṣobha (king), 340
+- Sandhyākaranandin, 17
+- Śaṅkaragaṇa, 81–83
+- Sankheda plates, 82
+- Sanskrit, 156, 159, 160, 162, 164, 198, 213–215, 227, 230, 238, 240, 241, 253, 304, 308, 331, 332, 336
+  - Buddhist, 304, 331, 332
+  - epic, 241
+  - manuscripts, 160
+  - poetry, 213–215, 238, 240
+  - Tantric, 159, 160, 164
+- Śāntākaragupta, 214
+- Santal Parganas, 17
+- Sarasvatī, 12, 320
+- Sarasvatīkaṇṭhābharaṇa, 237
+- Śārṅgadharapaddhati, 226
+- Sarsavni plates, 82
+- Sarvabuddhasamāyoga, VIII
+- Sarvajñānottara, 143, 144, 174, 178, 334
+
+[[P391]]
+
+- Śarvanātha, 338–340
+- Sarvaśiva, 13, 14
+- Sauras, VIII
+- Sautrāntika, 307, 308
+- Siddhayogeśvarīmata, VIII, 137, 143, 148, 149, 151, 154, 155, 157, 158, 162, 164, 178
+- Śīlāditya (595–612 ce), 331
+- Siṁhanāda Lokeśvara, 47, 48, 51
+- Siṁhanādadhāraṇī, 47
+- Śītalā, 47, 50
+- Śiva, 4, 6, 8, 10, 11, 13, 15, 16, 21, 27–31, 33, 34, 36, 37, 41–43, 57–59, 62, 79, 82, 83, 85, 90, 91, 103–107, 109, 113, 114, 116, 124–129, 140, 150, 153, 168, 171, 189, 191, 192, 198, 199, 213, 214, 216, 218–222, 224, 225, 227, 228, 232, 234–237, 239–242, 251, 261–263, 270, 306
+  - Andhakāsuravadha, 30, 36, 62
+  - as a healer, 47, 49
+  - as a teacher, 93, 105, 114–116, 118–120, 123, 126, 128–130
+  - Bhairava, 16, 17, 27, 31, 33, 34, 36, 37, 39, 54, 62, 70, 140, 149, 150, 152, 169
+  - -bhakta, 333
+  - Dakṣiṇāmūrti, 104, 105, 113–119, 123, 128–130
+  - dancing, 58, 59, 61, 62
+  - Ghaṇṭīśa, 16, 17
+  - Hara, 31
+  - Hetukeśa, Hetukeśvara, IV, 15, 17
+  - Lakulīśa, 10, 79, 81–83, 86, 89, 93, 94, 105, 116, 119–123, 129, 130
+  - Lokeśvara, 57, 58
+  - Mahādeva, 87, 118, 127
+  - Maheśvara, 31, 33, 52, 78, 80, 81, 125, 126, 128, 251
+  - Mr̥tyuñjaya, 37, 46
+  - Nīlakaṇṭha, 46
+  - Paśupati, 13, 91, 230
+  - Purāri, 15
+  - Śabdarāśibhairava, 149, 150
+  - Sadāśiva, 16, 37, 46, 62
+  - Śambhu, 15, 16, 229, 237
+  - Sthāṇu, 235
+  - Tripurāntaka, 30, 36, 221
+- Śivadeva, 341
+- Śivadharma, II, III, VII, VIII, 329–331
+- Śivadharmaśāstra, VII, VIII, 329, 330, 333–335, 340–342, 346
+- Śivadharmottara, VII, VIII, 329, 330, 332, 333, 335
+- Śivagupta Balārjuna (c. 590–650 ce), 343
+- Śivakara II, 201
+
+[[P392]]
+
+- Śivakara III, 189, 191, 203, 204, 254, 255, 289
+- Śivarahasya, 334
+- śivāśrama, 333
+- śivayogins, 333
+- Siyan stone inscription, 2, 3, 15, 17, 19, 21
+- Skanda, 103
+- Skandapurāṇa, IV, 17, 80, 82, 91
+- śmaśāna, cremation ground, 34, 36, 143–146, 168
+- Somapura, Pāhārpur, VI, 1, 7, 28, 31, 110, 111
+- Sopara, 75, 76, 80, 81
+- South India, 295, 296, 321
+- Southeast Asia, 1, 27, 48, 56, 295
+- Śrīdharadāsa, X, 214
+- Śrīmūla (king), 258, 259, 262, 263, 266, 268, 273, 275, 282, 285, 286
+- Śrīvijaya, 295
+- Śr̥ṅgāraprakāśa, 222, 237
+- Sthāṇu, 235
+- stone inscriptions, 2, 3, 10, 12, 15, 20, 112, 124, 252, 253
+  - lintel inscriptions, 10
+  - pillar inscriptions, 8
+- Śubhākara I, 188, 200, 201, 254, 255, 289
+- Śubhākara II, 190, 200, 201
+- Śubhākara III, 187–189, 191, 203
+- Śubhākara IV, 187, 203, 255
+- Śubhākara V, 187
+- Subhāṣitaratnakoṣa, X, 214, 215, 218–220, 222, 223, 225, 233, 234, 237, 238, 240, 243
+- Śūdra, 162
+- Sūktimuktāvalī, 235, 236
+- Surānanda, 218
+- Śūrapāla I (861–873? ce), III, 2, 3, 5, 10, 18, 21
+- Sūrya, 10, 16, 27–29, 58, 106, 112, 227, 230
+- Sūryaśataka, 227, 228, 231–234, 243
+- Svacchandatantra, 140, 143
+- Talcher plates, 189, 194, 203, 204, 254, 255, 289
+- Tantrālokaviveka, 168
+- Tantras, X, 155, 156, 159
+  - Buddhist, 140, 141, 167
+  - Śaiva, IV, VIII, 137–139, 141, 145, 166, 167, 169, 170
+  - Śākta, IV, VIII, IX, 141, 165, 166
+  - yoginītantra, VIII, 136, 166
+- Tantrasadbhāva, 137, 138, 143, 167, 168, 176
+- Tantrasāra, 140
+- Tārā, 41, 47, 51, 59, 61, 198, 218
+- Tāranātha, 47, 128, 226
+- Tathāgata, 58–60, 77, 151, 152
+- tērār, 299
+- Tēvāram, 296, 298–301, 303, 307
+- Tirukkōvaiyār, 296
+- Tirumantiram, 296
+- Tirumuṟai, 296, 297, 303
+
+[[P393]]
+
+- Tirumuṟaikaṇṭa Purāṇam, 296
+- Tirumūlar, 296
+- Tiruppaḷḷāṇṭu, 296
+- Tiruttoṇṭar Purāṇam, 296
+- Tiruttoṇṭar Tiruvantāti, 298, 304, 305
+- Tiruttoṇṭattokai, 298, 304
+- Tiruvācakam, 296
+- Tiruvātavūr-nāyaṉār, 317
+- Tiruvātavūrār Purāṇam, 297, 301–303, 317, 321, 322
+- Tiruvicaippā, 296
+- Tiruviḷaiyāṭal Purāṇam, 317
+- Trailokyavijaya, 27, 33, 61, 62
+- Tribhuvanamahādevī II, 187, 189, 204
+- Tribhuvanamahādevī III, 187, 190, 204
+- Tripurāntakamūrti, 30, 36, 221
+- Umā, 33, 127, 238
+- Umā-Maheśvara, 29, 36, 43, 44, 49, 62, 261
+- Umāmāheśvarabhaṭṭāraka, 192
+- Umāpati Civācāriyar, 296, 297, 307, 316, 317
+- upādārūpa, 308, 313
+- Vadner plates, 81, 82
+- Vāgbhaṭa, 218
+- Vaidyanātha, 16, 17
+- Vaidyanāthabhaṭṭāraka, 192
+- Vaikuṇṭha, 15, 16
+- Vainyagupta, 336
+- Vaiśya, 162
+- Vajrapāṇi, 33
+- Vakulamahādevī, 187, 192, 205
+- Vaḻuvūr, 317
+- Vanavāsī, 253, 254
+- Vārāṇasī, 3–5, 10, 12–14
+- Varendrī, 17
+- Vāsudeva, 91
+- Vasukalpa, 225, 226, 240–242
+- Vaṭeśvara, 16
+- Veṅgī Cālukyas, 250, 255, 258–260, 262, 263, 265, 266, 274–276, 280–282, 284
+- Vidyāśiva, 13
+- Vighnagaṇa (Gaṇeśa), 26
+- Vigrahapāla I, 5, 6, 8, 15
+- Vigrahapāla II (975–987? ce), 255
+- Vigrahapāla III (1050–1076? ce), 19
+- vihāra, VI, 1, 53, 61, 79, 80, 84, 88, 110, 112, 124, 126, 190, 192, 194, 196–198, 201, 227, 250, 254, 261, 295
+  - Jagaddala, 214
+  - Jayāśramavihāra, 192, 196
+  - Nāgapaṭṭiṉam, 295
+  - Vikramaśīla, VI, 1, 28, 42, 43, 52, 53, 57, 111
+- Vikramendravarman I, 262, 265
+- Vikramendravarman II, 262, 265, 289
+- Vināyaka, Gaṇeśa, Gaṇapati, 16, 26, 28, 219, 225
+- Vindhya, 231, 235
+- virtue, as qualification of donors, 269, 271, 272, [[P394]] 275–279, 282, 284–286
+- Viṣṇu, X, 10, 15, 25, 27, 29–31, 57–60, 124, 192, 199, 200, 219, 224, 230, 231, 238–240, 265
+  - Hari, 31
+  - Kr̥ṣṇa, 16, 29, 42, 110
+  - Lokeśvara, 57, 58
+  - Vaikuṇṭha, 15, 16
+- Viṣṇugupta, 337
+- Viṣṇuism, VIII, 12, 15–20, 28, 109, 185, 187, 200, 259–263, 265, 266, 274, 277, 280, 335, 338
+- Viṣṇukuṇḍis, XI, 249, 258, 259, 263, 265, 267, 268, 273, 282, 342
+- Western Deccan, 76, 79–81, 83, 84, 86, 89, 95
+- Western Ghats, 78, 82
+- Xuanzang, 102, 104, 125, 126, 128, 129, 250, 292
+- Yāmalas, IV
+- Yaśodāsa, 2, 10–12
+- Yijing, 102
+- Yogācāra, 307, 315
+- yoginī cult, 166
+
+[[P395]]
+
+[[P396]]
+
+[[P397]]
+
+[[P398]]
