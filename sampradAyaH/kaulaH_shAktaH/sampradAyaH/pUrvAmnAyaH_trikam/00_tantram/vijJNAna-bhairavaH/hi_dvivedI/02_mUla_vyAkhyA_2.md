@@ -4,11 +4,15 @@ unicode_script = "devanagari"
 +++
 > **Source**: `vv-pdfs:AgamaH/shaivaH/vraja-vallabha-dvivedI/vijnAna-bhairavaH.pdf`
 
-> **TODO: Pending details** — paid-LLM proofreading pending (do not treat as fully proofread).
->
-> - Done: Google Drive OCR + deterministic cleanup only (unhyphenated; no proofreader stamp).
-> - Pending (paid/human): Sanskrit+Hindi proofread and verse blocks.
-> Remove this block only when the pending pass is completed.
+<details><summary>TODO: Pending</summary>
+
+Paid-LLM proofreading pending (do not treat as fully proofread).
+
+- Done: Google Drive OCR + deterministic cleanup only (unhyphenated; no proofreader stamp).
+- Pending (paid/human): Sanskrit+Hindi proofread and verse blocks.
+
+Remove this block only when the pending pass is completed.
+</details>
 
 मातृका अर्थात् वर्णमाला का पहला अक्षर अकार है । वह परमेश्वर शिव से अभिन्न है । यह जब नाद और बिन्दु से संयुक्त हो जाता है, तो वह ईश्वर की शक्ति कहलाता है । यह शिव और शक्तिमय अकार इस सारे अचर और चर, स्थावर और जंगम जगत् का बीज माना जाता है, अर्थात् बीज से वृक्ष की तरह शिवशक्तिमय अकार से सारे विश्व की सृष्टि होती है । स्वर और व्यंजन सभी वर्ण इसी से व्याप्त हैं, अर्थात् इन सबमें अकार किसी न किसी रूप में विद्यमान है । इसीलिये यथार्थ तत्त्व की खोज में लगे योगी इसको शब्दब्रह्म के नाम से पुकारते हैं । प्राण और स्वर के रूप में जो अभी परिणत नहीं हुआ है, उस अकार का निर्विभाग ( विभाग रहित ) अवस्था में विद्यमान पश्यन्ती की सहायता से चिन्मात्र स्वरूप में चिन्तन करने वाला योगी परम पद में प्रविष्ट
 +

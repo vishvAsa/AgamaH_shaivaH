@@ -4,11 +4,15 @@ unicode_script = "devanagari"
 +++
 > **Source**: `vv-pdfs:AgamaH/shaivaH/vraja-vallabha-dvivedI/nigamAgama-samskRti.pdf`
 
-> **TODO: Pending details** — paid-LLM proofreading pending (do not treat as fully proofread).
->
-> - Done: Google Drive OCR + deterministic cleanup only (unhyphenated; no proofreader stamp).
-> - Pending (paid/human): Hindi+Sanskrit proofread and section headings.
-> Remove this block only when the pending pass is completed.
+<details><summary>TODO: Pending</summary>
+
+Paid-LLM proofreading pending (do not treat as fully proofread).
+
+- Done: Google Drive OCR + deterministic cleanup only (unhyphenated; no proofreader stamp).
+- Pending (paid/human): Hindi+Sanskrit proofread and section headings.
+
+Remove this block only when the pending pass is completed.
+</details>
 
 द्वितीय धर्म-संगीति
 बुद्ध के महापरिनिर्वाण के १०० वर्ष बाद वैशाली में दूसरी संगीति का आयोजन किया गया था। इसमें ७०० भिक्षु संमिलित हुए थे । पालि-साहित्य में यह 'सप्तशतिका' के नाम से प्रसिद्ध है । विनय सम्बन्धी कुछ विवादग्रस्त प्रश्नों के समाधान के लिये यह सभा बुलाई गई थी । यह आठ मास तक चलती रही। विनय सम्बन्धी प्रश्नों के समाधान के बाद इसमें धर्म ( सूत्र ) का

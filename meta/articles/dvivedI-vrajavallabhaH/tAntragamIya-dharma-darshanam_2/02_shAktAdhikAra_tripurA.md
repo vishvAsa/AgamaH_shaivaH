@@ -4,11 +4,15 @@ unicode_script = "devanagari"
 +++
 > **Source**: `vv-pdfs:AgamaH/shaivaH/vraja-vallabha-dvivedI/tAntragamIya-dharma-darshanam/2.pdf`
 
-> **TODO: Pending details** — paid-LLM proofreading pending (do not treat as fully proofread).
->
-> - Done: Google Drive OCR + deterministic cleanup only (unhyphenated; no proofreader stamp).
-> - Pending (paid/human): Hindi+Sanskrit proofread and section headings.
-> Remove this block only when the pending pass is completed.
+<details><summary>TODO: Pending</summary>
+
+Paid-LLM proofreading pending (do not treat as fully proofread).
+
+- Done: Google Drive OCR + deterministic cleanup only (unhyphenated; no proofreader stamp).
+- Pending (paid/human): Hindi+Sanskrit proofread and section headings.
+
+Remove this block only when the pending pass is completed.
+</details>
 
 त्रिपुरोपासना : देश एवं काल
 महार्थमंजरीकार महेश्वरानन्द के परमगुरु शिवानन्द ने नित्याषोडशिकार्णव की टीका ऋजुविमर्शिनी में त्रिपुरा सम्प्रदाय का उद्भव 'कश्मीर में माना है। दक्षिण देश के इन त्रिपुरामत के अनुयायी आचार्यों की रचनाओं में कश्मीर के प्रत्यभिज्ञादर्शन का प्रभाव स्पष्ट देखा जा सकता है। तन्त्रालोक के व्याख्याता काश्मीराभिजन जयरथ वामकेश्वरी- मत की अपनी व्याख्या में कहते हैं कि वस्तुतः ईश्वरशिव और विश्वावर्त नामक दो आचार्यों ने त्रिपुरादर्शन का प्रवर्तन किया। अन्यत्र वे लिखते हैं कि विश्वावर्त ही कश्मीर में इस दर्शन के साक्षात् प्रवर्तक हैं। इन दो उद्धरणों से ज्ञात होता है कि कश्मीर में प्रथमतः इसका प्रादुर्भाव नहीं हुआ, किन्तु इन आचार्यों ने प्रदेशान्तर से लाकर इसकी कश्मीर में प्रतिष्ठा की। इन दोनों आचार्यों में जयरथ ईश्वरशिव के मत को वरीयता देते हैं, क्योंकि वे ही वामकेश्वरी मत के रसमहोदधि नामक व्याख्यान के रचयिता और " शूरमठ के अधिपति थे ।

@@ -4,11 +4,15 @@ unicode_script = "devanagari"
 +++
 > **Source**: `vv-pdfs:AgamaH/shaivaH/vraja-vallabha-dvivedI/tantra-sangrahaH-5.pdf`
 
-> **TODO: Pending details** — paid-LLM proofreading pending (do not treat as fully proofread).
->
-> - Done: Google Drive OCR + deterministic cleanup only (unhyphenated; no proofreader stamp).
-> - Pending (paid/human): Sanskrit proofread, patala headings, and verse blocks.
-> Remove this block only when the pending pass is completed.
+<details><summary>TODO: Pending</summary>
+
+Paid-LLM proofreading pending (do not treat as fully proofread).
+
+- Done: Google Drive OCR + deterministic cleanup only (unhyphenated; no proofreader stamp).
+- Pending (paid/human): Sanskrit proofread, patala headings, and verse blocks.
+
+Remove this block only when the pending pass is completed.
+</details>
 
 ॥ अथ प्रथमः पटलः ॥
 अथ वक्ष्ये षडाम्नायं निगमसन्दर्भतन्त्रम् । पञ्चाम्नायं समाख्यातं षडाम्नायं नमस्कृतम् ॥१ ॥

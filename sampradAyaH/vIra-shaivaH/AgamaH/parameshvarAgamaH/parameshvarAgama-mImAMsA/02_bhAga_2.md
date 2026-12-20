@@ -4,11 +4,15 @@ unicode_script = "devanagari"
 +++
 > **Source**: `vv-pdfs:AgamaH/shaivaH/vraja-vallabha-dvivedI/parameshvarAgama-mImAMsA.pdf`
 
-> **TODO: Pending details** — paid-LLM proofreading pending (do not treat as fully proofread).
->
-> - Done: Google Drive OCR + deterministic cleanup only (unhyphenated; no proofreader stamp).
-> - Pending (paid/human): Hindi+Sanskrit proofread and section headings.
-> Remove this block only when the pending pass is completed.
+<details><summary>TODO: Pending</summary>
+
+Paid-LLM proofreading pending (do not treat as fully proofread).
+
+- Done: Google Drive OCR + deterministic cleanup only (unhyphenated; no proofreader stamp).
+- Pending (paid/human): Hindi+Sanskrit proofread and section headings.
+
+Remove this block only when the pending pass is completed.
+</details>
 
 पारमेश्वरागमे प्रथमपटले-
 अथ वक्ष्ये गिरिसुते मतं मम महत्तरम् । शैवं सप्तविधं पुण्यं वीरशैवादिभेदतः ।। १५ ।। वीरशैवं तथानादिशैवमादिपदं ततः । अनुशैवं महाशैवं योगशैवं तु षष्ठकम् ।।१६।। सप्तमं ज्ञानशैवाख्यं तत्र सर्वोत्तमोत्तमम् ।

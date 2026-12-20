@@ -4,11 +4,15 @@ unicode_script = "devanagari"
 +++
 > **Source**: `vv-pdfs:AgamaH/shaivaH/vraja-vallabha-dvivedI/siddhAnta-sArAvalI.pdf`
 
-> **TODO: Pending details** — paid-LLM proofreading pending (do not treat as fully proofread).
->
-> - Done: Google Drive OCR + deterministic cleanup only (unhyphenated; no proofreader stamp).
-> - Pending (paid/human): Sanskrit+Hindi proofread and verse blocks.
-> Remove this block only when the pending pass is completed.
+<details><summary>TODO: Pending</summary>
+
+Paid-LLM proofreading pending (do not treat as fully proofread).
+
+- Done: Google Drive OCR + deterministic cleanup only (unhyphenated; no proofreader stamp).
+- Pending (paid/human): Sanskrit+Hindi proofread and verse blocks.
+
+Remove this block only when the pending pass is completed.
+</details>
 
 भगवान् शिव संसार में परिभ्रमण से थके हुए लोगों के विश्राम के लिये और संसार से विरक्त व्यक्तियों के मल का परिपाक करने के लिये महासंहार में भी प्रवृत्त रहते हैं। महासंहार काल में जीव को जीवन-मरण के चक्कर से मुक्ति मिल जाती है७२
 सिद्धान्तसारावलिः

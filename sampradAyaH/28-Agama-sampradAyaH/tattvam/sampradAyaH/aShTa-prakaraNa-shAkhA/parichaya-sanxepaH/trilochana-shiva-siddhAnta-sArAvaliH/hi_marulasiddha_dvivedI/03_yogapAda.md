@@ -4,11 +4,15 @@ unicode_script = "devanagari"
 +++
 > **Source**: `vv-pdfs:AgamaH/shaivaH/vraja-vallabha-dvivedI/siddhAnta-sArAvalI.pdf`
 
-> **TODO: Pending details** — paid-LLM proofreading pending (do not treat as fully proofread).
->
-> - Done: Google Drive OCR + deterministic cleanup only (unhyphenated; no proofreader stamp).
-> - Pending (paid/human): Sanskrit+Hindi proofread and verse blocks.
-> Remove this block only when the pending pass is completed.
+<details><summary>TODO: Pending</summary>
+
+Paid-LLM proofreading pending (do not treat as fully proofread).
+
+- Done: Google Drive OCR + deterministic cleanup only (unhyphenated; no proofreader stamp).
+- Pending (paid/human): Sanskrit+Hindi proofread and verse blocks.
+
+Remove this block only when the pending pass is completed.
+</details>
 
 तत्रत्याः उस आमर्दक मठ में सम्प्रदाय क्रम से आ रहे कौशिक, काश्यप आदि महर्षिगण पैतामहाख्ये मनुजे चौदह मनुओं में प्रथम स्वायंभुव मनु के काल में मुनिपङ्गिकाः स्थिताः सात पंक्तियों में विभक्त हो गये थे। ततः उसके बाद स्वारोचिष मनु के काल में (ते) वे आमर्दक मठ के निवासी
 क्रियापादः

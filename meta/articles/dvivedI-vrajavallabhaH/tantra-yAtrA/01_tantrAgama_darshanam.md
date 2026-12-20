@@ -4,11 +4,15 @@ unicode_script = "devanagari"
 +++
 > **Source**: `vv-pdfs:AgamaH/shaivaH/vraja-vallabha-dvivedI/tantra-yAtrA.pdf`
 
-> **TODO: Pending details** — paid-LLM proofreading pending (do not treat as fully proofread).
->
-> - Done: Google Drive OCR + deterministic cleanup only (unhyphenated; no proofreader stamp).
-> - Pending (paid/human): Hindi+Sanskrit proofread and section headings.
-> Remove this block only when the pending pass is completed.
+<details><summary>TODO: Pending</summary>
+
+Paid-LLM proofreading pending (do not treat as fully proofread).
+
+- Done: Google Drive OCR + deterministic cleanup only (unhyphenated; no proofreader stamp).
+- Pending (paid/human): Hindi+Sanskrit proofread and section headings.
+
+Remove this block only when the pending pass is completed.
+</details>
 
 तन्त्रागमदर्शनम्कति तत्त्वानि
 भारतीयदर्शनेषु यैः पदार्थैर्जगद्रचना भवति, सृष्टेरारम्भो विकासश्व भवति, तेषां तत्त्वमिति पारिभाषिकी संज्ञा वर्तते । तत्त्वदेवताप्रमाणादि- भेदेन भिन्नेषु भारतीयेषु दर्शनेषु तत्त्वानां संख्यादिविषयेऽतीव वैषम्यं विद्यते । अस्यां परिस्थिती विभिन्नवादाटवीव्यामूढानां जिज्ञासूनां प्रातिनिध्यमिव कुर्वन्तुद्धवो भागवते भगवन्तं श्रीकृष्णं पृच्छति-

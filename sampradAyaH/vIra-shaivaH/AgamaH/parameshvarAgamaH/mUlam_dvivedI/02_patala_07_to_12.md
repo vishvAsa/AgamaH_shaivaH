@@ -4,11 +4,15 @@ unicode_script = "devanagari"
 +++
 > **Source**: `vv-pdfs:AgamaH/shaivaH/vraja-vallabha-dvivedI/parameshvarAgamaH.pdf`
 
-> **TODO: Pending details** — paid-LLM proofreading pending (do not treat as fully proofread).
->
-> - Done: Google Drive OCR + deterministic cleanup only (unhyphenated; no proofreader stamp).
-> - Pending (paid/human): Sanskrit+Hindi proofread and patala headings.
-> Remove this block only when the pending pass is completed.
+<details><summary>TODO: Pending</summary>
+
+Paid-LLM proofreading pending (do not treat as fully proofread).
+
+- Done: Google Drive OCR + deterministic cleanup only (unhyphenated; no proofreader stamp).
+- Pending (paid/human): Sanskrit+Hindi proofread and patala headings.
+
+Remove this block only when the pending pass is completed.
+</details>
 
 सप्तमः पटल: सप्तविधशैवमतनिरूपणम्
 श्रीदेव्युवाच निस्तरङ्गसुखाम्भोधौ नौकाक्रीडन शङ्कर । नमस्ते निर्विकाराय निर्विशेषाय शम्भवे ॥ १ ॥ कथितानि त्वयाऽन्यानि यानि सप्तविधानि मे । वीरशैवादिभेदेन शैवं सप्तविधं त्विति ॥ २ ॥ उपक्रमेणानाद्यादिमतानां लक्षणादिकम् । यज्ज्ञात्वा मनुजः सद्यो वीरशैवे प्रवर्तते ॥३॥

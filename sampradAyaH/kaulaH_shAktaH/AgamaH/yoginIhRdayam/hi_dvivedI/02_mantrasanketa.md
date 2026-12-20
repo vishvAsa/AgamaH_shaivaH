@@ -4,11 +4,15 @@ unicode_script = "devanagari"
 +++
 > **Source**: `vv-pdfs:AgamaH/shAktaH/yoginI-hRdayam/dvivedI.pdf`
 
-> **TODO: Pending details** — paid-LLM proofreading pending (do not treat as fully proofread).
->
-> - Done: Google Drive OCR + deterministic cleanup only (unhyphenated; no proofreader stamp).
-> - Pending (paid/human): Sanskrit+Hindi proofread, verse blocks, and headings.
-> Remove this block only when the pending pass is completed.
+<details><summary>TODO: Pending</summary>
+
+Paid-LLM proofreading pending (do not treat as fully proofread).
+
+- Done: Google Drive OCR + deterministic cleanup only (unhyphenated; no proofreader stamp).
+- Pending (paid/human): Sanskrit+Hindi proofread, verse blocks, and headings.
+
+Remove this block only when the pending pass is completed.
+</details>
 
 मन्त्रसंकेतो द्वितीयः
 'अथ द्वितीयं मन्त्रसंकेतक श्रोतृजनप्रवृत्तये फलप्रतिपादनपूर्वकं वक्तुं प्रतिजानीते-

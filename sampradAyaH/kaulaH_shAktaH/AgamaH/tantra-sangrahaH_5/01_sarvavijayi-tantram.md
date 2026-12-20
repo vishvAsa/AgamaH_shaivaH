@@ -4,11 +4,15 @@ unicode_script = "devanagari"
 +++
 > **Source**: `vv-pdfs:AgamaH/shaivaH/vraja-vallabha-dvivedI/tantra-sangrahaH-5.pdf`
 
-> **TODO: Pending details** — paid-LLM proofreading pending (do not treat as fully proofread).
->
-> - Done: Google Drive OCR + deterministic cleanup only (unhyphenated; no proofreader stamp).
-> - Pending (paid/human): Sanskrit proofread, patala headings, and verse blocks.
-> Remove this block only when the pending pass is completed.
+<details><summary>TODO: Pending</summary>
+
+Paid-LLM proofreading pending (do not treat as fully proofread).
+
+- Done: Google Drive OCR + deterministic cleanup only (unhyphenated; no proofreader stamp).
+- Pending (paid/human): Sanskrit proofread, patala headings, and verse blocks.
+
+Remove this block only when the pending pass is completed.
+</details>
 
 सर्वविजयितन्त्रम्
 देव भवत्प्रसादेन यथा कालस्य वञ्चनम् । यन्त्रस्य सारसम्मतमिदानीमौषधं वद ॥ १ ॥ येन सिद्ध्यन्ति देहानि सर्वकामप्रदानि च । जरारोगहरं कल्पं तद् वद त्रिपुरान्तक ॥ २ ॥ सन्त्यौषधान्यनेकानि मनुष्याणां हिताय च । पूर्वं तु यत् त्वया प्रोक्तं प्रत्यक्षं कथयस्व मे    ३

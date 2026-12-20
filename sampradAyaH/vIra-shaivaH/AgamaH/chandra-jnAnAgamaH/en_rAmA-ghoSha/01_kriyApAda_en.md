@@ -4,11 +4,15 @@ unicode_script = "latin"
 +++
 > **Source**: `vv-pdfs:AgamaH/shaivaH/vraja-vallabha-dvivedI/chandra-jnAnAgamaH_rAmA-ghoSha.pdf`
 
-> **TODO: Pending details** — paid-LLM proofreading pending (do not treat as fully proofread).
->
-> - Done: Google Drive OCR + deterministic cleanup only (unhyphenated; no proofreader stamp).
-> - Pending (paid/human): English+Sanskrit proofread and patala headings.
-> Remove this block only when the pending pass is completed.
+<details><summary>TODO: Pending</summary>
+
+Paid-LLM proofreading pending (do not treat as fully proofread).
+
+- Done: Google Drive OCR + deterministic cleanup only (unhyphenated; no proofreader stamp).
+- Pending (paid/human): English+Sanskrit proofread and patala headings.
+
+Remove this block only when the pending pass is completed.
+</details>
 
 प्रथमः पटल:
 कलधौताचलोत्तुङ्गशृङ्गरिङ्गन्निकेतनम् धर्ममूर्तिधरं श्रीमन्महावृषभकेतनम्
